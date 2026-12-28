@@ -6,7 +6,7 @@
 
 | 技能 | 版本 | 用途 | 触发方式 |
 | --- | --- | --- | --- |
-| [智能体调度与独立验收](skills/agent-delegation-policy/README.md) | 1.1.2 | 按任务难度调度，支持配置组、自定义档位并独立验收 | 「修改智能体调度」或复杂任务调度 |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.1.3 | 按任务难度调度子智能体，支持配置组、自定义档位并独立验收 | 「修改子智能体调度」或复杂任务调度 |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
 | [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
 | [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.1 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
@@ -35,7 +35,7 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 复制前检查目标是否已有同名目录，以免覆盖已有文件。技能目录位置和发现方式取决于宿主与配置；按实际环境调整，并在新会话中确认技能已被发现。若希望简短口令自动触发，还需在生效的全局或项目 `AGENTS.md` 中配置相应路由，例如：
 
 ```markdown
-复杂任务按 agent-delegation-policy 技能调度；当用户单独发送「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
+复杂任务按 agent-delegation-policy 技能调度；当用户单独发送「修改子智能体调度」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
 当用户单独发送「开始交接」时，使用 conversation-handoff 技能。
 当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。
