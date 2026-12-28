@@ -2,16 +2,21 @@
 """Check and update installed SkillForge skills using Python's standard library."""
 
 import argparse
+import errno
 import hashlib
+from http.client import IncompleteRead
 import json
 import os
 from pathlib import Path
 import re
 import shutil
+import socket
 import stat
 import sys
 import tempfile
 from datetime import datetime, timezone
+from time import sleep
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from uuid import uuid4
 
@@ -23,6 +28,13 @@ COMMIT = re.compile(r"[0-9a-f]{40}")
 PART = re.compile(r"[A-Za-z0-9._-]+")
 DEVICE = re.compile(r"(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?", re.I)
 MAX_DOWNLOAD = 20 * 1024 * 1024
+RETRY_DELAYS = (1, 2, 4)
+RETRY_HTTP_STATUS = {429, 502, 503, 504}
+RETRY_ERRNO = {
+    errno.EAGAIN, errno.EINTR, errno.ECONNABORTED, errno.ECONNREFUSED,
+    errno.ECONNRESET, errno.ETIMEDOUT, errno.EPIPE, errno.ENETUNREACH,
+    errno.EHOSTUNREACH, socket.EAI_AGAIN,
+}
 
 
 class UpdateError(Exception):
@@ -162,13 +174,33 @@ def same_files(actual, expected):
 
 
 def fetch(url):
-    with urlopen(Request(url, headers={"User-Agent": "SkillForge-updater"}), timeout=30) as response:
-        if response.geturl() != url:
-            raise UpdateError("GitHub 地址发生重定向")
-        data = response.read(MAX_DOWNLOAD + 1)
-    if len(data) > MAX_DOWNLOAD:
-        raise UpdateError("下载超过文件大小限制")
-    return data
+    # GET requests do not modify remote state. Retry only recoverable transport errors.
+    for delay in (*RETRY_DELAYS, None):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "SkillForge-updater"}), timeout=30) as response:
+                if response.geturl() != url:
+                    raise UpdateError("GitHub 地址发生重定向")
+                data = response.read(MAX_DOWNLOAD + 1)
+            if len(data) > MAX_DOWNLOAD:
+                raise UpdateError("下载超过文件大小限制")
+            return data
+        except HTTPError as error:
+            retry_after = error.headers.get("Retry-After") if error.headers else None
+            error.close()
+            if delay is None or error.code not in RETRY_HTTP_STATUS:
+                raise
+            if retry_after and retry_after.isdecimal():
+                if int(retry_after) > 10:
+                    raise UpdateError(f"GitHub 要求等待 {retry_after} 秒，请稍后再检查") from error
+                delay = max(delay, int(retry_after))
+        except (URLError, OSError, IncompleteRead) as error:
+            reason = error.reason if isinstance(error, URLError) else error
+            transient = isinstance(reason, (TimeoutError, ConnectionError, IncompleteRead)) or (
+                isinstance(reason, OSError) and reason.errno in RETRY_ERRNO
+            )
+            if delay is None or not transient:
+                raise UpdateError(f"GitHub 下载失败：{reason}") from error
+        sleep(delay)
 
 
 class GitHubSource:

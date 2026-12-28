@@ -9,6 +9,8 @@ import shutil
 import tempfile
 import unittest
 from unittest.mock import patch
+from unittest.mock import MagicMock
+from urllib.error import HTTPError, URLError
 
 HELPER_PATH = Path(__file__).resolve().parents[1] / "skills/skillforge-update/scripts/update.py"
 H = runpy.run_path(str(HELPER_PATH))
@@ -201,6 +203,56 @@ class UpdateTests(unittest.TestCase):
             f"https://raw.githubusercontent.com/xiemin2161/SkillForge/{'b' * 40}/manifest.json",
             f"https://raw.githubusercontent.com/xiemin2161/SkillForge/{'b' * 40}/skills/one/SKILL.md",
         ])
+
+    def test_fetch_recovers_from_transient_http_and_network_failure(self):
+        url = "https://raw.githubusercontent.com/test"
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.geturl.return_value = url
+        response.read.return_value = b"verified separately"
+        urlopen = MagicMock(side_effect=[
+            HTTPError(url, 503, "overloaded", {}, None),
+            URLError(TimeoutError("timeout")),
+            response,
+        ])
+        sleep = MagicMock()
+        with patch.dict(H["fetch"].__globals__, {"urlopen": urlopen, "sleep": sleep}):
+            self.assertEqual(H["fetch"](url), b"verified separately")
+        self.assertEqual(urlopen.call_count, 3)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2])
+        self.assertTrue(all(call.args[0].full_url == url for call in urlopen.call_args_list))
+
+    def test_fetch_stops_after_bounded_retries(self):
+        url = "https://raw.githubusercontent.com/test"
+        urlopen = MagicMock(side_effect=[
+            HTTPError(url, code, "unavailable", {}, None)
+            for code in (502, 503, 504, 429)
+        ])
+        sleep = MagicMock()
+        with patch.dict(H["fetch"].__globals__, {"urlopen": urlopen, "sleep": sleep}):
+            with self.assertRaises(HTTPError):
+                H["fetch"](url)
+        self.assertEqual(urlopen.call_count, 4)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2, 4])
+
+    def test_fetch_does_not_retry_permanent_or_validation_error(self):
+        url = "https://raw.githubusercontent.com/test"
+        urlopen = MagicMock(side_effect=HTTPError(url, 403, "forbidden", {}, None))
+        sleep = MagicMock()
+        with patch.dict(H["fetch"].__globals__, {"urlopen": urlopen, "sleep": sleep}):
+            with self.assertRaises(HTTPError):
+                H["fetch"](url)
+        self.assertEqual(urlopen.call_count, 1)
+        sleep.assert_not_called()
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.geturl.return_value = url + "-redirected"
+        urlopen = MagicMock(return_value=response)
+        with patch.dict(H["fetch"].__globals__, {"urlopen": urlopen, "sleep": sleep}):
+            with self.assertRaises(H["UpdateError"]):
+                H["fetch"](url)
+        self.assertEqual(urlopen.call_count, 1)
+        sleep.assert_not_called()
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
 | [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
-| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.0 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
+| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.1 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 

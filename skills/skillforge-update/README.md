@@ -14,7 +14,7 @@ python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.code
 python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.codex/skills rollback <备份ID>
 ```
 
-回滚命令需将 `<备份ID>` 替换为实际 ID（不带尖括号）。更新器采用固定 GitHub 仓库和单次 commit 的文件清单，不需要 GitHub 凭据；需能访问 GitHub API 和 raw.githubusercontent.com。更新器与其他技能各自独立版本，完整版本和文件 SHA-256 指纹记录在仓库清单中。
+回滚命令需将 `<备份ID>` 替换为实际 ID（不带尖括号）。更新器采用固定 GitHub 仓库和单次 commit 的文件清单，不需要 GitHub 凭据；需能访问 GitHub API 和 raw.githubusercontent.com。遇到 GitHub 暂时不可用或可恢复网络错误时，只读请求最多进行三次短暂退避重试。更新器与其他技能各自独立版本，完整版本和文件 SHA-256 指纹记录在仓库清单中。
 
 任何自定义文件、缺失文件、无法验证来源的旧安装、链接或校验异常都会保留；已知无版本旧安装须命中完整旧发布指纹。安全的更新会在技能根目录同级的 `skillforge-backups` 内保留原件和恢复记录。更新只涉及当前根目录中的已安装技能。若备份 ID 或根目录不匹配，或更新后的安装已有改动，自动回滚会停止并保留内容。
 
