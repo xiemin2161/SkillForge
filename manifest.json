@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "skills": {
+    "codex-config-optimize": {
+      "legacy": [
+        {
+          "README.md": {
+            "executable": false,
+            "sha256": "42b5ce1739f14d15003730f07062f0ec2c528d6d412f2b70660c3d376aa51344"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ff00ffc5796fc78e9a3feb9bf10926f237b63da4d64fa2bc9fa7010718f4aab0"
+          }
+        },
+        {
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ff00ffc5796fc78e9a3feb9bf10926f237b63da4d64fa2bc9fa7010718f4aab0"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "42b5ce1739f14d15003730f07062f0ec2c528d6d412f2b70660c3d376aa51344"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6881917609d5089abbe12016476da4894b7fcdd0826b1c62a1a42a30707be123"
+          }
+        }
+      }
+    },
+    "conversation-handoff": {
+      "legacy": [
+        {
+          "README.md": {
+            "executable": false,
+            "sha256": "e10ae6918814402cb946ea115799a478d9405f95ac1d8969b63293202b465758"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7c7f01c8953636332e533aebd8a15dc4dad53591e16738ef1a8088edfa8c1316"
+          }
+        },
+        {
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7c7f01c8953636332e533aebd8a15dc4dad53591e16738ef1a8088edfa8c1316"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e10ae6918814402cb946ea115799a478d9405f95ac1d8969b63293202b465758"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f9979fdb8886abfc37677b868a2ac5ca8acc23817d9d96b2fbfb8a81433b6554"
+          }
+        }
+      }
+    },
+    "skillforge-update": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "00b8f4a12fbc623743258017d572850cac3cbc9c751d81a370b6619c43451054"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "59a1b3484492723200a9ef732fc6c705cabe38bc702f10f725556d91de9d09be"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "c8e9fd9698bc1b48e1c2f30bda42929a83ce5d16d1c2cf4042ec01c0d779bde7"
+          }
+        }
+      }
+    }
+  }
+}

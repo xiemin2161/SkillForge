@@ -4,12 +4,22 @@
 
 ## 技能目录
 
-| 技能 | 用途 | 触发方式 |
-| --- | --- | --- |
-| [Codex 配置优化](skills/codex-config-optimize/README.md) | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
-| [对话交接](skills/conversation-handoff/README.md) | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
+| 技能 | 版本 | 用途 | 触发方式 |
+| --- | --- | --- | --- |
+| [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
+| [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
+| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.0 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
+
+各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
 ## 安装
+
+先将本仓库获取到本地并进入仓库目录：
+
+```sh
+git clone https://github.com/xiemin2161/SkillForge.git
+cd SkillForge
+```
 
 将需要的技能目录复制到当前 Codex 环境实际使用的技能目录。例如，若环境使用 `~/.codex/skills`：
 
@@ -17,6 +27,7 @@
 mkdir -p ~/.codex/skills
 test ! -e ~/.codex/skills/codex-config-optimize && test ! -L ~/.codex/skills/codex-config-optimize && cp -R skills/codex-config-optimize ~/.codex/skills/
 test ! -e ~/.codex/skills/conversation-handoff && test ! -L ~/.codex/skills/conversation-handoff && cp -R skills/conversation-handoff ~/.codex/skills/
+test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillforge-update && cp -R skills/skillforge-update ~/.codex/skills/
 ```
 
 复制前检查目标是否已有同名目录，以免覆盖已有文件。技能目录位置和发现方式取决于宿主与配置；按实际环境调整，并在新会话中确认技能已被发现。若希望简短口令自动触发，还需在生效的全局或项目 `AGENTS.md` 中配置相应路由，例如：
@@ -24,9 +35,33 @@ test ! -e ~/.codex/skills/conversation-handoff && test ! -L ~/.codex/skills/conv
 ```markdown
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
 当用户单独发送「开始交接」时，使用 conversation-handoff 技能。
+当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。
 ```
 
 也可以在支持技能调用的宿主中明确点名技能。讨论、引用或编辑触发词不应被当成交接指令。
+
+## 检查更新
+
+安装 skillforge-update 后，可直接运行以下命令（Python 3.10+）：
+
+```sh
+python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.codex/skills check
+python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.codex/skills update
+```
+
+第一条命令仅检查，第二条命令检查并自动更新可安全更新的已安装技能。更新前核对本机完整文件指纹，下载内容固定在 GitHub main 的同一 commit 并逐文件校验。未知旧版及本机自定义内容会保留，能够识别的原版无版本旧安装可自动迁移，包括初始公开版本的完整目录安装和仅复制原始 SKILL.md 的安装。原件备份位于所选技能目录的同级 `skillforge-backups`，可按备份 ID 回滚。详见 [更新技能说明](skills/skillforge-update/README.md)。
+
+## 发布维护
+
+维护者修改某个技能目录内的文件时，按兼容性影响单独提升该技能的稳定语义版本号。新增技能从独立版本开始。同步首页目录的版本显示，运行：
+
+```sh
+python3 tools/build_manifest.py
+python3 tools/build_manifest.py --check
+python3 -m unittest discover -s tests
+```
+
+生成器保留既有发布的版本指纹，并拒绝在同一版本下替换内容。用于识别无版本旧安装的指纹须与可验证的原发布目录完全一致。文件资源使用可移植的 ASCII 文件名，脚本和资源纳入各自版本清单；新增文本格式时同步维护 .gitattributes 的 LF 换行规则，以便跨平台核对发布文件指纹。校验并按项目约定提交发布后，从 GitHub main 核对实际清单。
 
 ## 安全与兼容性
 

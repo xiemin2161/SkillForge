@@ -1,0 +1,6 @@
+# 保持本仓库发布文本的 checkout 字节一致，不转换其他二进制资源。
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

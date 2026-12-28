@@ -5,3 +5,5 @@
 - 提交或分享前检查凭据、真实账号、私人路径、私有项目数据及未公开信息；不要未经权利人授权复制或发布第三方内容。
 - 在目标环境中验证技能结构、引用和必要操作；区分静态检查与真实宿主验证，未测项目如实报告。
 - 未经明确授权，不选择许可证、公开仓库或向外发布内容。
+
+- 所有技能在 SKILL.md 的 `metadata.version` 中独立维护稳定语义版本号（MAJOR.MINOR.PATCH）。技能目录内有实际发布内容变更时，按兼容性影响只提升受影响技能版本，并同步首页目录；新增技能也必须进入版本清单。运行 `python3 tools/build_manifest.py` 重建文件 SHA-256 清单，保留已发布指纹和经原发布验证的旧版指纹；禁止在同一已发布版本下更改内容。发布前执行 `python3 tools/build_manifest.py --check` 和 `python3 -m unittest discover -s tests`，发布后核对 GitHub main 实际版本。
