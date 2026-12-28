@@ -3,7 +3,7 @@
   "skills": {
     "agent-delegation-policy": {
       "legacy": [],
-      "version": "1.2.0",
+      "version": "1.3.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -63,6 +63,16 @@
           "SKILL.md": {
             "executable": false,
             "sha256": "ec6e246dbe3e7ad1019c4b8ccf3d8c25d4ef78edb727369c262bf590f42a318b"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3c731a75b9871ac609135116fb369296b6441f4f68f809b85b8bcb33dde1b2db"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d6562b4f46ccd69d01f04a832a2c89725733569a5b9680e77a8d9978c4403500"
           }
         }
       }
