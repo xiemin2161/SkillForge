@@ -27,7 +27,7 @@
 
 | 档位 | 模型 | 思考强度 |
 | --- | --- | --- |
-| 简单 | gpt-6-luna | low |
+| 简单 | gpt-6-luna | max |
 | 中等 | gpt-6.1-terra | low |
 | 高难 | gpt-6.2-sol | medium |
 | 特别困难 | 继承主对话 | 继承主对话 |

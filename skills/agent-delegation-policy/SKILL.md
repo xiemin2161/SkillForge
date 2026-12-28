@@ -2,7 +2,7 @@
 name: agent-delegation-policy
 description: 复杂任务的调度、独立验收和档位设置；单独发送「设置智能体调度档位」或「重新设置智能体调度档位」时配置。
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
@@ -44,7 +44,7 @@ metadata:
 
 | 档位 | 模型 | 思考强度 |
 | --- | --- | --- |
-| 简单 | gpt-6-luna | low |
+| 简单 | gpt-6-luna | max |
 | 中等 | gpt-6.1-terra | low |
 | 高难 | gpt-6.2-sol | medium |
 | 特别困难 | 继承 | 继承 |
