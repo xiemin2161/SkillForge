@@ -1,6 +1,22 @@
 {
   "schema": 1,
   "skills": {
+    "agent-delegation-policy": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "463419b1abffc3758f8c55e0527aec48ed97031f43468aa9e03d3e8366344935"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "9d86ea58f7cca2a810ab4cb690be338c0b952170a3c8af92575412f81b067538"
+          }
+        }
+      }
+    },
     "codex-config-optimize": {
       "legacy": [
         {
