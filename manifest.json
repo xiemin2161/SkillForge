@@ -156,6 +156,34 @@
           }
         }
       }
+    },
+    "update-all-skills": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "06e9d0c5fa71b868145f888aa3b072a47415cbee24b80425e3592192c22f4af1"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "76259e8e38a876c0b5f43ef5da1d76930d23c02623147917200c818b9cedbddc"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "489648b77c42e00b91abd3d70ce27292748530869f6b83ab4644a600eb10c2fe"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          }
+        }
+      }
     }
   }
 }

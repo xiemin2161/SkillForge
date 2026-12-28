@@ -9,6 +9,7 @@
 | [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.1.3 | 按任务难度调度子智能体，支持配置组、自定义档位并独立验收 | 「修改子智能体调度」或复杂任务调度 |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
 | [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
+| [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.0 | 检查本机已安装和归档技能，并安全更新可信来源 | 单独发送「更新技能」或「更新skill」；也支持仅检查 |
 | [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.1 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
@@ -29,6 +30,7 @@ mkdir -p ~/.codex/skills
 test ! -e ~/.codex/skills/agent-delegation-policy && test ! -L ~/.codex/skills/agent-delegation-policy && cp -R skills/agent-delegation-policy ~/.codex/skills/
 test ! -e ~/.codex/skills/codex-config-optimize && test ! -L ~/.codex/skills/codex-config-optimize && cp -R skills/codex-config-optimize ~/.codex/skills/
 test ! -e ~/.codex/skills/conversation-handoff && test ! -L ~/.codex/skills/conversation-handoff && cp -R skills/conversation-handoff ~/.codex/skills/
+test ! -e ~/.codex/skills/update-all-skills && test ! -L ~/.codex/skills/update-all-skills && cp -R skills/update-all-skills ~/.codex/skills/
 test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillforge-update && cp -R skills/skillforge-update ~/.codex/skills/
 ```
 
@@ -38,6 +40,7 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 复杂任务按 agent-delegation-policy 技能调度；当用户单独发送「修改子智能体调度」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
 当用户单独发送「开始交接」时，使用 conversation-handoff 技能。
+当用户单独发送「更新技能」或「更新skill」时，使用 update-all-skills；明确仅检查时保持只读。
 当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。
 ```
 
