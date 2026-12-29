@@ -35,7 +35,7 @@
 | [项目专属验收](skills/project-acceptance/README.md) | 1.0.1 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
 | [自动复盘与防错](skills/review-prevention/README.md) | 1.0.1 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
 | [执行治理](skills/codex-execution-guard/README.md) | 1.4.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.7.0 | 高风险主动质疑，按需派发、全量委派或并行协作，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 单独发送「修改子智能体调度」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md) |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.8.0 | 高风险主动质疑，按需派发、全量委派或并行协作，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.1 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
 | [对话交接](skills/conversation-handoff/README.md) | 1.2.1 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
 | [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.3 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 | 自行开发 |
@@ -43,7 +43,7 @@
 
 表中 @poteto 的原技能来自 [pstack](https://github.com/cursor/plugins/blob/main/pstack/README.md)，点击技能名可查看原始 SKILL.md。视频链接指向启发对应功能的提示词分享。
 
-**子智能体调度管理 1.7.0**　假设已确认明天重置，今天额度还剩 100%，可以给待交付的功能临时开启「并行协作 + 满配」。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，任务结束后沿用原设置。
+**子智能体调度管理 1.8.0**　假设已确认明天重置，今天额度还剩 100%，可以给待交付的功能临时开启「并行协作 + 满配」。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，限时模式到点恢复，单任务模式完成后恢复。
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
@@ -74,7 +74,8 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 
 ```markdown
 当用户发送「配置执行治理」或「执行治理」时，使用 codex-execution-guard 技能。
-按 agent-delegation-policy 技能的派发模式工作；默认按需派发，选择并行协作后主智能体亲自执行并主动派发独立工作，明确选择全量委派后才委派全部任务；当用户单独发送「修改子智能体调度」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
+「临时满配」「查看临时满配」「退出临时满配」走 agent-delegation-policy 限时向导，每轮决策和派发前核对有效期。
+按 agent-delegation-policy 技能的派发模式工作；默认按需派发，选择并行协作后主智能体亲自执行并主动派发独立工作，明确选择全量委派后才委派全部任务；当用户长期设置发送「修改子智能体调度」，限时发送「临时满配」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
 当用户查看发送「恢复工作」，交接发送「开始交接」时，使用 conversation-handoff 技能。
 当用户单独发送「更新技能」或「更新skill」时，使用 update-all-skills；用户要求「仅检查本机全部技能」时使用该技能只读检查。
