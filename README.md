@@ -29,10 +29,10 @@
 | 技能 | 版本 | 用途 | 在 Codex 对话中发送 |
 | --- | --- | --- | --- |
 | [执行治理](skills/codex-execution-guard/README.md) · [看图](skills/codex-execution-guard/tutorial.svg) | 1.3.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理 | 换档发送「配置执行治理」，检查发送「执行治理」 |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.3.1 | 按需派发或全量委派，支持配置组、自定义档位及重要任务独立验收 | 单独发送「修改子智能体调度」 |
-| [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.0.1 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.4.0 | 按需派发或全量委派，支持配置组、自定义档位及重要任务独立验收 | 单独发送「修改子智能体调度」 |
+| [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.1.0 | 审计重复与冲突，按档优化全局配置，核对备份与实测输入 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 |
 | [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.0.1 | 将未完成工作交给同项目、同目录的新对话并核验 | 在待交接的原对话中单独发送「开始交接」 |
-| [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.1 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 |
+| [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.2 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 |
 | [SkillForge 技能更新](skills/skillforge-update/README.md) · [看图](skills/skillforge-update/tutorial.svg) | 1.0.2 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 |
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
@@ -93,6 +93,7 @@ python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.code
 ```sh
 python3 tools/build_manifest.py
 python3 tools/build_manifest.py --check
+python3 tools/release_check.py
 python3 -m unittest discover -s tests
 ```
 

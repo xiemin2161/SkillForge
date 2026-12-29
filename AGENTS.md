@@ -7,3 +7,7 @@
 - 未经明确授权，不选择许可证、公开仓库或向外发布内容。
 
 - 所有技能在 SKILL.md 的 `metadata.version` 中独立维护稳定语义版本号（MAJOR.MINOR.PATCH）。技能目录内有实际发布内容变更时，按兼容性影响只提升受影响技能版本，并同步首页目录；新增技能也必须进入版本清单。运行 `python3 tools/build_manifest.py` 重建文件 SHA-256 清单，保留已发布指纹和经原发布验证的旧版指纹；禁止在同一已发布版本下更改内容。发布前执行 `python3 tools/build_manifest.py --check` 和 `python3 -m unittest discover -s tests`，发布后核对 GitHub main 实际版本。
+
+## 三类内容发布
+仅维护已授权公开的自封装内容，首页和分类索引同步更新。技能保留 SKILL.md，自动化及一次性提示词分别放在 automations/ 和 prompts/ 的独立子目录，提供可复制的 PROMPT.md。自动化说明平台、调度、参数、汇报与暂停/恢复/删除，发布不操作任务。提示词说明场景、占位符、输入和预期输出。
+每项独立语义版本，默认 1.0.0，含图文变更也须升版，README.md 和相应 PROMPT.md 标题标版本。详细中文说明写清操作位置、发送原文、选择、核验和异常，区分终端与对话。内嵌 tutorial.svg 模拟对话长图，可分图，标明模拟并用虚构数据覆盖口令、选项、反馈、分支和结果。发布前运行 python3 tools/release_check.py，并人工核实教学质量、授权和隐私。只提交相关文件，推送后核对 GitHub main 提交及条目版本。

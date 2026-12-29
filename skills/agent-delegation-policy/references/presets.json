@@ -1,0 +1,71 @@
+{
+  "平衡": {
+    "simple": {
+      "mode": "fixed",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max"
+    },
+    "medium": {
+      "mode": "fixed",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "medium"
+    },
+    "high": {
+      "mode": "fixed",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high"
+    },
+    "exceptional": {
+      "mode": "inherit"
+    },
+    "acceptance": {
+      "mode": "inherit"
+    }
+  },
+  "节省": {
+    "simple": {
+      "mode": "fixed",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max"
+    },
+    "medium": {
+      "mode": "fixed",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "high": {
+      "mode": "fixed",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "exceptional": {
+      "mode": "inherit"
+    },
+    "acceptance": {
+      "mode": "inherit"
+    }
+  },
+  "质量": {
+    "simple": {
+      "mode": "fixed",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "high"
+    },
+    "medium": {
+      "mode": "fixed",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high"
+    },
+    "high": {
+      "mode": "fixed",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "xhigh"
+    },
+    "exceptional": {
+      "mode": "inherit"
+    },
+    "acceptance": {
+      "mode": "inherit"
+    }
+  }
+}

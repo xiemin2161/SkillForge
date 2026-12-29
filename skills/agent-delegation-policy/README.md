@@ -1,4 +1,4 @@
-# 子智能体调度管理 1.3.1
+# 子智能体调度管理 1.4.0
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -94,3 +94,5 @@
 ```
 
 `dispatch_mode` 可取 `on-demand` 或 `delegate-all`，旧版缺少该字段时默认按需派发。未列出的模型档位沿用默认；`simple`、`medium`、`high` 使用固定模式，`exceptional`、`acceptance` 可固定或继承。文件回读成功不等于实际派发已经验证。
+
+日常派发只需读取技能入口和生效设置。重新配置时再读取[设置向导](references/setup.md)和[预设参数](references/presets.json)，不覆盖个人配置。

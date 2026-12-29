@@ -1,4 +1,4 @@
-# 本机全量技能更新 1.0.1
+# 本机全量技能更新 1.0.2
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -42,3 +42,5 @@ python3 ~/.codex/skills/update-all-skills/scripts/inventory.py --root active=/�
 ## 版本更新
 
 此技能独立使用 `metadata.version`。已安装 SkillForge 更新器时，可通过该更新器检查并安全更新已识别的发布版本；来源与备份规则见 [SkillForge 更新说明](../skillforge-update/README.md)。自定义版本或未知来源不会被强制覆盖。
+
+普通更新按当前调度策略自检。高风险变更、重要生产部署和用户明确要求的验收仍由独立角色完成。

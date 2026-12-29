@@ -1,0 +1,40 @@
+import json
+from pathlib import Path
+import shutil
+import tempfile
+import unittest
+
+from tools.release_check import ROOT, check
+
+
+class ReleaseTests(unittest.TestCase):
+    def test_real_content_and_bad_fixtures(self):
+        check(ROOT)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ('skills', 'automations', 'prompts'):
+                shutil.copytree(ROOT/name, root/name)
+            for name in ('README.md', 'AGENTS.md', 'manifest.json'):
+                shutil.copy2(ROOT/name, root/name)
+            check(root)
+            f = root/'automations/codex-reset-monitor/README.md'
+            original = f.read_text()
+            for broken in (original.replace('1.0.0', '0.0.0', 1),
+                           original.replace('![', '['), original + '[broken](missing.txt)',
+                           original + '/'+ 'Users/'+'sample/private'):
+                f.write_text(broken)
+                with self.assertRaises(ValueError):
+                    check(root)
+            f.write_text(original)
+            (f.parent/'tutorial.svg').unlink()
+            with self.assertRaises(FileNotFoundError):
+                check(root)
+
+    def test_presets(self):
+        data = json.loads((ROOT/'skills/agent-delegation-policy/references/presets.json').read_text())
+        self.assertEqual(list(data), ['平衡', '节省', '质量'])
+        for tiers in data.values():
+            self.assertEqual(set(tiers), {'simple','medium','high','exceptional','acceptance'})
+            for key in ('exceptional', 'acceptance'):
+                self.assertEqual(tiers[key], {'mode':'inherit'})
+        self.assertEqual(data['节省']['simple']['reasoning_effort'], 'max')
