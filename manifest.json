@@ -3,7 +3,7 @@
   "skills": {
     "agent-delegation-policy": {
       "legacy": [],
-      "version": "1.5.0",
+      "version": "1.6.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -131,6 +131,28 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "e93d91b71a336927db2ada8a379a087a2f63a8970079c9f31db3a857befb5619"
+          }
+        },
+        "1.6.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e0f4dd1dce2f7fd62de44050ec30b0f30fd1f02a507b42613dfd2ad70661a6a5"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "8834679ec133b020094bbf7dc8d69a6b7a7fcc53829603d7c8237b3228c426cb"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "12cfab37063a6a0e62e417e87fa3e29e82f6616633ccbdc7df90095c989fbffc"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "93bae04fdd93e20d5e7fcb928b090ce911e016c060fd3db4a7d1fb313ba15539"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9cab476926edaf3e11d5bbc6870f9d18a2f987802a0cccbbab8880a2505e1e2e"
           }
         }
       }
@@ -405,7 +427,7 @@
           }
         }
       ],
-      "version": "1.1.0",
+      "version": "1.2.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -443,6 +465,60 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "07a913e7047b949668f8bb5de23a5d382b6ff0db73e65ceba93eb999bbc01cab"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "7450e743897903d163d9755609f3914a4ce1d72c99b108251a6cbcc54f0806f7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b86b7f89f97a99f8bf8c4a4ed36fbd93c4ab75cb9eb9c9e0a473abc98c4c8cde"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        }
+      }
+    },
+    "project-acceptance": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "8a1463c7d60bff480ab48c2729db0789e1f8f3f953233a2e8f017437bc4695b3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "48c3fafa8b5a1a056574b63fc44eaf5312be703f05f3760879df1413216f10fa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        }
+      }
+    },
+    "review-prevention": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bfab1af094541d880639f326f774ae0ea58f3c898b540958f868d3769a206709"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "339fdaf30c9ad7ceaea2dc8a0e1c59b17d66c1b170c31724e4ee1214872ecee2"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
           }
         }
       }

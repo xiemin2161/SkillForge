@@ -28,10 +28,12 @@
 
 | 技能 | 版本 | 用途 | 在 Codex 对话中发送 |
 | --- | --- | --- | --- |
+| [项目专属验收](skills/project-acceptance/README.md) · [看图](skills/project-acceptance/tutorial.svg) | 1.0.0 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 |
+| [自动复盘与防错](skills/review-prevention/README.md) · [看图](skills/review-prevention/tutorial.svg) | 1.0.0 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 |
 | [执行治理](skills/codex-execution-guard/README.md) · [看图](skills/codex-execution-guard/tutorial.svg) | 1.4.0 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.5.0 | 按需派发或全量委派，支持配置组、自定义档位、精简任务说明及重要任务独立验收 | 单独发送「修改子智能体调度」 |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.6.0 | 高风险主动质疑，按需派发或全量委派，支持配置组、自定义档位、精简任务说明及重要任务独立验收 | 单独发送「修改子智能体调度」 |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.3.0 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 |
-| [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.1.0 | 按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 在待交接的原对话中单独发送「开始交接」 |
+| [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.2.0 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 |
 | [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.2 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 |
 | [SkillForge 技能更新](skills/skillforge-update/README.md) · [看图](skills/skillforge-update/tutorial.svg) | 1.0.2 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 |
 
@@ -46,11 +48,13 @@ git clone https://github.com/xiemin2161/SkillForge.git
 cd SkillForge
 ```
 
-如果技能目录为 `~/.codex/skills`，先运行下面的第一行，再运行所需技能对应的一行。比如只安装执行治理，就运行前两行。整段运行会尝试安装六个技能并跳过已有同名目录。
+如果技能目录为 `~/.codex/skills`，先运行下面的第一行，再运行所需技能对应的一行。比如只安装执行治理，就运行前两行。整段运行会尝试安装八个技能并跳过已有同名目录。
 
 ```sh
 mkdir -p ~/.codex/skills
 test ! -e ~/.codex/skills/codex-execution-guard && test ! -L ~/.codex/skills/codex-execution-guard && cp -R skills/codex-execution-guard ~/.codex/skills/
+test ! -e ~/.codex/skills/project-acceptance && test ! -L ~/.codex/skills/project-acceptance && cp -R skills/project-acceptance ~/.codex/skills/
+test ! -e ~/.codex/skills/review-prevention && test ! -L ~/.codex/skills/review-prevention && cp -R skills/review-prevention ~/.codex/skills/
 test ! -e ~/.codex/skills/agent-delegation-policy && test ! -L ~/.codex/skills/agent-delegation-policy && cp -R skills/agent-delegation-policy ~/.codex/skills/
 test ! -e ~/.codex/skills/codex-config-optimize && test ! -L ~/.codex/skills/codex-config-optimize && cp -R skills/codex-config-optimize ~/.codex/skills/
 test ! -e ~/.codex/skills/conversation-handoff && test ! -L ~/.codex/skills/conversation-handoff && cp -R skills/conversation-handoff ~/.codex/skills/
@@ -64,7 +68,7 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 当用户发送「配置执行治理」或「执行治理」时，使用 codex-execution-guard 技能。
 按 agent-delegation-policy 技能的派发模式工作；默认按需派发，明确选择全量委派后才委派全部任务；当用户单独发送「修改子智能体调度」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
-当用户在待交接的原对话中单独发送「开始交接」时，使用 conversation-handoff 技能。
+当用户查看发送「恢复工作」，交接发送「开始交接」时，使用 conversation-handoff 技能。
 当用户单独发送「更新技能」或「更新skill」时，使用 update-all-skills；用户要求「仅检查本机全部技能」时使用该技能只读检查。
 当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。明确要求「仅检查 SkillForge 技能更新」时只读。
 ```
