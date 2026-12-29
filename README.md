@@ -26,16 +26,18 @@
 
 只查一个项目时，在该项目对话中发送「执行治理」。查全部已登记项目时，在不属于任何项目的对话中发送「执行治理」。
 
-| 技能 | 版本 | 用途 | 在 Codex 对话中发送 |
-| --- | --- | --- | --- |
-| [项目专属验收](skills/project-acceptance/README.md) · [看图](skills/project-acceptance/tutorial.svg) | 1.0.0 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 |
-| [自动复盘与防错](skills/review-prevention/README.md) · [看图](skills/review-prevention/tutorial.svg) | 1.0.0 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 |
-| [执行治理](skills/codex-execution-guard/README.md) · [看图](skills/codex-execution-guard/tutorial.svg) | 1.4.0 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.6.0 | 高风险主动质疑，按需派发或全量委派，支持配置组、自定义档位、精简任务说明及重要任务独立验收 | 单独发送「修改子智能体调度」 |
-| [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.3.0 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 |
-| [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.2.0 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 |
-| [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.2 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 |
-| [SkillForge 技能更新](skills/skillforge-update/README.md) · [看图](skills/skillforge-update/tutorial.svg) | 1.0.2 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 |
+| 技能 | 版本 | 用途 | 在 Codex 对话中发送 | 开发与参考来源 |
+| --- | --- | --- | --- | --- |
+| [项目专属验收](skills/project-acceptance/README.md) · [看图](skills/project-acceptance/tutorial.svg) | 1.0.0 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
+| [自动复盘与防错](skills/review-prevention/README.md) · [看图](skills/review-prevention/tutorial.svg) | 1.0.0 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
+| [执行治理](skills/codex-execution-guard/README.md) · [看图](skills/codex-execution-guard/tutorial.svg) | 1.4.0 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.6.0 | 高风险主动质疑，按需派发或全量委派，支持配置组、自定义档位、精简任务说明及重要任务独立验收 | 单独发送「修改子智能体调度」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md) |
+| [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.3.0 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
+| [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.2.0 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
+| [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.2 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 | 自行开发 |
+| [SkillForge 技能更新](skills/skillforge-update/README.md) · [看图](skills/skillforge-update/tutorial.svg) | 1.0.2 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 | 自行开发 |
+
+表中 @poteto 的原技能来自 [pstack](https://github.com/cursor/plugins/blob/main/pstack/README.md)，点击技能名可查看原始 SKILL.md。视频链接指向启发对应功能的提示词分享。
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
