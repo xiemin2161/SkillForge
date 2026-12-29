@@ -12,6 +12,12 @@ deadline, apply = module['deadline'], module['apply']
 class TemporaryTests(unittest.TestCase):
     now = datetime(2026, 12, 29, 16, 30).timestamp()
 
+    def test_custom_deadline(self):
+        for text in ('2027-06-17 13:47', '2027年6月17日13点47分'):
+            self.assertEqual(deadline(text, self.now), datetime(2027,6,17,13,47).timestamp())
+        with self.assertRaises(ValueError):
+            deadline('2027-06-17', self.now)
+
     def test_dates(self):
         for text in ['明天 09:05','12月30日9点05分','2026-12-30 09:05']:
             self.assertEqual(deadline(text, self.now), datetime(2026,12,30,9,5).timestamp())

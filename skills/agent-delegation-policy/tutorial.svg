@@ -130,12 +130,12 @@
 <text x="298" y="4066" font-size="20" fill="#087458">本次验收通过。未改默认值，下个任务仍用按需派发和配置 2。</text>
 <text x="298" y="4140" font-size="20" fill="#234d86">限时满配 · 示例日期为 12 月 29 日，北京时间</text>
 <rect x="855" y="4165" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4194" font-size="20">临时满配</text>
-<text x="298" y="4248" font-size="20" fill="#234d86">临时满配到什么时候结束，恢复原来的调度配置？</text>
-<text x="298" y="4302" font-size="20" fill="#234d86">今天、明天、后天、大后天、直接输入日期时间，或取消。</text>
-<rect x="855" y="4327" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4356" font-size="20">明天</text>
-<text x="298" y="4410" font-size="20" fill="#234d86">几点几分？可选 09:00、12:00、18:00、23:00 或自己填写。</text>
-<rect x="855" y="4435" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4464" font-size="20">09:30</text>
-<text x="298" y="4518" font-size="20" fill="#234d86">本项目当前对话已启用并行协作 + 满配，至 12 月 30 日 09:30。</text>
+<text x="298" y="4248" font-size="20" fill="#234d86">你希望哪天几点几分结束临时满配，恢复原来的调度配置？</text>
+<text x="298" y="4302" font-size="20" fill="#234d86">请直接输入日期和时间，按本地时区计算。</text>
+<rect x="855" y="4327" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4356" font-size="20">12月30日 16:25</text>
+<text x="298" y="4410" font-size="20" fill="#234d86">已启用，12 月 30 日 16:25 恢复原配置。</text>
+<rect x="855" y="4435" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4464" font-size="20">查看临时满配</text>
+<text x="298" y="4518" font-size="20" fill="#234d86">本项目当前对话已启用并行协作 + 满配，至 12 月 30 日 16:25。</text>
 <text x="298" y="4572" font-size="20" fill="#234d86">按技能连续推进。未切换原生持续工作。可发送「查看临时满配」。</text>
 <rect x="855" y="4597" width="267" height="42" rx="14" fill="#edf0f4"/><text x="880" y="4626" font-size="20">退出临时满配</text>
 <text x="298" y="4680" font-size="20" fill="#234d86">已提前恢复原有调度。未退出时，也会到点自动失效。</text>
