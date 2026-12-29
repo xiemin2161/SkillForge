@@ -1,6 +1,24 @@
 # SkillForge（技能工坊）
 
-这里收集可供分享和复用的 Codex 技能。每个技能的 `SKILL.md` 是执行说明；使用前请阅读全文，并根据自己的环境、权限和需求审查。
+按你希望 AI 完成工作的方式选择入口。安装技能、设置定时任务和复制一次性提示词分别使用不同的目录。
+
+| 分类 | 适合什么需求 | 怎么开始 |
+| --- | --- | --- |
+| [Skills · 技能库](#技能目录) | 在 Codex 中重复使用一套操作流程 | [安装所需技能](#安装)，再发送对应口令 |
+| [Automations · 自动化任务库](automations/README.md) | 让应用按指定时间重复执行 | 复制完整模板到目标应用，发送后核对任务状态 |
+| [Prompts · 提示词库](prompts/README.md) | 单次对话直接使用 | 无需安装，首批独立提示词待收录 |
+
+## Automations · 自动化任务库
+
+| 模板 | 版本 | 在哪里用 | 快捷入口 |
+| --- | --- | --- | --- |
+| [Codex 额度重置监控](automations/codex-reset-monitor/README.md) | 1.0.0 | Dot · 北京时间每天 09:00 至 23:00，每 2 小时一次 | [完整提示词](automations/codex-reset-monitor/PROMPT.md) · [看图](automations/codex-reset-monitor/tutorial.svg) |
+
+打开[完整提示词](automations/codex-reset-monitor/PROMPT.md)，复制代码块全文到 Dot 对话中发送。模板会要求每轮汇总一次官方动态和第三方预测，不查询个人账户。仅浏览仓库不会创建任务。
+
+## Prompts · 提示词库
+
+[查看一次性提示词目录](prompts/README.md)。这里预留给直接复制到对话中使用的独立提示词。
 
 ## 技能目录
 
@@ -67,6 +85,8 @@ python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.code
 第一条命令仅检查，第二条命令检查并自动更新可安全更新的已安装技能。更新前核对本机完整文件指纹，下载内容固定在 GitHub main 的同一 commit 并逐文件校验。未知旧版及本机自定义内容会保留，能够识别的原版无版本旧安装可自动迁移，包括初始公开版本的完整目录安装和仅复制原始 SKILL.md 的安装。原件备份位于所选技能目录的同级 `skillforge-backups`，可按备份 ID 回滚。详见 [更新技能说明](skills/skillforge-update/README.md)。
 
 ## 发布维护
+
+技能、自动化模板、一次性提示词分别放在 `skills/`、`automations/`、`prompts/`。自动化模板单独维护版本号、中文 README、可复制的 PROMPT.md 和模拟对话图。下方技能清单只管理可安装技能，不会同步修改已经运行的定时任务。
 
 维护者修改某个技能目录内的文件时，按兼容性影响单独提升该技能的稳定语义版本号。新增技能从独立版本开始。同步首页目录的版本显示，运行：
 

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="2463" viewBox="0 0 1180 2463" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Codex 额度重置监控 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   在 Dot 中粘贴完整提示词</text>
+<rect x="491" y="187" width="634" height="54" rx="19" fill="#edf0f4"/>
+<text x="511" y="222" fill="#20262e" font-size="21" font-weight="400">请创建并启用一个长期运行的定时任务。……（见完整提示词）</text>
+<rect x="297" y="259" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="278" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="279" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="325" fill="#252b34" font-size="20" font-weight="400">我会先核对同名任务，避免重复推送。以下是示例设置回执。</text>
+<text x="298" y="363" fill="#087458" font-size="20" font-weight="600">Codex 额度重置监控     已启用     北京时间 UTC+8</text>
+<text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">每天 09:00 至 23:00，每 2 小时一次，共 8 次。</text>
+<text x="298" y="439" fill="#252b34" font-size="20" font-weight="400">下一次运行：今天 09:00。每轮发送一份中文报告。</text>
+<text x="298" y="477" fill="#985207" font-size="20" font-weight="400">如无法核实任务状态，请先查看任务列表，不要反复创建。</text>
+<rect x="294" y="500" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="538" fill="#3466aa" font-size="19" font-weight="600">02   无预告 · 示例报告</text>
+<rect x="297" y="558" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="577" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="578" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="624" fill="#252b34" font-size="20" font-weight="400">09:00   最近一次统一重置尚无可核实的完成时间。</text>
+<text x="298" y="662" fill="#252b34" font-size="20" font-weight="400">下一次暂无明确预告。未来 24 小时和 48 小时均暂无可靠预测。</text>
+<text x="298" y="700" fill="#252b34" font-size="20" font-weight="400">如有有效预测，两个窗口会分别附上更新时间和对应来源。</text>
+<rect x="294" y="723" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="761" fill="#3466aa" font-size="19" font-weight="600">03   预告与发放 · 不同状态示例</text>
+<rect x="297" y="781" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="800" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="801" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="847" fill="#252b34" font-size="20" font-weight="400">11:00   已有明确预告，预计今天下午发放。尚未公布具体时刻。</text>
+<text x="298" y="885" fill="#252b34" font-size="20" font-weight="400">13:00   正在发放。已看到部分到账反馈，尚未确认全部完成。</text>
+<text x="298" y="923" fill="#252b34" font-size="20" font-weight="400">15:00   已有公开完成说明，未查询你的个人账户。</text>
+<text x="298" y="961" fill="#252b34" font-size="20" font-weight="400">备用重置卡单独说明，不算新一轮统一重置。</text>
+<text x="298" y="999" fill="#985207" font-size="20" font-weight="400">以上内容均为模拟。实际每轮报告会附最相关的证据链接。</text>
+<rect x="294" y="1022" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1060" fill="#3466aa" font-size="19" font-weight="600">04   来源受限时</text>
+<rect x="297" y="1080" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1099" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1100" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="1146" fill="#252b34" font-size="20" font-weight="400">若无法打开 X，我会交叉核实原文、发帖时间和原帖链接。</text>
+<text x="298" y="1184" fill="#252b34" font-size="20" font-weight="400">证据不足时标记未核实。即使没有变化也照常汇报一次。</text>
+<rect x="294" y="1207" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1245" fill="#3466aa" font-size="19" font-weight="600">05   维护原任务 · 按需选择一句</text>
+<rect x="548" y="1281" width="577" height="54" rx="19" fill="#edf0f4"/>
+<text x="568" y="1316" fill="#20262e" font-size="21" font-weight="400">查看 Codex 额度重置监控的当前设置和下次运行时间。</text>
+<rect x="297" y="1353" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1372" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1373" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="1419" fill="#252b34" font-size="20" font-weight="400">当前为每天 09:00 至 23:00，每 2 小时。下次为 17:00。</text>
+<rect x="569" y="1440" width="556" height="54" rx="19" fill="#edf0f4"/>
+<text x="589" y="1475" fill="#20262e" font-size="21" font-weight="400">立即执行一次 Codex 额度重置监控，保留定时计划。</text>
+<rect x="297" y="1512" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1531" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1532" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="1578" fill="#252b34" font-size="20" font-weight="400">本次只发一份报告，原计划不变。</text>
+<rect x="527" y="1599" width="598" height="54" rx="19" fill="#edf0f4"/>
+<text x="547" y="1634" fill="#20262e" font-size="21" font-weight="400">将 Codex 额度重置监控改为每小时一次，保留原时间段。</text>
+<rect x="297" y="1671" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1690" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1691" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="1737" fill="#087458" font-size="20" font-weight="600">原任务已调整，未新增任务。请核对下次执行时间。</text>
+<rect x="654" y="1758" width="471" height="54" rx="19" fill="#edf0f4"/>
+<text x="674" y="1793" fill="#20262e" font-size="21" font-weight="400">暂停 Codex 额度重置监控，保留任务设置。</text>
+<rect x="297" y="1830" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1849" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1850" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="1896" fill="#252b34" font-size="20" font-weight="400">已暂停。以后需要时可恢复。</text>
+<rect x="569" y="1917" width="556" height="54" rx="19" fill="#edf0f4"/>
+<text x="589" y="1952" fill="#20262e" font-size="21" font-weight="400">恢复 Codex 额度重置监控，并告诉我下次执行时间。</text>
+<rect x="297" y="1989" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2008" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2009" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="2055" fill="#087458" font-size="20" font-weight="600">已恢复。下次执行时间为今天 16:00。</text>
+<rect x="294" y="2078" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="2116" fill="#3466aa" font-size="19" font-weight="600">06   只在确定不再需要时删除</text>
+<rect x="476" y="2152" width="649" height="54" rx="19" fill="#edf0f4"/>
+<text x="496" y="2187" fill="#20262e" font-size="21" font-weight="400">删除名为「Codex 额度重置监控」的任务，其他任务保持不变。</text>
+<rect x="297" y="2224" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2243" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2244" fill="#252b34" font-size="18" font-weight="650">Dot</text>
+<text x="298" y="2290" fill="#252b34" font-size="20" font-weight="400">已核对目标任务。删除后请在任务列表确认它已移除。</text>
+<rect x="292" y="2327" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="2366" fill="#687480" font-size="19" font-weight="400">向 Dot 发送消息</text>
+<text x="318" y="2405" fill="#687480" font-size="17" font-weight="400">＋     自动化任务</text>
+<rect x="1073" y="2373" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="2400" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="2463" rx="0" fill="#f5f6f8"/>
+<rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
+<rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
+<rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
+<text x="25" y="101" fill="#20262e" font-size="19" font-weight="400">＋   新对话</text>
+<text x="25" y="146" fill="#20262e" font-size="19" font-weight="400">⌕    搜索</text>
+<text x="25" y="191" fill="#20262e" font-size="19" font-weight="400">◇   自动化</text>
+<text x="25" y="260" fill="#697483" font-size="17" font-weight="600">定时任务</text>
+<path d="M26 288h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="305" fill="#1c2734" font-size="19" font-weight="600">我的任务</text>
+<rect x="15" y="324" width="225" height="46" rx="11" fill="#dde7f5"/>
+<text x="42" y="354" fill="#234d86" font-size="18" font-weight="600">Codex 额度重置监控</text>
+<text x="42" y="405" fill="#687480" font-size="18" font-weight="400">每周简报</text>
+<path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">历史对话</text>
+<text x="25" y="2415" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">Codex 额度重置监控</text>
+<rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
+<text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>
+<rect x="254" y="76" width="926" height="1" rx="0" fill="#dfe4ea"/>
+</svg>
