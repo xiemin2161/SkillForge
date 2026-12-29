@@ -112,7 +112,7 @@
     },
     "codex-execution-guard": {
       "legacy": [],
-      "version": "1.1.0",
+      "version": "1.2.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -136,6 +136,20 @@
           "SKILL.md": {
             "executable": false,
             "sha256": "8ea9bc008664813e49b906a2f8553d550a3d1a0a2b629d46c235cd3525a0764d"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "583ceec1bd7315e8b038c995852504f18784644550aba4c0d3bf5f6862951d86"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "319e0334bb6d9dfc6893428e881b1eac82c0b1d62c648c153c332f027c0274a9"
           },
           "scripts/guard.py": {
             "executable": false,
