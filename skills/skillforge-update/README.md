@@ -1,4 +1,4 @@
-# SkillForge 技能更新 1.0.2
+# SkillForge 技能更新 1.0.3
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -35,3 +35,7 @@ python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.code
 如果更新中断，先检查同级备份目录及对应的 `record.json`、`original/`，保留所有原件。若目标技能目录已缺失，可核实对应 `original/` 后恢复其原位置。更新锁只应在确认进程已结束、状态已核对后移除。重新开始宿主会话可以核对新版本是否被加载。
 
 本技能的完整执行要求见 [SKILL.md](SKILL.md)。
+
+## 开发与参考来源
+
+自行开发。使用 SkillForge 的版本清单与文件指纹识别可安全更新的安装项。

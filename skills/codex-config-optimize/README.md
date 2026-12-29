@@ -1,4 +1,4 @@
-# Codex 配置优化 1.3.0
+# Codex 配置优化 1.3.1
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -67,3 +67,8 @@ python3 -B scripts/registry.py /path/to/before.jsonl /path/to/after.jsonl
 在 Codex 对话框发送上面的完整句子。默认仅查本机当前配置根的 sessions，仅读取会话，不上传记录。也可以进入本技能目录运行 `python3 -B scripts/usage.py --hours 168`。省略参数查 24 小时，自定区间用 `--since 2026-01-01T00:00:00+08:00 --until 2026-01-02T00:00:00+08:00`，含起点、不含终点。建议 Python 3.11 以上。
 
 先看 groups.all。缓存率用 cached 除以 cached 与 uncached 之和，分母为零时未知。unknown_cache_input 单列。按会话和累计总量去重，缺少可核对用量的事件跳过。按修改时间筛选文件，归档、时间戳不准或缺记录会漏计。project 编号只在单次统计内有效。工具文本按字节计，不包含图片成本。latest_limits 是各额度桶最后一次可见读数，不能归因到某项目或据此估算费用。
+
+## 开发与参考来源
+
+- 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)，审查全局指令、技能及模型配置，提出最小修改。
+- 参考 @poteto 的 [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md)，将适合机械核验的文字规则转为参数或脚本检查。

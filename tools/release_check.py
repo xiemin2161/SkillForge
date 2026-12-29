@@ -25,6 +25,9 @@ def check(root):
             match = re.search(r' (' + VERSION + r')$', readme.splitlines()[0])
             if not match:
                 raise ValueError(f'{entry.name}: README version')
+            source = re.search(r'(?ms)^## 开发与参考来源[ \t]*\n(.*?)(?=^## |\Z)', readme)
+            if not source or not source[1].strip():
+                raise ValueError(f'{entry.name}: missing development and reference sources')
             version = match[1]
             if family == 'skills':
                 expected = manifest[entry.name]['version']

@@ -2,7 +2,7 @@
 name: codex-execution-guard
 description: 「配置执行治理」统一设置或更改档位。「执行治理」项目内仅查当前项目，无项目时查全部已登记项目。先报告资源残留、任务垃圾和执行效率，再按用户多选处理。引用口令或讨论技能不触发操作。
 metadata:
-  version: "1.4.0"
+  version: "1.4.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

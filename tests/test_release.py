@@ -19,7 +19,10 @@ class ReleaseTests(unittest.TestCase):
             check(root)
             f = root/'automations/codex-reset-monitor/README.md'
             original = f.read_text()
-            for broken in (original.replace('1.0.0', '0.0.0', 1),
+            version = original.splitlines()[0].split()[-1]
+            for broken in (original.replace(version, '0.0.0', 1),
+                           original.replace('## 开发与参考来源', '## 其他'),
+                           original.split('## 开发与参考来源')[0] + '## 开发与参考来源\n',
                            original.replace('![', '['), original + '[broken](missing.txt)',
                            original + '/'+ 'Users/'+'sample/private'):
                 f.write_text(broken)

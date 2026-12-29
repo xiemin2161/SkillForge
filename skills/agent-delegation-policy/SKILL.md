@@ -2,7 +2,7 @@
 name: agent-delegation-policy
 description: 高风险任务主动质疑关键假设。子智能体派发模式（按需派发或全量委派）、重要任务独立验收和模型档位设置；单独发送「修改子智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时配置。
 metadata:
-  version: "1.6.0"
+  version: "1.6.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

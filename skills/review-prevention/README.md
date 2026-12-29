@@ -1,4 +1,4 @@
-# 自动复盘与防错 1.0.0
+# 自动复盘与防错 1.0.1
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -13,3 +13,8 @@
 看每个根因的独立事件数和最多三项建议。一次任务的重试只算一次。证据不足不新增长期规则，单次重大风险仍会提示。
 
 回复「只看方案」停止，或回复「仅实施第 1 项，添加回归测试」。查看失败样例和正常对照结果。测试暴露业务错误时另行决定是否修复。无法复现时不能宣称已防止。写全局规则或记忆须分别授权。
+
+## 开发与参考来源
+
+- 参考 @poteto 的 [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md)，从多次独立发生的问题中提炼改进建议。
+- 参考 @poteto 的 [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md)，把重复错误转化为回归测试或配置校验。

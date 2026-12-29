@@ -1,4 +1,4 @@
-# 执行治理 1.4.0
+# 执行治理 1.4.1
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -77,3 +77,7 @@ test ! -e "$dest" && test ! -L "$dest" && cp -R skills/codex-execution-guard "$r
 在项目对话中发送「执行治理」只检查当前项目，在无项目对话中发送「执行治理」检查全部登记项目。报告后可回复「只优化后续重复读取，保留文件和进程」。检查不会自动清理。
 
 在本技能目录可运行 `python3 -B scripts/focus.py job.log --term timeout --limit 24`，把 job.log 换成已授权且不含敏感内容的 UTF-8 文本路径。脚本不脱敏。按行号回查原文，或用 `--start 100 --width 500` 从第 100 行重新筛选。零命中仅显示末尾，不能证明成功。
+
+## 开发与参考来源
+
+参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/)，借鉴临时文件清理、进程与资源管理、事实核验和减少重复测试的思路。

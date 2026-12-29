@@ -1,4 +1,4 @@
-# Codex 额度重置监控 · 1.0.0
+# Codex 额度重置监控 · 1.0.1
 
 [打开完整提示词](PROMPT.md) · [查看模拟对话长图](tutorial.svg) · [返回自动化任务库](../README.md)
 
@@ -53,3 +53,7 @@
 同时检查 [Codex Resets](https://codex-resets.com/)、[WhenReset](https://whenreset.wiki/zh/)、[CodexReset.ai](https://codexreset.ai/)、[Codex Reset](https://codex-reset.com/)、[Will Codex Resets](https://willcodexresets.com/next-codex-reset)、[GPT Resets](https://gpt-resets.com/) 和 [NextReset](https://nextreset.org/tibo-updates/)。第三方预测不能替代官方确认。
 
 需要目标环境支持定时任务、公开网页检索和报告投递。网页可能受访问限制，预测也可能缺失或过期。此模板不提供后台服务，不保证所有来源始终可读。
+
+## 开发与参考来源
+
+自行开发（基于维护者提供的 Dot 任务）。Tibo 的公开动态和第三方追踪网站是任务运行时查询的数据源。
