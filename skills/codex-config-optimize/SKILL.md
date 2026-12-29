@@ -2,7 +2,7 @@
 name: codex-config-optimize
 description: 用户独立发送「优化配置」时，优化当前机器的 Codex 全局配置、常驻上下文和实际用量；亦用于明确要求审查或优化 Codex 自身全局配置。排除应用、项目、服务器等其他配置优化。
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
@@ -52,3 +52,7 @@ metadata:
 ## 6. 交付
 
 说明本机实际变更及路径、备份与准确恢复方式、减少的注册数量/上下文大小、实测 token 和缓存/额度的对照及口径、保留能力的使用方式、独立验收结果及未测项目。已优化且无新增问题时说明无需再改。避免完整打印配置、归档内容、私有历史和凭据。
+
+## 本机用量分析
+
+按明确请求用 [usage.py](scripts/usage.py) 只读分析本机用量，先看未缓存输入、输出及工具文本，再按会话长度、模型、强度和子任务定位。不同分组重叠，推理属于输出。额度只报对应窗口快照，不换算节省比例。仅请求分析时不写入。

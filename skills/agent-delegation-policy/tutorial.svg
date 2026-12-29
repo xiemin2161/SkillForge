@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="3189" viewBox="0 0 1180 3189" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>子智能体调度管理 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="3409" viewBox="0 0 1180 3409" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>子智能体调度管理 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
 <rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
 <text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   谁来执行任务</text>
 <rect x="915" y="187" width="210" height="54" rx="19" fill="#edf0f4"/>
@@ -100,12 +100,18 @@
 <text x="298" y="2940" fill="#252b34" font-size="20" font-weight="400">已保留模型档位。无法派发时会报告阻塞，未经允许不自行接手。</text>
 <text x="298" y="2978" fill="#985207" font-size="20" font-weight="400">也可单独发送以下任意一句进入设置，三句不用连发。</text>
 <text x="298" y="3016" fill="#252b34" font-size="20" font-weight="400">修改智能体调度   /   设置智能体调度档位   /   重新设置智能体调度档位</text>
-<rect x="292" y="3053" width="841" height="98" rx="22" fill="#f5f6f8"/>
-<text x="318" y="3092" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
-<text x="318" y="3131" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
-<rect x="1073" y="3099" width="37" height="37" rx="19" fill="#20262e"/>
-<text x="1083" y="3126" fill="white" font-size="24" font-weight="400">↑</text>
-<rect x="0" y="0" width="254" height="3189" rx="0" fill="#f5f6f8"/>
+<text x="298" y="3070" fill="#12634e" font-size="19" font-weight="600">精简派发信息 · 示例</text>
+<rect x="490" y="3091" width="642" height="54" rx="18" fill="#f0f2f5"/>
+<text x="1108" y="3125" text-anchor="end" font-size="19">请独立验收这次发布，只报告阻塞项和证据。</text>
+<text x="298" y="3184" font-size="18" fill="#12634e">Codex</text>
+<text x="298" y="3215" font-size="20">交给独立验收者，提供版本、入口和授权范围。</text>
+<text x="298" y="3247" font-size="20">若缺少发布回执，会标明未核验。</text>
+<rect x="292" y="3273" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="3312" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
+<text x="318" y="3351" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
+<rect x="1073" y="3319" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="3346" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="3409" rx="0" fill="#f5f6f8"/>
 <rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
 <rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
 <rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
@@ -120,7 +126,7 @@
 <text x="42" y="405" fill="#687480" font-size="18" font-weight="400">整理相片</text>
 <path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
 <text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">山间日记</text>
-<text x="25" y="3141" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="25" y="3361" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
 <text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">子智能体调度管理</text>
 <rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
 <text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>

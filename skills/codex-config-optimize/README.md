@@ -1,4 +1,4 @@
-# Codex 配置优化 1.2.0
+# Codex 配置优化 1.3.0
 
 [查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
 
@@ -59,3 +59,11 @@ python3 -B scripts/registry.py /path/to/before.jsonl /path/to/after.jsonl
 ```
 
 查看 saved（输入减少量）和 input_percent（输入降幅）。负数代表增加。缓存和输出单列。context_changed 或 tools_changed 为真时还要核对具体差异。脚本不能确定所有因果关系，不支持的日志结构按未测处理。quota_saved 为 null 表示没有可归因的额度数据，不能当作零。
+
+## 本机用量分析
+
+在 Codex 中发送「优化配置，分析最近七天的额度消耗，先给方案」
+
+在 Codex 对话框发送上面的完整句子。默认仅查本机当前配置根的 sessions，仅读取会话，不上传记录。也可以进入本技能目录运行 `python3 -B scripts/usage.py --hours 168`。省略参数查 24 小时，自定区间用 `--since 2026-01-01T00:00:00+08:00 --until 2026-01-02T00:00:00+08:00`，含起点、不含终点。建议 Python 3.11 以上。
+
+先看 groups.all。缓存率用 cached 除以 cached 与 uncached 之和，分母为零时未知。unknown_cache_input 单列。按会话和累计总量去重，缺少可核对用量的事件跳过。按修改时间筛选文件，归档、时间戳不准或缺记录会漏计。project 编号只在单次统计内有效。工具文本按字节计，不包含图片成本。latest_limits 是各额度桶最后一次可见读数，不能归因到某项目或据此估算费用。
