@@ -6,7 +6,7 @@
 
 | 技能 | 版本 | 用途 | 触发方式 |
 | --- | --- | --- | --- |
-| [执行治理](skills/codex-execution-guard/README.md) | 1.2.0 | 先报告资源残留、任务垃圾与执行效率，再按类别多选处理 | 「配置执行治理」「执行治理」 |
+| [执行治理](skills/codex-execution-guard/README.md) | 1.3.0 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理 | 「配置执行治理」「执行治理」 |
 | [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.3.0 | 按需派发或全量委派，支持配置组、自定义档位及重要任务独立验收 | 「修改子智能体调度」或必要的子智能体调度 |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
 | [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |

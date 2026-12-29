@@ -45,3 +45,36 @@ class GuardTest(unittest.TestCase):
         self.invoke("set", "2", ok=False)
         self.assertTrue(self.config.is_symlink())
         self.assertEqual(other.read_text(), "invalid")
+
+    def scope(self, cwd, *args):
+        script = Path(__file__).resolve().parents[1] / "skills/codex-execution-guard/scripts/scope.py"
+        output = subprocess.check_output([sys.executable, str(script), *args],
+                                         env=dict(os.environ, CODEX_HOME=str(self.home)), cwd=cwd)
+        return json.loads(output)
+
+    def test_scope(self):
+        a, b = (self.home.resolve() / name for name in ("one", "two"))
+        (a / "sub").mkdir(parents=True)
+        b.mkdir()
+        state = {"local-projects": {"a": {"rootPaths": [str(a), str(b), str(a)]}}}
+        (self.home / ".codex-global-state.json").write_text(json.dumps(state))
+        self.assertEqual(self.scope(a / "sub")["roots"], [str(a)])
+        self.assertEqual(self.scope(b, "--root", str(a))["roots"], [str(a)])
+        self.assertEqual(self.scope(a, "--root", str(b / "missing"))["roots"], [])
+        self.assertEqual(self.scope(self.home, "--projectless")["roots"], [str(a), str(b)])
+        (a / "sub/.git").touch()
+        self.assertEqual(self.scope(a / "sub")["roots"], [str(a / "sub")])
+
+    def test_unknown_scope(self):
+        (self.home / ".codex-global-state.json").write_text("broken")
+        result = self.scope(self.home)
+        self.assertEqual(result["mode"], "unknown")
+        self.assertEqual(result["roots"], [])
+        self.assertTrue(result["warnings"])
+
+    @unittest.skipIf(sys.version_info < (3, 11), "tomllib")
+    def test_config_scope(self):
+        root = self.home.resolve() / "repo"
+        root.mkdir()
+        (self.home / "config.toml").write_text(f"[projects.'{root}']\n")
+        self.assertEqual(self.scope(self.home, "--projectless")["roots"], [str(root)])
