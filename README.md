@@ -10,13 +10,17 @@
 
 ## Automations · 自动化任务库
 
-| 模板 | 版本 | 在哪里用 | 快捷入口 |
-| --- | --- | --- | --- |
-| [Codex 额度重置监控](automations/codex-reset-monitor/README.md) | 1.0.0 | Dot · 北京时间每天 09:00 至 23:00，每 2 小时一次 | [完整提示词](automations/codex-reset-monitor/PROMPT.md) · [看图](automations/codex-reset-monitor/tutorial.svg) |
+| 模板 | 版本 | 在哪里用 | 快捷入口 | 开发与参考来源 |
+| --- | --- | --- | --- | --- |
+| [Codex 额度重置监控](automations/codex-reset-monitor/README.md) | 1.0.0 | Dot · 北京时间每天 09:00 至 23:00，每 2 小时一次 | [完整提示词](automations/codex-reset-monitor/PROMPT.md) · [看图](automations/codex-reset-monitor/tutorial.svg) | 自行开发（基于维护者提供的 Dot 任务） |
 
 打开[完整提示词](automations/codex-reset-monitor/PROMPT.md)，复制代码块全文到 Dot 对话中发送。模板会要求每轮汇总一次官方动态和第三方预测，不查询个人账户。仅浏览仓库不会创建任务。
 
 ## Prompts · 提示词库
+
+| 提示词 | 版本 | 适用场景 | 快捷入口 | 开发与参考来源 |
+| --- | --- | --- | --- | --- |
+| 暂无独立条目 | — | — | — | — |
 
 [查看一次性提示词目录](prompts/README.md)。这里预留给直接复制到对话中使用的独立提示词。
 
