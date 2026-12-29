@@ -3,7 +3,7 @@
   "skills": {
     "agent-delegation-policy": {
       "legacy": [],
-      "version": "1.8.1",
+      "version": "1.9.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -257,6 +257,36 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "f4c6afec9cd31d919747db6ab42f9a3599f8db5d58c54ef35e1cd97ca420f7fb"
+          }
+        },
+        "1.9.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ce4298d9aee2bbd8688bd59ae4d1299732ddfd39ee7776539645dfbbe98c6318"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c9b5c3c1aa10b630b6773500291b72d3c3c61d4c0d06a94304329aa18026498a"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "2a42e909764ddda7b0bda2013efde38dd68b6338f7250fee787b6511ced0669d"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "888a286c6cd93f876638485dfc2bfde14eec812dc9f4c0f41456522f11bc7454"
           }
         }
       }

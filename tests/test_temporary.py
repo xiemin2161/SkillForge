@@ -53,3 +53,39 @@ class TemporaryTests(unittest.TestCase):
             run('stop')
             self.assertFalse(run('status')['active'])
             self.assertFalse((root/'agent-delegation-policy.json').exists())
+
+    def test_global_fallback(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            other = root/'other'
+            other.mkdir()
+            def run(action='status', project=root, thread='a', until=None, elapsed=0):
+                return apply(action, root, project, thread, until,
+                             lambda: self.now+elapsed, no_project=project is None)
+            self.assertEqual(run('start', None, until='18:00')['scope'], 'global')
+            self.assertEqual(run('start', until='17:00')['scope'], 'local')
+            self.assertEqual(run(elapsed=1799)['remaining_seconds'], 1)
+            for kwargs in [dict(project=other), dict(thread='b'), dict(elapsed=1800),
+                           dict(project=None)]:
+                self.assertEqual(run(**kwargs)['scope'], 'global')
+            self.assertFalse(run(elapsed=5400)['active'])
+            self.assertEqual(run('stop')['scope'], 'global')
+            self.assertEqual(run('stop')['scope'], 'global')
+            run('start', until='19:00')
+            self.assertEqual(run(elapsed=5400)['scope'], 'local')
+            self.assertFalse(run('stop', None)['active'])
+            self.assertEqual(run()['scope'], 'local')
+            self.assertFalse(run('stop')['active'])
+
+    def test_explicit_scope_required(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for project, flag in [(None, False), (root, True)]:
+                with self.assertRaises(ValueError):
+                    apply('start',root,project,'a','18:00',lambda:self.now,no_project=flag)
+            self.assertFalse((root/'temporary-delegation').exists())
+            folder = root/'temporary-delegation'
+            folder.mkdir()
+            (folder/'global.json').symlink_to(root/'missing')
+            with self.assertRaises(ValueError):
+                apply('start',root,None,'','18:00',lambda:self.now,no_project=True)
