@@ -2,7 +2,7 @@
 name: update-all-skills
 description: 用户单独发送「更新技能」或「更新skill」时，检查当前本机所有已安装及归档技能的官方来源，并安全更新可更新的技能；明确要求仅检查本机全部技能时只读。SkillForge 专门口令、单技能更新和讨论引用按各自任务处理。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

@@ -2,7 +2,7 @@
 name: codex-config-optimize
 description: 用户独立发送「优化配置」时，优化当前机器的 Codex 全局配置、常驻上下文和实际用量；亦用于明确要求审查或优化 Codex 自身全局配置。排除应用、项目、服务器等其他配置优化。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

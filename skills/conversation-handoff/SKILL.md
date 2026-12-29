@@ -2,7 +2,7 @@
 name: conversation-handoff
 description: 当用户单独发送「开始交接」时，将当前 Codex 项目的剩余工作实际交给同一项目、同一工作目录的新对话，核实投递及目标模式后标记旧对话。讨论、引用或编辑触发词时不执行交接。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

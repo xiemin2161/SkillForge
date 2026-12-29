@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="3189" viewBox="0 0 1180 3189" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>子智能体调度管理 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   谁来执行任务</text>
+<rect x="915" y="187" width="210" height="54" rx="19" fill="#edf0f4"/>
+<text x="935" y="222" fill="#20262e" font-size="21" font-weight="400">修改子智能体调度</text>
+<rect x="297" y="259" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="278" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="279" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="325" fill="#252b34" font-size="20" font-weight="400">请选择派发模式。这里只调整子智能体，不改变主对话模型。</text>
+<text x="298" y="363" fill="#252b34" font-size="20" font-weight="400">1   按需派发    普通任务直接完成，确有需要再派发。</text>
+<text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">2   全量委派    主对话负责协调和汇报，子智能体执行任务。</text>
+<rect x="1000" y="422" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="457" fill="#20262e" font-size="21" font-weight="400">按需派发</text>
+<rect x="297" y="494" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="513" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="514" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="560" fill="#252b34" font-size="20" font-weight="400">模型怎么选？回复「现成配置组」一次配好，或「按档位配置」逐档选。</text>
+<rect x="978" y="581" width="147" height="54" rx="19" fill="#edf0f4"/>
+<text x="998" y="616" fill="#20262e" font-size="21" font-weight="400">现成配置组</text>
+<rect x="294" y="671" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="709" fill="#3466aa" font-size="19" font-weight="600">02   一次配置五档</text>
+<rect x="297" y="729" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="748" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="749" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="795" fill="#252b34" font-size="20" font-weight="400">以下依次列出简单、中等、高难三档的模型和思考强度。</text>
+<text x="298" y="833" fill="#252b34" font-size="20" font-weight="400">配置 1   平衡</text>
+<text x="298" y="871" fill="#252b34" font-size="20" font-weight="400">gpt-6-luna / max     gpt-6.1-terra / medium     gpt-6.2-sol </text>
+<text x="298" y="904" fill="#252b34" font-size="20" font-weight="400">/ high</text>
+<text x="298" y="942" fill="#252b34" font-size="20" font-weight="400">配置 2   节省</text>
+<text x="298" y="980" fill="#252b34" font-size="20" font-weight="400">gpt-6-luna / max     gpt-6.1-terra / low     gpt-6.2-sol / m</text>
+<text x="298" y="1013" fill="#252b34" font-size="20" font-weight="400">edium</text>
+<text x="298" y="1051" fill="#252b34" font-size="20" font-weight="400">配置 3   质量</text>
+<text x="298" y="1089" fill="#252b34" font-size="20" font-weight="400">gpt-6.1-terra / high     gpt-6.2-sol / high     gpt-6.3-astr</text>
+<text x="298" y="1122" fill="#252b34" font-size="20" font-weight="400">a / xhigh</text>
+<text x="298" y="1160" fill="#252b34" font-size="20" font-weight="400">三组的特别困难档、正式验收档都继承主对话。仅可选择本机支持的组。</text>
+<rect x="1016" y="1181" width="109" height="54" rx="19" fill="#edf0f4"/>
+<text x="1036" y="1216" fill="#20262e" font-size="21" font-weight="400">配置 2</text>
+<rect x="297" y="1253" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1272" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1273" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1319" fill="#087458" font-size="20" font-weight="600">已保存「按需派发」和「配置 2」。重要任务仍需独立验收。</text>
+<rect x="294" y="1342" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1380" fill="#3466aa" font-size="19" font-weight="600">03   另一种选择 · 自定义档位</text>
+<rect x="915" y="1416" width="210" height="54" rx="19" fill="#edf0f4"/>
+<text x="935" y="1451" fill="#20262e" font-size="21" font-weight="400">修改子智能体调度</text>
+<rect x="297" y="1488" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1507" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1508" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1554" fill="#252b34" font-size="20" font-weight="400">请选择派发模式。</text>
+<rect x="1000" y="1575" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="1610" fill="#20262e" font-size="21" font-weight="400">全量委派</text>
+<rect x="297" y="1647" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1666" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1667" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1713" fill="#252b34" font-size="20" font-weight="400">所有执行任务都会派发。请选择模型配置方式。</text>
+<rect x="978" y="1734" width="147" height="54" rx="19" fill="#edf0f4"/>
+<text x="998" y="1769" fill="#20262e" font-size="21" font-weight="400">按档位配置</text>
+<rect x="297" y="1806" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1825" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1826" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1872" fill="#252b34" font-size="20" font-weight="400">依次选择简单、中等、高难档的模型，再从支持的强度中选一项。</text>
+<text x="298" y="1910" fill="#252b34" font-size="20" font-weight="400">特别困难和正式验收可分别选择继承或固定模型。以下为示例。</text>
+<rect x="762" y="1931" width="363" height="54" rx="19" fill="#edf0f4"/>
+<text x="782" y="1966" fill="#20262e" font-size="21" font-weight="400">简单用 gpt-6-luna，强度 max</text>
+<rect x="297" y="2003" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2022" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2023" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2069" fill="#252b34" font-size="20" font-weight="400">已记录简单档。下一步请选择中等档模型。全部选完才保存。</text>
+<rect x="314" y="2090" width="811" height="54" rx="19" fill="#edf0f4"/>
+<text x="334" y="2125" fill="#20262e" font-size="21" font-weight="400">中等用 gpt-6.1-terra，强度 medium，高难用 gpt-6.2-sol，强度 high</text>
+<rect x="297" y="2162" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2181" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2182" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2228" fill="#252b34" font-size="20" font-weight="400">特别困难档和正式验收档各选「继承主对话」或「固定模型和强度」。</text>
+<rect x="745" y="2249" width="380" height="54" rx="19" fill="#edf0f4"/>
+<text x="765" y="2284" fill="#20262e" font-size="21" font-weight="400">特别困难继承，正式验收用固定模型</text>
+<rect x="297" y="2321" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2340" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2341" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2387" fill="#252b34" font-size="20" font-weight="400">请选择验收模型和思考强度。无法核验的组合不能保存。</text>
+<rect x="1042" y="2408" width="83" height="54" rx="19" fill="#edf0f4"/>
+<text x="1062" y="2443" fill="#20262e" font-size="21" font-weight="400">取消</text>
+<rect x="297" y="2480" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2499" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2500" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2546" fill="#087458" font-size="20" font-weight="600">已取消，原来的派发模式和五档配置都保留。也可以在配置时跳过。</text>
+<rect x="294" y="2569" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="2607" fill="#3466aa" font-size="19" font-weight="600">04   查看、局部修改与旧口令</text>
+<rect x="724" y="2643" width="401" height="54" rx="19" fill="#edf0f4"/>
+<text x="744" y="2678" fill="#20262e" font-size="21" font-weight="400">查看当前子智能体调度配置，不要修改</text>
+<rect x="297" y="2715" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2734" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2735" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2781" fill="#252b34" font-size="20" font-weight="400">当前为按需派发，配置 2。仅查看不会改动配置。</text>
+<rect x="682" y="2802" width="443" height="54" rx="19" fill="#edf0f4"/>
+<text x="702" y="2837" fill="#20262e" font-size="21" font-weight="400">只把派发模式改为全量委派，保留模型档位</text>
+<rect x="297" y="2874" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2893" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2894" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2940" fill="#252b34" font-size="20" font-weight="400">已保留模型档位。无法派发时会报告阻塞，未经允许不自行接手。</text>
+<text x="298" y="2978" fill="#985207" font-size="20" font-weight="400">也可单独发送以下任意一句进入设置，三句不用连发。</text>
+<text x="298" y="3016" fill="#252b34" font-size="20" font-weight="400">修改智能体调度   /   设置智能体调度档位   /   重新设置智能体调度档位</text>
+<rect x="292" y="3053" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="3092" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
+<text x="318" y="3131" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
+<rect x="1073" y="3099" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="3126" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="3189" rx="0" fill="#f5f6f8"/>
+<rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
+<rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
+<rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
+<text x="25" y="101" fill="#20262e" font-size="19" font-weight="400">＋   新对话</text>
+<text x="25" y="146" fill="#20262e" font-size="19" font-weight="400">⌕    搜索</text>
+<text x="25" y="191" fill="#20262e" font-size="19" font-weight="400">◇   技能</text>
+<text x="25" y="260" fill="#697483" font-size="17" font-weight="600">项目</text>
+<path d="M26 288h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="305" fill="#1c2734" font-size="19" font-weight="600">海风相册</text>
+<rect x="15" y="324" width="225" height="46" rx="11" fill="#dde7f5"/>
+<text x="42" y="354" fill="#234d86" font-size="18" font-weight="600">子智能体调度管理</text>
+<text x="42" y="405" fill="#687480" font-size="18" font-weight="400">整理相片</text>
+<path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">山间日记</text>
+<text x="25" y="3141" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">子智能体调度管理</text>
+<rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
+<text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>
+<rect x="254" y="76" width="926" height="1" rx="0" fill="#dfe4ea"/>
+</svg>

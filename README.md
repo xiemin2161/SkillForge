@@ -4,27 +4,31 @@
 
 ## 技能目录
 
-| 技能 | 版本 | 用途 | 触发方式 |
+首次使用请先按下方步骤安装。安装后，在 Codex 对话输入框发送下表中的一句话，不要输入引号或括号。点击技能名称可查看分步示例。
+
+只查一个项目时，在该项目对话中发送「执行治理」。查全部已登记项目时，在不属于任何项目的对话中发送「执行治理」。
+
+| 技能 | 版本 | 用途 | 在 Codex 对话中发送 |
 | --- | --- | --- | --- |
-| [执行治理](skills/codex-execution-guard/README.md) | 1.3.0 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理 | 「配置执行治理」「执行治理」 |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.3.0 | 按需派发或全量委派，支持配置组、自定义档位及重要任务独立验收 | 「修改子智能体调度」或必要的子智能体调度 |
-| [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.0.0 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，或明确要求审查/优化 Codex 全局配置 |
-| [对话交接](skills/conversation-handoff/README.md) | 1.0.0 | 将未完成工作交给同项目、同目录的新对话并核验 | 单独发送「开始交接」 |
-| [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.0 | 检查本机已安装和归档技能，并安全更新可信来源 | 单独发送「更新技能」或「更新skill」；也支持仅检查 |
-| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.1 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 「检查 SkillForge 技能更新」或「更新 SkillForge 技能」 |
+| [执行治理](skills/codex-execution-guard/README.md) · [看图](skills/codex-execution-guard/tutorial.svg) | 1.3.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理 | 换档发送「配置执行治理」，检查发送「执行治理」 |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) · [看图](skills/agent-delegation-policy/tutorial.svg) | 1.3.1 | 按需派发或全量委派，支持配置组、自定义档位及重要任务独立验收 | 单独发送「修改子智能体调度」 |
+| [Codex 配置优化](skills/codex-config-optimize/README.md) · [看图](skills/codex-config-optimize/tutorial.svg) | 1.0.1 | 检查并小幅优化本机 Codex 全局配置，保留能力和可恢复性 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 |
+| [对话交接](skills/conversation-handoff/README.md) · [看图](skills/conversation-handoff/tutorial.svg) | 1.0.1 | 将未完成工作交给同项目、同目录的新对话并核验 | 在待交接的原对话中单独发送「开始交接」 |
+| [本机全量技能更新](skills/update-all-skills/README.md) · [看图](skills/update-all-skills/tutorial.svg) | 1.0.1 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 |
+| [SkillForge 技能更新](skills/skillforge-update/README.md) · [看图](skills/skillforge-update/tutorial.svg) | 1.0.2 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 |
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
 ## 安装
 
-先将本仓库获取到本地并进入仓库目录：
+以下是 macOS / Linux 终端命令。先在终端运行下面两行，下载仓库并进入目录。已有仓库时直接进入仓库根目录。
 
 ```sh
 git clone https://github.com/xiemin2161/SkillForge.git
 cd SkillForge
 ```
 
-将需要的技能目录复制到当前 Codex 环境实际使用的技能目录。例如，若环境使用 `~/.codex/skills`：
+如果技能目录为 `~/.codex/skills`，先运行下面的第一行，再运行所需技能对应的一行。比如只安装执行治理，就运行前两行。整段运行会尝试安装六个技能并跳过已有同名目录。
 
 ```sh
 mkdir -p ~/.codex/skills
@@ -39,18 +43,21 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 复制前检查目标是否已有同名目录，以免覆盖已有文件。技能目录位置和发现方式取决于宿主与配置；按实际环境调整，并在新会话中确认技能已被发现。若希望简短口令自动触发，还需在生效的全局或项目 `AGENTS.md` 中配置相应路由，例如：
 
 ```markdown
+当用户发送「配置执行治理」或「执行治理」时，使用 codex-execution-guard 技能。
 按 agent-delegation-policy 技能的派发模式工作；默认按需派发，明确选择全量委派后才委派全部任务；当用户单独发送「修改子智能体调度」「修改智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时，使用该技能。
 当用户单独发送「优化配置」时，使用 codex-config-optimize 技能。
-当用户单独发送「开始交接」时，使用 conversation-handoff 技能。
-当用户单独发送「更新技能」或「更新skill」时，使用 update-all-skills；明确仅检查时保持只读。
-当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。
+当用户在待交接的原对话中单独发送「开始交接」时，使用 conversation-handoff 技能。
+当用户单独发送「更新技能」或「更新skill」时，使用 update-all-skills；用户要求「仅检查本机全部技能」时使用该技能只读检查。
+当用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，使用 skillforge-update 技能；发现可安全更新的已安装 SkillForge 技能时执行更新。明确要求「仅检查 SkillForge 技能更新」时只读。
 ```
 
 也可以在支持技能调用的宿主中明确点名技能。讨论、引用或编辑触发词不应被当成交接指令。
 
 ## 检查更新
 
-安装 skillforge-update 后，可直接运行以下命令（Python 3.10+）：
+安装 skillforge-update 后，在 Codex 中发送「仅检查 SkillForge 技能更新」查看版本。决定安装时发送「更新 SkillForge 技能」。注意，发送「检查 SkillForge 技能更新」也会自动安装可安全更新的版本。
+
+也可以在终端选择下面的一行运行（Python 3.10+）。只想查看时仅运行第一行。
 
 ```sh
 python3 ~/.codex/skills/skillforge-update/scripts/update.py --skills-dir ~/.codex/skills check
