@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/skillforge.png" width="132" height="132" alt="SkillForge 橙色键帽标志">
+</p>
+
 # SkillForge（技能工坊）
 
 按你希望 AI 完成工作的方式选择入口。安装技能、设置定时任务和复制一次性提示词分别使用不同的目录。
