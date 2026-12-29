@@ -3,7 +3,7 @@
   "skills": {
     "agent-delegation-policy": {
       "legacy": [],
-      "version": "1.6.1",
+      "version": "1.7.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -175,6 +175,28 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "9cab476926edaf3e11d5bbc6870f9d18a2f987802a0cccbbab8880a2505e1e2e"
+          }
+        },
+        "1.7.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "91ff6fc8fb4295eddfed26958bf475139687fd4794e8d884c55af7d01efc4a30"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c2221dec81c802d85ae35785eecfe41c714b4cf55b683557598b88ad87110891"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "de0c09f9328eb74a3dfcec0e4fc5bfc9cedb0d9ed78e149e04de1e169097d836"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "d9e5e301686c3c7c92f763c80606bf53e0c6485f6e8e26ef85ee061769dee9e2"
           }
         }
       }

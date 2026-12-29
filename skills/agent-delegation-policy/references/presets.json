@@ -67,5 +67,22 @@
     "acceptance": {
       "mode": "inherit"
     }
+  },
+  "满配·自主选模": {
+    "simple": {
+      "mode": "auto"
+    },
+    "medium": {
+      "mode": "auto"
+    },
+    "high": {
+      "mode": "auto"
+    },
+    "exceptional": {
+      "mode": "auto"
+    },
+    "acceptance": {
+      "mode": "auto"
+    }
   }
 }

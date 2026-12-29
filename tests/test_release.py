@@ -35,9 +35,12 @@ class ReleaseTests(unittest.TestCase):
 
     def test_presets(self):
         data = json.loads((ROOT/'skills/agent-delegation-policy/references/presets.json').read_text())
-        self.assertEqual(list(data), ['平衡', '节省', '质量'])
-        for tiers in data.values():
+        self.assertEqual(list(data), ['平衡', '节省', '质量', '满配·自主选模'])
+        for name, tiers in data.items():
             self.assertEqual(set(tiers), {'simple','medium','high','exceptional','acceptance'})
+            if name == '满配·自主选模':
+                self.assertTrue(all(tier == {'mode':'auto'} for tier in tiers.values()))
+                continue
             for key in ('exceptional', 'acceptance'):
                 self.assertEqual(tiers[key], {'mode':'inherit'})
         self.assertEqual(data['节省']['simple']['reasoning_effort'], 'max')
