@@ -2,14 +2,14 @@
 name: dot-imagegen
 description: 开启Dot生图、关闭Dot生图、查看Dot生图状态、恢复Dot生图继承。生效后自动处理自然语言单张和批量生图需求。支持配置Dot生图目录、查看Dot生图目录、恢复Dot生图默认目录。
 metadata:
-  version: "1.6.0"
+  version: "1.6.1"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
 
 # Dot 生图
 
-每次涉及本机设备的任务必须先执行 [本机调用及多设备绑定](references/dot-runtime.md) 中的「多台电脑与独立任务线程」，只读探针通过后以唯一批号绑定单独 Dot 任务线程；验证实际线程和目标环境后才读写项目。并行的其他电脑任务保持自己的线程与路径。
+启用模式或涉及本机设备的任务遇到缺少授权时，按本机流程「未授权时主动发送连接卡片」实际请求原生连接卡片并核对送达，等待用户授权后复查。每次涉及本机设备的任务必须先执行 [本机调用及多设备绑定](references/dot-runtime.md) 中的「多台电脑与独立任务线程」，只读探针通过后以唯一批号绑定单独 Dot 任务线程；验证实际线程和目标环境后才读写项目。并行的其他电脑任务保持自己的线程与路径。
 
 在已登录的 Mac 使用 Codex CLI 的 tui_dots。独立安装即可使用，调用流程内置。遵守当前内容、权限和项目规则。引用口令、只问用法时不执行。
 
