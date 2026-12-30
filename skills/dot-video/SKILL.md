@@ -2,12 +2,14 @@
 name: dot-video
 description: 开启Dot视频、关闭Dot视频、查看Dot视频状态、恢复Dot视频继承、配置Dot视频目录、查看Dot视频目录、恢复Dot视频默认目录、验证Dot视频模型。用于调用 Dot 剪辑本地素材、字幕、转场、配音、合成、程序化动效和保存成片。仅在用户明确指定时另行验证原生 AI 视频模型。
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
 
 # Dot 视频制作与剪辑
+
+每次涉及本机设备的任务必须先执行 [本机调用及多设备绑定](references/dot-runtime.md) 中的「多台电脑与独立任务线程」，只读探针通过后以唯一批号绑定单独 Dot 任务线程；验证实际线程和目标环境后才读写项目。并行的其他电脑任务保持自己的线程与路径。
 
 独立安装。运行环境需登录 ChatGPT 且 Codex CLI 支持 tui_dots；本地素材处理需目标设备在线及 FFmpeg/ffprobe。遵循项目实际素材、导入入口与授权。现有订阅优先，额外付费或外部服务须用户明确授权。视频内的音乐亦只使用获准的来源及方法，保持用户素材和音频授权边界。
 
