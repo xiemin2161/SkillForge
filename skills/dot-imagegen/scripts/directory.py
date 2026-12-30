@@ -4,7 +4,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import subprocess
 import tempfile
 
 
@@ -62,10 +61,22 @@ def main():
                     parser.error("生图开关配置无效")
                 print("dot-imagegen" if enabled else "default")
                 return
-        mode = base / "skills/agent-delegation-policy/scripts/dot_mode.py"
-        flags = ["--project", str(root)] if root else ["--global"]
-        status = json.loads(subprocess.check_output(["python3", mode, "status", *flags]))
-        print("dot-imagegen" if status["enabled"] else "default")
+        # Optional interoperability with the dispatch mode's persisted settings.
+        # With no settings, standalone installation defaults to the usual image entry.
+        dispatch = base / "dot-mode"
+        if dispatch.is_symlink():
+            parser.error("调度开关目录不能是链接")
+        enabled = False
+        for source in (dispatch / key, dispatch / "global"):
+            if source.is_symlink():
+                parser.error("调度开关配置不能是链接")
+            if source.exists():
+                value = source.read_text().strip()
+                if value not in ("on", "off"):
+                    parser.error("调度开关配置无效")
+                enabled = value == "on"
+                break
+        print("dot-imagegen" if enabled else "default")
         return
     if args.rule and not root:
         parser.error("项目规范需要 --project")
@@ -108,5 +119,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, ValueError, TypeError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
+    except (OSError, ValueError, TypeError, KeyError, RuntimeError) as error:
         raise SystemExit(str(error))

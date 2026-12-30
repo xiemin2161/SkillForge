@@ -1,12 +1,3 @@
----
-name: dot-delegate
-description: 单发「验证Dot模型」或明确要求调用自己的 ChatGPT Dot、委托 Dot 并行并取回结果时使用。适用于已登录且支持 tui_dots 的本机 Codex CLI。
-metadata:
-  version: "1.2.1"
-  repository: "https://github.com/xiemin2161/SkillForge"
-  update-skill: "skillforge-update"
----
-
 # 本机调用 Dot
 
 ## 验证Dot模型
