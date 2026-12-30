@@ -891,6 +891,38 @@
         }
       }
     },
+    "dot-video": {
+      "legacy": [],
+      "version": "1.1.0",
+      "versions": {
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3098f339c60771dfb24e5874ad13acfee9f7374c6ac70ba4475cbda1ebf14a1b"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ec46b2a7b01bfea1a54cf7c32714be5bdf171264a0d0a015e265125597d3ad00"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c324e0ed4081491f557cb5034dd38c7df7c57b71a15e7ee0f4eaf601083cd3d7"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        }
+      }
+    },
     "project-acceptance": {
       "legacy": [],
       "version": "1.0.1",
