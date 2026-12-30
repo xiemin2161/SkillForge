@@ -3,7 +3,7 @@
   "skills": {
     "agent-delegation-policy": {
       "legacy": [],
-      "version": "1.11.0",
+      "version": "1.12.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -129,6 +129,60 @@
           "scripts/dot_mode.py": {
             "executable": false,
             "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.12.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "19fb7d9be2b8c41c107d56a067b5c9653edf596e82dfd6fd9995bd32af03c8d3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "0f84ba7ecd6e31d3d3b1f43275077a7723242b6cda3fb067e6fb8e672b552802"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "e19810cefe90f9eeed03f48f576e56be77834f84c0937cfe1ad28da0c19485bf"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
           },
           "scripts/temporary.py": {
             "executable": false,

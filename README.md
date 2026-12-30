@@ -39,7 +39,7 @@
 | [项目专属验收](skills/project-acceptance/README.md) | 1.0.1 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
 | [自动复盘与防错](skills/review-prevention/README.md) | 1.0.1 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
 | [执行治理](skills/codex-execution-guard/README.md) | 1.4.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.11.0 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」，Dot 发送「开启Dot模式」或「验证Dot模型」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.12.0 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」，Dot 发送「开启Dot模式」或「验证Dot模型」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 生图](skills/dot-imagegen/README.md) | 1.5.0 | 单张和批量生图，分项目保存 | 开启Dot生图 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.1 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
 | [对话交接](skills/conversation-handoff/README.md) | 1.2.1 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
@@ -48,7 +48,7 @@
 
 表中 @poteto 的原技能来自 [pstack](https://github.com/cursor/plugins/blob/main/pstack/README.md)，点击技能名可查看原始 SKILL.md。视频链接指向启发对应功能的提示词分享。
 
-**子智能体调度管理 1.11.0**　在项目中发送「临时满配」仅当前对话生效，在无项目对话中发送则全局生效。局部优先，到期后回到仍有效的全局或原配置。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，也可只为单项任务提速。
+**子智能体调度管理 1.12.0**　在项目中发送「临时满配」仅当前对话生效，在无项目对话中发送则全局生效。局部优先，到期后回到仍有效的全局或原配置。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，也可只为单项任务提速。
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
@@ -81,6 +81,7 @@ test ! -e ~/.codex/skills/skillforge-update && test ! -L ~/.codex/skills/skillfo
 复制前检查目标是否已有同名目录，以免覆盖已有文件。技能目录位置和发现方式取决于宿主与配置；按实际环境调整，并在新会话中确认技能已被发现。若希望简短口令自动触发，还需在生效的全局或项目 `AGENTS.md` 中配置相应路由，例如：
 
 ```markdown
+每次安排或复用任务前（含旧对话）运行 agent-delegation-policy/scripts/effective_mode.py，按宿主 project 或 no-project 参数选择范围。mode=dot 时调用技能内置 Dot 流程。
 单发「开启Dot模式」「退出Dot模式」「查看Dot模式」「恢复Dot模式继承」（忽略英文大小写和空格）或修改调度时读 agent-delegation-policy 的模式 4。若 ~/.codex/dot-mode 存在，每轮主对话及恢复时先按该节运行 dot_mode.py status，按实际项目根或明确无项目选范围。明确本次要求和限时满配优先，其后有效模式 4 覆盖基础三模式。异常时暂停受影响派发。引用讨论不触发。
 「配置Dot生图目录」（可附路径）「查看Dot生图目录」「恢复Dot生图默认目录」→ dot-imagegen，仅管理本机保存位置，忽略口令中的英文大小写和空格。
 遇到实际生成图片需求（含项目开发所需新图），主对话按宿主项目根运行 python3 ~/.codex/skills/dot-imagegen/scripts/directory.py route --project "项目根绝对路径"，明确无项目才用 --global。返回 dot-imagegen 时自动使用该技能，优先于通用 Dot 委派；读取项目规范并按作用域保存，不重复派发。生图项目开关优先于全局生图开关，再继承有效 Dot 调度模式。default 走默认生图入口；尊重本次指定工具和宿主约束。
