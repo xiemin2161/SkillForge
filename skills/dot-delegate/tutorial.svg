@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1138" viewBox="0 0 960 1138" font-family="system-ui, sans-serif" font-size="22">
+<rect width="100%" height="100%" fill="#eef4f4"/>
+<text x="36" y="56" font-size="32" font-weight="bold" fill="#123344">Dot 本机调用与模型验证</text>
+<text x="36" y="100" fill="#365761">模拟对话 · 虚构数据 · 在 Codex 对话框发送</text>
+<rect x="200" y="140" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="172" font-size="18" fill="white">你</text>
+<text x="222" y="210" fill="white">验证Dot模型</text>
+<rect x="36" y="258" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="290" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="328" fill="#123344">组合甲明确不支持，组合乙计算正确。实际后台参数不可见。</text>
+<rect x="200" y="376" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="408" font-size="18" fill="white">你</text>
+<text x="222" y="446" fill="white">请用 Dot 并行计算 24×15 和 32×17。</text>
+<rect x="36" y="494" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="526" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="564" fill="#123344">批号 DEMO，收到两项任务。设备离线不影响纯计算。</text>
+<rect x="200" y="612" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="644" font-size="18" fill="white">你</text>
+<text x="222" y="682" fill="white">进度如何？</text>
+<rect x="36" y="730" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="762" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="800" fill="#123344">第一项返回 360，第二项状态未知。先查询原批次。</text>
+<rect x="200" y="848" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="880" font-size="18" fill="white">你</text>
+<text x="222" y="918" fill="white">继续核对。</text>
+<rect x="36" y="966" width="724" height="136" rx="18" fill="#ffffff"/>
+<text x="58" y="998" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="1036" fill="#123344">第二项返回</text>
+<text x="58" y="1072" fill="#123344">544。本地复算一致，运行时间无记录，并发程度未知。</text>
+</svg>

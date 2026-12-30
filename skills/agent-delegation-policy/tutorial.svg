@@ -10,6 +10,7 @@
 <text x="298" y="363" fill="#252b34" font-size="20" font-weight="400">1   按需派发    普通任务直接完成，确有需要再派发。</text>
 <text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">2   全量委派    主对话负责协调和汇报，子智能体执行任务。</text>
 <text x="298" y="439" fill="#252b34" font-size="20" font-weight="400">3   并行协作    主对话亲自开发，可分工时同时派发一人或多人。</text>
+<text x="298" y="477" fill="#252b34" font-size="20">4   Dot 全量委派    主对话调度验收，Dot 执行。</text>
 <rect x="1000" y="460" width="125" height="54" rx="19" fill="#edf0f4"/>
 <text x="1020" y="495" fill="#20262e" font-size="21" font-weight="400">按需派发</text>
 <rect x="297" y="532" width="26" height="26" rx="8" fill="#20262e"/>
