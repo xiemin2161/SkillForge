@@ -2,7 +2,7 @@
 name: skillforge-update
 description: 用户要求「检查 SkillForge 技能更新」或「更新 SkillForge 技能」时，从 SkillForge 官方 GitHub 仓库核对并自动更新当前宿主已安装的发布技能。亦支持明确要求仅查看更新和回滚指定备份。
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

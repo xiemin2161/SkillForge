@@ -2,7 +2,7 @@
 name: dot-video
 description: 开启Dot视频、关闭Dot视频、查看Dot视频状态、恢复Dot视频继承、配置Dot视频目录、查看Dot视频目录、恢复Dot视频默认目录、验证Dot视频模型。用于调用 Dot 剪辑本地素材、字幕、转场、配音、合成、程序化动效和保存成片。仅在用户明确指定时另行验证原生 AI 视频模型。
 metadata:
-  version: "1.2.4"
+  version: "1.2.5"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

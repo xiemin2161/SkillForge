@@ -2,7 +2,7 @@
 name: dot-imagegen
 description: 开启Dot生图、关闭Dot生图、查看Dot生图状态、恢复Dot生图继承。生效后自动处理自然语言单张和批量生图需求。支持配置Dot生图目录、查看Dot生图目录、恢复Dot生图默认目录。
 metadata:
-  version: "1.6.4"
+  version: "1.6.5"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

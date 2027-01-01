@@ -2,7 +2,7 @@
 name: agent-delegation-policy
 description: 验证Dot模型、明确要求调用 Dot 时使用。开启Dot模式、退出Dot模式、查看Dot模式、恢复Dot模式继承及第四种 Dot 全量委派。「临时满配」按当前项目对话或无项目全局范围限时开启并行协作、满配与持续推进；「退出临时满配」提前结束。高风险任务主动质疑关键假设。子智能体派发模式（按需派发、全量委派或并行协作）、重要任务独立验收和模型档位设置；单独发送「修改子智能体调度」「设置智能体调度档位」或「重新设置智能体调度档位」时配置。
 metadata:
-  version: "1.13.4"
+  version: "1.13.5"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
