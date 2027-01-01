@@ -1,6 +1,16 @@
-# 执行治理 1.4.1
+# 执行治理 1.4.2
 
-[查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/codex-execution-guard ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
+
+[打开完整模拟对话长图](tutorial.svg)
 
 右侧灰色气泡是你在 Codex 对话中发送的内容，左侧是模拟回复。不同场景展示可选分支，按需要选用，无需逐条照发。图中项目、数据及操作结果仅作示例。
 
@@ -51,24 +61,9 @@
 | 2 均衡推荐 | 日常开发、媒体处理 | 按阶段释放资源，逐项核实交付 |
 | 3 严格治理 | 复杂渲染、重要发布 | 记录资源生命周期和验收证据 |
 
-## 安装
+## 使用提醒
 
-需要 Python 3.10+，建议使用 3.11+ 以读取 config.toml 的项目列表。在 SkillForge 仓库根目录执行以下命令，已有同名目录时跳过。安装后新开 Codex 对话。
-
-```sh
-root="${CODEX_HOME:-$HOME/.codex}/skills"
-mkdir -p "$root"
-dest="$root/codex-execution-guard"
-test ! -e "$dest" && test ! -L "$dest" && cp -R skills/codex-execution-guard "$root/"
-```
-
-如需常用任务自动采用所选档位，可将下面一行加入个人 AGENTS.md。
-
-> 涉及临时产物、临时进程、重负载或交付核验时，按 codex-execution-guard 的已选档位执行治理，纯问答跳过。
-
-技能由对话执行，无后台守护进程，无法保证宿主崩溃后自动回收。脚本仅管理设置并提供资源快照，清理由智能体核对归属后执行。不会自动清理历史目录或终止现有服务。
-
-档位保存在 `$CODEX_HOME/codex-execution-guard.json`，默认位于 `~/.codex/`，更新技能时保留。取消选档不改变原配置。
+需要 Python 3.10+。技能只在对话中执行，无后台守护进程；不会自动清理历史目录或终止现有服务。已有档位更新后保留。如需设置常用任务的自动治理，可直接请 Codex 按本技能配置并核对生效范围。
 
 ## 精简工具输出
 

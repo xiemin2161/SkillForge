@@ -1,6 +1,16 @@
-# Codex 配置优化 1.3.1
+# Codex 配置优化 1.3.2
 
-[查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/codex-config-optimize ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
+
+[打开完整模拟对话长图](tutorial.svg)
 
 右侧灰色气泡是你在 Codex 对话中发送的内容，左侧是模拟回复。不同场景展示可选分支，按需要选用，无需逐条照发。图中项目、数据及操作结果仅作示例。
 
@@ -32,15 +42,7 @@
 | 2 | 标准（均衡），核对派发策略、项目边界、角色和嵌套技能注册 |
 | 3 | 进一步设计并验证程序约束，按授权做低成本对照 |
 
-没有目标项目写入授权时只给迁移方案。检查脚本本身不会修改文件、连接网络或调用模型。Python 3.10+ 用户可在本技能目录的终端按需运行以下示例。请替换路径及示例数字。
-
-```sh
-python3 scripts/audit.py scan "$HOME/.codex/AGENTS.md" "$PWD/SKILL.md"
-python3 scripts/audit.py verify /path/to/original /path/to/backup
-python3 scripts/audit.py usage 12000 11000
-```
-
-报告按输入文件顺序给出行号候选，须复核原意。备份检查比较文件树、权限模式、链接及内容，其他平台元数据须另核实。输入 token 差值不能换算成服务额度。详见[规则审计方法](references/rules.md)。
+没有目标项目写入授权时只给迁移方案。Codex 会按需运行技能自带审计脚本，用户无需手工命令。报告按输入文件顺序给出行号候选，须复核原意。输入 token 差值不能换算成服务额度。详见[规则审计方法](references/rules.md)。
 
 ## 如何使用均衡优化
 
@@ -50,21 +52,15 @@ python3 scripts/audit.py usage 12000 11000
 
 只想看计划，发送「优化配置，第二档，只检查，不更改配置，不启动新会话」。不会自动关闭记忆、缩短历史保留期或卸载插件。
 
-### 在终端核对两次用量（可选）
+### 核对两次用量
 
-已有两份经授权的 Codex CLI 单轮 JSONL 时，在技能目录中运行下面一行，先将示例路径换成真实文件路径。无需上传会话。
-
-```sh
-python3 -B scripts/registry.py /path/to/before.jsonl /path/to/after.jsonl
-```
-
-查看 saved（输入减少量）和 input_percent（输入降幅）。负数代表增加。缓存和输出单列。context_changed 或 tools_changed 为真时还要核对具体差异。脚本不能确定所有因果关系，不支持的日志结构按未测处理。quota_saved 为 null 表示没有可归因的额度数据，不能当作零。
+可直接在 Codex 中发送「核对已授权的优化前后两次实际用量」。不支持的日志结构按未测处理；没有可归因额度数据不当作零。无需上传会话。
 
 ## 本机用量分析
 
 在 Codex 中发送「优化配置，分析最近七天的额度消耗，先给方案」
 
-在 Codex 对话框发送上面的完整句子。默认仅查本机当前配置根的 sessions，仅读取会话，不上传记录。也可以进入本技能目录运行 `python3 -B scripts/usage.py --hours 168`。省略参数查 24 小时，自定区间用 `--since 2026-01-01T00:00:00+08:00 --until 2026-01-02T00:00:00+08:00`，含起点、不含终点。建议 Python 3.11 以上。
+在 Codex 对话框发送上面的完整句子。默认仅查本机当前配置根的 sessions，仅读取会话，不上传记录。需要指定统计时段时直接告诉 Codex 起止时间。建议 Python 3.11 以上。
 
 先看 groups.all。缓存率用 cached 除以 cached 与 uncached 之和，分母为零时未知。unknown_cache_input 单列。按会话和累计总量去重，缺少可核对用量的事件跳过。按修改时间筛选文件，归档、时间戳不准或缺记录会漏计。project 编号只在单次统计内有效。工具文本按字节计，不包含图片成本。latest_limits 是各额度桶最后一次可见读数，不能归因到某项目或据此估算费用。
 

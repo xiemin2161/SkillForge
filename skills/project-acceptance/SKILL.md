@@ -2,7 +2,7 @@
 name: project-acceptance
 description: 单独发送「项目验收」时验证当前项目真实入口，发送「配置项目验收」时生成项目专属验收清单。
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

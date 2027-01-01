@@ -1,6 +1,16 @@
-# 自动复盘与防错 1.0.1
+# 自动复盘与防错 1.0.2
 
-[查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/review-prevention ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
+
+[打开完整模拟对话长图](tutorial.svg)
 
 ![自动复盘与防错模拟对话](tutorial.svg)
 

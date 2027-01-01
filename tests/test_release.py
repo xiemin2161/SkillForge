@@ -12,7 +12,7 @@ class ReleaseTests(unittest.TestCase):
         check(ROOT)
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for name in ('skills', 'automations', 'prompts'):
+            for name in ('skills', 'automations', 'prompts', 'tools'):
                 shutil.copytree(ROOT/name, root/name)
             for name in ('README.md', 'AGENTS.md', 'manifest.json'):
                 shutil.copy2(ROOT/name, root/name)

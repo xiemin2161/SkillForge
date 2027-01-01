@@ -1,4 +1,14 @@
-# Dot 全域开发管家 1.0.2
+# Dot 全域开发管家 1.0.3
+
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/dot-project-manager ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
 
 **独立的 Dot 原生开发管理 Skill，核心目标是用纯 Dot 原生开发实现 Codex 开发任务零调用、Codex 开发额度零消耗。**
 
@@ -14,7 +24,7 @@
 
 ## 安装与开始
 
-1. 在自己的电脑终端下载 [SkillForge](https://github.com/xiemin2161/SkillForge) 或打开已有仓库，按[安装步骤](../../README.md#安装)安装 dot-project-manager 独立目录（只需安装到可供 Dot 读取的一台管理电脑上，不覆盖同名自定义技能）。支持的桌面技能上传入口也可导入独立技能目录或按宿主要求压缩。
+1. 完成上面的一句话安装。
 2. **首次启动在 Dot 私聊，而不是 Codex 项目开发对话。** 保持目标设备开机、联网，Codex/ChatGPT 桌面客户端正常运行，允许 Dot 连接。若未连接，在目标设备打开 Dot 个人资料的设备设置允许访问。
 3. 在 Dot 私聊发送：
    ```text

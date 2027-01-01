@@ -1,23 +1,22 @@
-# 本机全量技能更新 1.0.3
+# 本机全量技能更新 1.0.4
 
-[查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/update-all-skills ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
+
+[打开完整模拟对话长图](tutorial.svg)
 
 右侧灰色气泡是你在 Codex 对话中发送的内容，左侧是模拟回复。不同场景展示可选分支，按需要选用，无需逐条照发。图中项目、数据及操作结果仅作示例。
 
 ![本机全量技能更新操作示例，从发送口令到查看结果](tutorial.svg)
 
 检查当前设备实际安装、启用及归档的技能，核对可信来源，并在授权范围内更新可安全更新的项目。完整流程与边界见 [SKILL.md](SKILL.md)。
-
-## 安装与使用
-
-Python 3.10 或更新版本用于清点。获取本仓库后，复制到宿主实际使用的技能目录，例如：
-
-```sh
-mkdir -p ~/.codex/skills
-test ! -e ~/.codex/skills/update-all-skills && test ! -L ~/.codex/skills/update-all-skills && cp -R skills/update-all-skills ~/.codex/skills/
-```
-
-已有同名目录时先检查，以上命令不会覆盖。按宿主要求在新会话中确认技能已被发现；需要短口令自动触发时，参照[首页](../../README.md)配置生效的 `AGENTS.md`。
 
 ## 在 Codex 对话中选择检查或更新
 
@@ -27,17 +26,9 @@ test ! -e ~/.codex/skills/update-all-skills && test ! -L ~/.codex/skills/update-
 
 如果只维护 SkillForge 发布的技能，安装专用更新器后，在 Codex 中发送「仅检查 SkillForge 技能更新」查看版本，或发送「更新 SkillForge 技能」安装更新。
 
-## 可选的终端清点
+## 检查边界
 
-先把下方的两个示例路径替换成实际技能目录和可写的私有工作目录，再在终端运行。
-
-清点脚本只发现入口，不下载或更新：
-
-```sh
-python3 ~/.codex/skills/update-all-skills/scripts/inventory.py --root active=/实际技能目录 > /私有工作目录/inventory.json
-```
-
-脚本也扫描默认候选根；输出含本机路径，应保存在权限受限的私有目录。软链子树不自动递归，按实际宿主配置补充扫描。系统技能、插件缓存和管理器托管资源仅由其支持的技能级机制管理；来源不明、存在定制冲突或权限不足的条目保留。更新依赖宿主提供文件、网络、来源验证与必要的独立验收能力；缺失能力时应报告，不能声称完成验收。
+需要 Python 3.10+。你只需发送检查或更新口令，Codex 自动使用实际技能清点入口；本机路径等私人数据仅保留在本机。来源不明、系统托管、权限不足或定制冲突的项目不会被强制覆盖。
 
 ## 版本更新
 

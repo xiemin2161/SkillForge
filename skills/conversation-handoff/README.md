@@ -1,6 +1,16 @@
-# 对话交接 1.2.1
+# 对话交接 1.2.2
 
-[查看安装步骤](../../README.md#安装) · [打开完整模拟对话长图](tutorial.svg)
+## 一句话安装
+
+在 Codex 对话中复制发送：
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/conversation-handoff ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+Codex 自动安装到宿主默认位置并校验；无需终端或指定目录。当前会话没加载新技能时，请按 Codex 提示新开会话。
+
+[打开完整模拟对话长图](tutorial.svg)
 
 右侧灰色气泡是你在 Codex 对话中发送的内容，左侧是模拟回复。不同场景展示可选分支，按需要选用，无需逐条照发。图中项目、数据及操作结果仅作示例。
 
