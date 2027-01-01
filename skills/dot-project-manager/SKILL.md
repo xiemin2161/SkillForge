@@ -2,7 +2,7 @@
 name: dot-project-manager
 description: Dot 原生开发管理技能，核心用途是以 Dot 自身原生子智能体直接接管本机项目开发，无需调用 Codex 开发对话，以 Codex 开发任务零调用、开发额度零消耗为目标。用于初始化 Dot 工作模式、添加或解除设备、按设备或项目接管开发、切换 Dot 原生开发与 Dot 指挥 Codex、暂停或恢复项目及查看实际进度。仅在用户明确请求设置或接管时修改模式；安装、引用和查询不自动启动开发。
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
@@ -17,6 +17,8 @@ metadata:
 - 按设备接管、按项目接管、切换、暂停、取消、查询：读 [快捷指令与状态](references/commands.md)。
 - 执行任务、模型核验、最高模型检测与启用、续跑、验收：读 [任务生命周期](references/execution.md)。
 - 对跨设备登记和权限状态使用本包 [状态格式与验证](references/registry.md)。每次派发前读实际登记状态，而不是根据聊天历史猜测。先确认保存最新记录及原任务回执的能力；不可持久化时只报告临时状态，不能称已长期接管。
+
+历史验证基准：2027-01-01 实际原生探针 GPT-6.3 Astra 明确不支持，GPT-6.2 Astra / Ultra 请求执行成功；后续以「检测 Dot 最高模型」和真实回执为准，禁止把历史基准作为固定上限。
 
 ## 不可混淆的规则
 

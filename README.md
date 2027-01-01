@@ -40,7 +40,7 @@
 | [自动复盘与防错](skills/review-prevention/README.md) | 1.0.1 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
 | [执行治理](skills/codex-execution-guard/README.md) | 1.4.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
 | [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.13.1 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」，Dot 发送「开启Dot模式」或「验证Dot模型」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
-| [Dot 全域开发管家](skills/dot-project-manager/README.md) | 1.0.1 | Dot 原生智能体直接接管多设备开发，纯 Dot 模式 Codex 开发任务零调用、以开发额度零消耗为目标；可选 Codex 兼容模式 | 在 Dot 私聊发送「初始化 Dot 工作模式」「配置项目接管」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
+| [Dot 全域开发管家](skills/dot-project-manager/README.md) | 1.0.2 | Dot 原生智能体直接接管多设备开发，纯 Dot 模式 Codex 开发任务零调用、以开发额度零消耗为目标；可选 Codex 兼容模式 | 在 Dot 私聊发送「初始化 Dot 工作模式」「配置项目接管」「检测 Dot 最高模型」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
 | [Dot 生图](skills/dot-imagegen/README.md) | 1.6.1 | 单张和批量生图，分项目保存 | 开启Dot生图 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.1 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | 开启Dot视频 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.1 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
@@ -51,6 +51,8 @@
 表中 @poteto 的原技能来自 [pstack](https://github.com/cursor/plugins/blob/main/pstack/README.md)，点击技能名可查看原始 SKILL.md。视频链接指向启发对应功能的提示词分享。
 
 **子智能体调度管理 1.13.1**　在项目中发送「临时满配」仅当前对话生效，在无项目对话中发送则全局生效。局部优先，到期后回到仍有效的全局或原配置。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，也可只为单项任务提速。
+
+**Dot 全域开发管家**：2027-01-01 原生子智能体实测最高可用请求为 GPT-6.2 Astra / Ultra；后续可在 Dot 私聊发送「检测 Dot 最高模型」或「启用 Dot 最高模型」，以当前真实支持情况为准。
 
 各技能独立使用稳定语义版本号（MAJOR.MINOR.PATCH）。每个发布目录的版本以其 SKILL.md 的 `metadata.version` 为准，完整文件 SHA-256 指纹和历史版本见 [版本清单](manifest.json)。
 
