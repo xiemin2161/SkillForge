@@ -2,7 +2,7 @@
 name: dot-project-manager
 description: Dot 原生开发管理技能，核心用途是以 Dot 自身原生子智能体直接接管本机项目开发，无需调用 Codex 开发对话，以 Codex 开发任务零调用、开发额度零消耗为目标。用于初始化 Dot 工作模式、添加或解除设备、按设备或项目接管开发、切换 Dot 原生开发与 Dot 指挥 Codex、暂停或恢复项目及查看实际进度。仅在用户明确请求设置或接管时修改模式；安装、引用和查询不自动启动开发。
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
@@ -12,6 +12,8 @@ metadata:
 以 Dot 原生智能体替代 Codex 开发、实现纯 Dot 模式下 Codex 开发任务零调用为核心目的；Codex 指挥只是显式选择的兼容模式。主 Dot 是唯一协调者。每个登记项目可独立选择原生开发、指挥 Codex 或不接管；默认不接管。设备连接、项目范围、执行模式、开发授权和发布权限是不同事项，不能互相代替。
 
 ## 路由
+
+常用五个入口：「配置 Dot 开发」「添加设备」「查看 Dot 工作」「控制 Dot 工作」「检测 Dot 最高模型」。按 [交互和旧口令](references/commands.md) 显示真实选择并执行具体动作；原有快捷口令依然有效。
 
 - 首次安装、初始化、添加设备/项目：读 [连接与初始化](references/onboarding.md)。
 - 按设备接管、按项目接管、切换、暂停、取消、查询：读 [快捷指令与状态](references/commands.md)。

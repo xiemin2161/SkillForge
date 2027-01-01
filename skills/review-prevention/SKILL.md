@@ -2,7 +2,7 @@
 name: review-prevention
 description: 单独发送「自动复盘」或明确要求项目复盘防错时，按证据识别重复错误并建议预防检查。
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---

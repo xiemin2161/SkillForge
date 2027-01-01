@@ -30,27 +30,27 @@
 
 ## 技能目录
 
-首次使用请复制[一句话安装提示词](#安装)发给 Codex。安装后，在表中指定的宿主对话输入框发送一句话（默认 Codex，Dot 全域开发管家在 Dot 私聊），不要输入引号或括号。点击技能名称可查看分步示例和模拟对话长图。
+首次使用请复制[一句话安装提示词](#安装)发给 Codex 全局（无项目）对话。安装后，在表中指定的宿主对话输入框发送一句话（默认 Codex，Dot 全域开发管家在 Dot 私聊），不要输入引号或括号。点击技能名称可查看分步示例和模拟对话长图。
 
 只查一个项目时，在该项目对话中发送「执行治理」。查全部已登记项目时，在不属于任何项目的对话中发送「执行治理」。
 
 | 技能 | 版本 | 用途 | 在对应宿主对话中发送 | 开发与参考来源 |
 | --- | --- | --- | --- | --- |
-| [项目专属验收](skills/project-acceptance/README.md) | 1.0.2 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
-| [自动复盘与防错](skills/review-prevention/README.md) | 1.0.2 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
-| [执行治理](skills/codex-execution-guard/README.md) | 1.4.2 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
-| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.13.2 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」，Dot 发送「开启Dot模式」或「验证Dot模型」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
-| [Dot 全域开发管家（推荐）](skills/dot-project-manager/README.md) | 1.0.5 | 核心目标是用纯 Dot 原生开发代替 Codex 开发，从而达到 Codex 开发额度零消耗；支持多设备接管及可选 Codex 兼容模式 | 在 Dot 私聊发送「初始化 Dot 工作模式」「配置项目接管」「检测 Dot 最高模型」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
-| [Dot 生图](skills/dot-imagegen/README.md) | 1.6.2 | 单张和批量生图，分项目保存 | 开启Dot生图 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
-| [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.2 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | 开启Dot视频 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
-| [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.2 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
-| [对话交接](skills/conversation-handoff/README.md) | 1.2.2 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | 查看发送「恢复工作」，交接发送「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
-| [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.4 | 检查本机已安装和归档技能，并安全更新可信来源 | 只查发送「仅检查本机全部技能」，安装更新发送「更新技能」 | 自行开发 |
-| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.4 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | 只查发送「仅检查 SkillForge 技能更新」，安装更新发送「更新 SkillForge 技能」 | 自行开发 |
+| [项目专属验收](skills/project-acceptance/README.md) | 1.0.3 | 生成项目清单，实测成功和失败路径 | Codex 对应项目对话发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
+| [自动复盘与防错](skills/review-prevention/README.md) | 1.0.3 | 去重独立事件，按证据建议回归测试 | Codex 对应项目对话发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
+| [执行治理](skills/codex-execution-guard/README.md) | 1.4.3 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | Codex 全局对话发送「配置执行治理」；项目或全局对话发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
+| [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.13.3 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | Codex 全局或项目对话发送「修改子智能体调度」「临时满配」「开启Dot模式」或「验证Dot模型」，具体范围见详情 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
+| [Dot 全域开发管家（推荐）](skills/dot-project-manager/README.md) | 1.0.6 | 核心目标是用纯 Dot 原生开发代替 Codex 开发，从而达到 Codex 开发额度零消耗；支持多设备接管及可选 Codex 兼容模式 | Dot 私聊发送「配置 Dot 开发」「查看 Dot 工作」「检测 Dot 最高模型」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
+| [Dot 生图](skills/dot-imagegen/README.md) | 1.6.3 | 单张和批量生图，分项目保存 | Codex 对应项目或全局对话发送「开启Dot生图」 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
+| [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.3 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | Codex 对应项目或全局对话发送「开启Dot视频」 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
+| [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.3 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | Codex 全局对话发送「优化配置」；只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
+| [对话交接](skills/conversation-handoff/README.md) | 1.2.3 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | Codex 原项目对话发送「恢复工作」或「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
+| [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.5 | 检查本机已安装和归档技能，并安全更新可信来源 | Codex 全局对话发送「仅检查本机全部技能」或「更新技能」 | 自行开发 |
+| [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.5 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | Codex 全局对话发送「仅检查 SkillForge 技能更新」或「更新 SkillForge 技能」 | 自行开发 |
 
 表中 @poteto 的原技能来自 [pstack](https://github.com/cursor/plugins/blob/main/pstack/README.md)，点击技能名可查看原始 SKILL.md。视频链接指向启发对应功能的提示词分享。
 
-**子智能体调度管理 1.13.2**　在项目中发送「临时满配」仅当前对话生效，在无项目对话中发送则全局生效。局部优先，到期后回到仍有效的全局或原配置。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，也可只为单项任务提速。
+**子智能体调度管理 1.13.3**　在项目中发送「临时满配」仅当前对话生效，在无项目对话中发送则全局生效。局部优先，到期后回到仍有效的全局或原配置。[查看可复制的任务示例](skills/agent-delegation-policy/README.md)，也可只为单项任务提速。
 
 **Dot 全域开发管家**：2027-01-01 原生子智能体实测最高可用请求为 GPT-6.2 Astra / Ultra；后续可在 Dot 私聊发送「检测 Dot 最高模型」或「启用 Dot 最高模型」，以当前真实支持情况为准。
 
@@ -58,11 +58,11 @@
 
 ## 安装
 
-**无需终端、无需手动选择目录。** 在要安装技能的设备上打开 Codex，复制下方对应提示词并发送；Codex 会自动选择宿主默认位置、安装完整技能并核验版本。已安装的定制版本不会被强制覆盖。安装执行约定供 Codex 自动读取：[一键安装约定](tools/INSTALLATION.md)。
+**无需终端、无需手动选择目录。** 在要安装技能的设备上打开 Codex 全局（无项目）对话，复制下方对应提示词并发送；Codex 会自动选择宿主默认位置、安装完整技能并核验版本。已安装的定制版本不会被强制覆盖。安装执行约定供 Codex 自动读取：[一键安装约定](tools/INSTALLATION.md)。
 
 ### 全部技能安装
 
-一次安装技能工坊当前发布的全部技能，无需逐个选择。目前共 11 项。直接在 Codex 对话发送：
+一次安装技能工坊当前发布的全部技能，无需逐个选择。目前共 11 项。直接在 Codex 全局（无项目）对话发送：
 
 ```text
 请从 https://github.com/xiemin2161/SkillForge 按 tools/INSTALLATION.md 一次性安装当前全部已发布技能，自动识别宿主默认位置，已有同版本跳过，安全更新旧原版，保留本机定制和较新版本，逐项核验版本及文件并汇报使用口令。
