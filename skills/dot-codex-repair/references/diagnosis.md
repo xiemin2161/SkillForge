@@ -5,6 +5,8 @@
 | 现象 | 优先核对 | 禁止误判 |
 | --- | --- | --- |
 | Dot 显示设备在线，能读本机文件或执行只读命令，但 list/read/send 原 Codex 对话超时，MCP -32000 或 durable open_timeout | 同机原生 Codex 能否读取同一已授权原对话；比对时间窗内云端消息通道初始化、连接、关闭状态 | 设备在线或原生桌面读取成功不是 Dot→Codex 成功；错误码也不是唯一病因。 |
+| 界面已保存 Full Access，但原工作当前回合普通命令触发沙箱审批 | 同机同原对话当前回合可信 `sandbox_mode` / `approval_policy`、UI保存值、真实审批类型及受管权限；见 [回合权限分支](turn-and-window.md) | 不把工具/敏感动作审批当bug，不改全局规则、不以代理或重建对话代替原回合核验。 |
+| Computer Use 的 getState/getApp 超时、kernel reset 或 Transport closed，而原生线程工具仍可读写 | 绑定同机实际目标，区分综合库存/目标AX/原生线程，记录实际耗时和工具回执；见 [窗口分支](turn-and-window.md) | 不能据此判定代理、TCC、helper或全链路故障；先查未知写入，勿重复点击/派发。 |
 | Remote Control 配对码、手机远控失败 | 账号/工作区一致、设备未睡眠、官方支持的应用版本、单独 Remote Control 通道及实际配对权限 | 远控配对链与 durable 消息链可能独立故障。仅配对成功不代表 Dot 能读/发原线程。 |
 | 仅浏览器、Chrome 扩展或本站工具超时 | 同一 URL 的合法浏览器会话、相关扩展连接与页面状态；区分网站问题、浏览器权限和工具侧超时 | 不把浏览器单项超时等同桌面远控坏掉，也不假造浏览器授权。 |
 | 能远控桌面、VM guest agent 不通，或 LAN 服务不达 | 目标设备身份、LAN IP/端口、服务监听与真实应用请求；VM 管理界面及 guest agent 自身状态 | 外网网页、远控软件、PVE guest agent、本地执行和 Codex 消息是不同入口。不得因此重启 VM、网络设备或修改路由。 |

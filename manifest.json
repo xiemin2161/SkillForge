@@ -1629,7 +1629,7 @@
     },
     "dot-codex-repair": {
       "legacy": [],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -1655,6 +1655,40 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "4e5129c94b99ae2423582918c60eb6964e447839cd15e0499ff46d956818bfe7"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ac2d1eb2a5cb0b201b5607b68f00953d00a2f138a9649562ebaaf18aef83fce8"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "2da9cf3ae78c08cfc27830e279d2de73f239b1a5593b2310d6de3c61e5d94230"
+          },
+          "references/diagnosis.md": {
+            "executable": false,
+            "sha256": "f4d6055def2fa5c341cb8edf6a8c5fe99f57dc2f67cd66a5108ee42ca9956a54"
+          },
+          "references/recovery.md": {
+            "executable": false,
+            "sha256": "0e7672546b5c20f9c7f076061e814a63535860cad900d4b52be2e275adb6cd68"
+          },
+          "references/turn-and-window.md": {
+            "executable": false,
+            "sha256": "72435f21dcfd67cde73a68732e1bff0adfc3ac501b2d443c551518a3990e6364"
+          },
+          "scripts/classify.py": {
+            "executable": false,
+            "sha256": "61ca467084d424c8d510141f9a7b1f8511d6f90edeac6dce073dcc6f09fa687a"
+          },
+          "scripts/diagnose.py": {
+            "executable": false,
+            "sha256": "097ff5894bd923ab27fe3c1347df0f911594e59a386ad6f35bb7e94a33d38c12"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "90b9d003eb1c20309bee49136662f805c9b24c464fee8608f3cfb17fc1387712"
           }
         }
       }

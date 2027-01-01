@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1584" viewBox="0 0 920 1584" font-family="system-ui, PingFang SC, sans-serif" font-size="22">
-<rect width="920" height="1584" fill="#f0f4fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="2240" viewBox="0 0 920 2240" font-family="system-ui, PingFang SC, sans-serif" font-size="22">
+<rect width="920" height="2240" fill="#f0f4fa"/>
 <text x="34" y="48" font-size="33" font-weight="bold" fill="#14243f">Dot 与 Codex 故障修复</text>
 <text x="34" y="82" font-size="20" fill="#465c73">模拟对话 · 全部示例数据虚构 · 实际结果以工具回执为准</text>
 <rect x="165" y="110" width="720" height="112" rx="16" fill="#224a76"/>
@@ -43,5 +43,24 @@
 <text x="57" y="1408" fill="#14243f">③ 发送超时或不确定：只按原回执查询，不重复发送。</text>
 <text x="57" y="1449" fill="#14243f">④ 修复失败：在独立入口恢复原启动方式并复核。</text>
 <text x="57" y="1490" fill="#14243f">不改 TUN、系统代理、DNS，不强删历史或绑定。</text>
-<text x="34" y="1554" fill="#465c73" font-size="18">示例流程不执行网络或设备操作。</text>
+<rect x="34" y="1545" width="852" height="310" rx="18" fill="#e4edf7"/>
+<text x="57" y="1583" font-size="25" font-weight="bold" fill="#14243f">分支：完整访问已选，普通命令仍被询问审批</text>
+<rect x="150" y="1600" width="715" height="59" rx="12" fill="#224a76"/>
+<text x="170" y="1637" fill="#fff">我选了完整访问，请核对当前有效权限。</text>
+<rect x="54" y="1672" width="795" height="156" rx="12" fill="#fff"/>
+<text x="72" y="1701" fill="#14243f">模拟：确认为当前回合权限不一致。</text>
+<text x="72" y="1730" fill="#14243f">先保存已完成工作、核对在途回执；用户只停止此回合。</text>
+<text x="72" y="1759" fill="#14243f">原对话新回合的有效模式及原授权普通操作复查成功。</text>
+<text x="72" y="1788" fill="#14243f">全局设置未变；真实工具与高风险操作审批仍适用。</text>
+<text x="72" y="1817" font-size="18" fill="#465c73">若管理策略禁止、证据不足或不能安全停止，仅诊断报告。</text>
+<rect x="34" y="1871" width="852" height="304" rx="18" fill="#e4edf7"/>
+<text x="57" y="1911" font-size="25" font-weight="bold" fill="#14243f">分支：窗口超时，原对话仍能读取</text>
+<rect x="150" y="1928" width="715" height="59" rx="12" fill="#224a76"/>
+<text x="170" y="1964" fill="#fff">窗口工具超时，别重复刚才可能已提交的操作。</text>
+<rect x="54" y="2000" width="795" height="149" rx="12" fill="#fff"/>
+<text x="72" y="2029" fill="#14243f">模拟：先查原回执，不重复点击或提交。</text>
+<text x="72" y="2058" fill="#14243f">重建工具会话；单独只读核对目标窗口。</text>
+<text x="72" y="2087" fill="#14243f">这次 Finder 窗口可读，其他窗口及写入未验证。</text>
+<text x="72" y="2116" fill="#14243f">不因超时自动重启应用；尚未确定技术根因。</text>
+<text x="34" y="2208" fill="#465c73" font-size="18">示例流程不执行网络或设备操作；示例结果不代表实际宿主恢复。</text>
 </svg>
