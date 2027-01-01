@@ -1077,7 +1077,7 @@
     },
     "dot-project-manager": {
       "legacy": [],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -1087,6 +1087,40 @@
           "SKILL.md": {
             "executable": false,
             "sha256": "fbf73d88fe9f390c1ec03558a53bb1fcb4d2214e0a9b5a8d48461af94f1b1916"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4d57004e0b39e8fcb58b286334f0b706c3eefa43ab69096bb0ce43da02c3c867"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "df4e5ee9f8cd3f6f57a6b345abe6d422b1dd50bb8bace3cb4f84066e650d56d4"
           },
           "references/commands.md": {
             "executable": false,
