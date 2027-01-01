@@ -1465,7 +1465,7 @@
           }
         }
       ],
-      "version": "1.2.6",
+      "version": "1.3.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -1601,6 +1601,28 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "80e942b608a1cecfabd533e7ad921ed99905f8a13884fcf56cb30978d8a14600"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f728cf5ec5f03877ff65852764b7096c57184e893854be34134a484e8967b7c9"
+          },
+          "references/automatic.md": {
+            "executable": false,
+            "sha256": "71f40ea909a76f4479d1603f8bc433655b9da17d39b32fa31f1f24ea4df15780"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "140601544dd4d6c5b8b96444b2aac1a4c4ed4f63059a4483e7a0378d2284fe9d"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "99c2408fa6db3edd55931a9cb5c623aa6d9605f77bdd940f0081eba70c713a5d"
           }
         }
       }

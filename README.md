@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/skillforge.png" width="132" height="132" alt="SkillForge 橙色键帽标志">
+  <img src="assets/skillforge.png" width="132" height="132" alt="Mivuo SkillForge 橙色键帽标志">
 </p>
 
-# SkillForge（技能工坊）
+# Mivuo SkillForge（米沃技能工坊）
 
 按你希望 AI 完成工作的方式选择入口。安装技能、设置定时任务和复制一次性提示词分别使用不同的目录。
 
@@ -45,7 +45,7 @@
 | [Dot 生图](skills/dot-imagegen/README.md) | 1.6.6 | 单张和批量生图，分项目保存 | Codex 对应项目或全局对话发送「开启Dot生图」 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.6 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | Codex 对应项目或全局对话发送「开启Dot视频」 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.6 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | Codex 全局对话发送「优化配置」；只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
-| [对话交接](skills/conversation-handoff/README.md) | 1.2.6 | 只读恢复进度，按需评估长会话，收到口令后将未完成工作交给同项目、同目录的新对话并核验 | Codex 原项目对话发送「恢复工作」或「开始交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
+| [对话交接](skills/conversation-handoff/README.md) | 1.3.0 | 只读恢复、手动/明确配置阈值的自动交接，后台工作不断、同项目同目录监督接管 | Codex 原项目对话发送「恢复工作」「开始交接」或「配置自动交接」 | 交接流程自行开发。恢复工作参考 @poteto · [/ketchup](https://github.com/cursor/plugins/blob/main/pstack/skills/ketchup/SKILL.md) |
 | [本机全量技能更新](skills/update-all-skills/README.md) | 1.0.8 | 检查本机已安装和归档技能，并安全更新可信来源 | Codex 全局对话发送「仅检查本机全部技能」或「更新技能」 | 自行开发 |
 | [SkillForge 技能更新](skills/skillforge-update/README.md) | 1.0.8 | 检查 GitHub 并自动更新已安装的 SkillForge 技能 | Codex 全局对话发送「仅检查 SkillForge 技能更新」或「更新 SkillForge 技能」 | 自行开发 |
 
@@ -172,7 +172,7 @@ python3 -m unittest discover -s tests
 
 - 技能不会替代当前平台规则和用户授权。检查操作范围，保护凭据、私有历史和配置；配置优化会按技能要求创建本地备份并验证恢复。
 - 配置优化依赖实际环境的配置入口、可用工具和验证能力；具体路径及本地能力库脚本只是可选示例，不假设每台机器存在。
-- 对话交接需要宿主提供可用的对话创建、读取、标题修改等能力；目标模式还需相应目标工具。普通聊天环境可能无法执行完整交接，应按技能说明报告缺口。
+- 对话交接需要宿主提供可用的对话创建、读取、标题修改等能力；目标模式还需相应目标工具。普通聊天环境可能无法执行完整交接；自动功能默认关闭且需要真实宿主触发或已授权监督者，无后台能力时只在实际调用时检查，应按技能说明报告缺口。
 - 交接要求核实并保持旧主对话的完整模型 ID，不能确认或不支持时停止。创建时尝试使用 `thinking: "low"`；原模型不支持时省略该参数，不更换模型。实际接口和可用参数以宿主为准。
 - 发布或分享技能前，应检查是否包含私人数据、凭据、内部路径，以及是否拥有分享相关内容的权利。
 
