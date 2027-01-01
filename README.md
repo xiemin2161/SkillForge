@@ -8,7 +8,7 @@
 
 | 分类 | 适合什么需求 | 怎么开始 |
 | --- | --- | --- |
-| [Skills · 技能库](#技能目录) | 在 Codex 中重复使用一套操作流程 | [安装所需技能](#安装)，再发送对应口令 |
+| [Skills · 技能库](#技能目录) | 在 Codex 或支持技能的 Dot 中重复使用一套操作流程 | [安装所需技能](#安装)，再发送对应口令 |
 | [Automations · 自动化任务库](automations/README.md) | 让应用按指定时间重复执行 | 复制完整模板到目标应用，发送后核对任务状态 |
 | [Prompts · 提示词库](prompts/README.md) | 单次对话直接使用 | 无需安装，首批独立提示词待收录 |
 
@@ -30,16 +30,17 @@
 
 ## 技能目录
 
-首次使用请先按下方步骤安装。安装后，在 Codex 对话输入框发送下表中的一句话，不要输入引号或括号。点击技能名称可查看分步示例和模拟对话长图。
+首次使用请先按下方步骤安装。安装后，在表中指定的宿主对话输入框发送一句话（默认 Codex，Dot 全域开发管家在 Dot 私聊），不要输入引号或括号。点击技能名称可查看分步示例和模拟对话长图。
 
 只查一个项目时，在该项目对话中发送「执行治理」。查全部已登记项目时，在不属于任何项目的对话中发送「执行治理」。
 
-| 技能 | 版本 | 用途 | 在 Codex 对话中发送 | 开发与参考来源 |
+| 技能 | 版本 | 用途 | 在对应宿主对话中发送 | 开发与参考来源 |
 | --- | --- | --- | --- | --- |
 | [项目专属验收](skills/project-acceptance/README.md) | 1.0.1 | 生成项目清单，实测成功和失败路径 | 在项目中发送「配置项目验收」或「项目验收」 | 参考 @poteto · [/create-verification-skill](https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md) |
 | [自动复盘与防错](skills/review-prevention/README.md) | 1.0.1 | 去重独立事件，按证据建议回归测试 | 在项目中发送「自动复盘」 | 参考 @poteto · [/reflect](https://github.com/cursor/plugins/blob/main/pstack/skills/reflect/SKILL.md) 和 @poteto · [/correct](https://github.com/cursor/plugins/blob/main/pstack/skills/correct/SKILL.md) |
 | [执行治理](skills/codex-execution-guard/README.md) | 1.4.1 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | 换档发送「配置执行治理」，检查发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
 | [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.13.1 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | 长期设置发送「修改子智能体调度」，限时发送「临时满配」，Dot 发送「开启Dot模式」或「验证Dot模型」 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
+| [Dot 全域开发管家](skills/dot-project-manager/README.md) | 1.0.0 | Dot 私聊统一管理多设备、按设备或项目接管，原生开发或指挥 Codex | 在 Dot 私聊发送「初始化 Dot 工作模式」「配置项目接管」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
 | [Dot 生图](skills/dot-imagegen/README.md) | 1.6.1 | 单张和批量生图，分项目保存 | 开启Dot生图 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.1 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | 开启Dot视频 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.1 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | 单独发送「优化配置」，只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
@@ -64,7 +65,7 @@ git clone https://github.com/xiemin2161/SkillForge.git
 cd SkillForge
 ```
 
-如果技能目录为 `~/.codex/skills`，先运行下面的第一行，再运行所需技能对应的一行。比如只安装执行治理，就运行前两行。整段运行会尝试安装十个技能并跳过已有同名目录。
+如果技能目录为 `~/.codex/skills`，先运行下面的第一行，再运行所需技能对应的一行。比如只安装执行治理，就运行前两行。整段运行会尝试安装十一个技能并跳过已有同名目录。
 
 ```sh
 mkdir -p ~/.codex/skills
@@ -72,6 +73,7 @@ test ! -e ~/.codex/skills/codex-execution-guard && test ! -L ~/.codex/skills/cod
 test ! -e ~/.codex/skills/project-acceptance && test ! -L ~/.codex/skills/project-acceptance && cp -R skills/project-acceptance ~/.codex/skills/
 test ! -e ~/.codex/skills/review-prevention && test ! -L ~/.codex/skills/review-prevention && cp -R skills/review-prevention ~/.codex/skills/
 test ! -e ~/.codex/skills/agent-delegation-policy && test ! -L ~/.codex/skills/agent-delegation-policy && cp -R skills/agent-delegation-policy ~/.codex/skills/
+test ! -e ~/.codex/skills/dot-project-manager && test ! -L ~/.codex/skills/dot-project-manager && cp -R skills/dot-project-manager ~/.codex/skills/
 test ! -e ~/.codex/skills/dot-imagegen && test ! -L ~/.codex/skills/dot-imagegen && cp -R skills/dot-imagegen ~/.codex/skills/
 test ! -e ~/.codex/skills/dot-video && test ! -L ~/.codex/skills/dot-video && cp -R skills/dot-video ~/.codex/skills/
 test ! -e ~/.codex/skills/codex-config-optimize && test ! -L ~/.codex/skills/codex-config-optimize && cp -R skills/codex-config-optimize ~/.codex/skills/
