@@ -1605,6 +1605,38 @@
         }
       }
     },
+    "dot-codex-repair": {
+      "legacy": [],
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "29b6e53c830c9417e1faf98ccccd37d45ef60085eecd705f067d8cdcfeea9ce9"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ea37ceaa72d3c66516509c9e30915c1c14b7a8a511f0955aefb19d6c87c3ff62"
+          },
+          "references/diagnosis.md": {
+            "executable": false,
+            "sha256": "17ad8629e9e7bcf81d6142f38ea7a388daa644569ba9da06353bb5a3857060e3"
+          },
+          "references/recovery.md": {
+            "executable": false,
+            "sha256": "043dbb4ceeb1c251d5c18abc3d9d2e65177b96ca0891d6e471369f4ee63aa3d8"
+          },
+          "scripts/diagnose.py": {
+            "executable": false,
+            "sha256": "097ff5894bd923ab27fe3c1347df0f911594e59a386ad6f35bb7e94a33d38c12"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4e5129c94b99ae2423582918c60eb6964e447839cd15e0499ff46d956818bfe7"
+          }
+        }
+      }
+    },
     "dot-imagegen": {
       "legacy": [],
       "version": "1.6.6",

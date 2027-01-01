@@ -41,6 +41,7 @@
 | [执行治理](skills/codex-execution-guard/README.md) | 1.4.6 | 项目内仅查当前项目，无项目时查全部登记项目，按报告多选处理，支持大日志定位 | Codex 全局对话发送「配置执行治理」；项目或全局对话发送「执行治理」 | 参考 AI樟榆树的[执行治理提示词（视频）](https://www.bilibili.com/video/BV1jb1fztELr/) |
 | [子智能体调度管理](skills/agent-delegation-policy/README.md) | 1.13.6 | 高风险主动质疑，按需派发、全量委派、并行协作或 Dot 全量委派，支持四套配置组（含满配自主选模）、自定义档位及独立验收 | Codex 全局或项目对话发送「修改子智能体调度」「临时满配」「开启Dot模式」或「验证Dot模型」，具体范围见详情 | 调度与分档自行开发。高风险质疑参考 @poteto · [/interrogate](https://github.com/cursor/plugins/blob/main/pstack/skills/interrogate/SKILL.md)。Dot 调度与验收自行开发，原生代理分工参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 全域开发管家（推荐）](skills/dot-project-manager/README.md) | 1.0.10 | 核心目标是用纯 Dot 原生开发代替 Codex 开发，从而达到 Codex 开发额度零消耗；支持多设备接管及可选 Codex 兼容模式 | 在 Dot 私聊直接说要接管、切换或查询哪些项目；兼容「配置 Dot 开发」「查看 Dot 工作」「检测 Dot 最高模型」 | 自行开发；平台能力参考 [OpenAI Dot](https://learn.chatgpt.com/docs/dots/computers-and-apps) |
+| [Dot 与 Codex 故障修复](skills/dot-codex-repair/README.md) | 1.0.0 | 远控与原对话读写故障的只读分层诊断、获准应用级恢复、独立验收 | 受影响设备 Codex 全局对话或仍在线且有权限的 Dot 私聊直接描述故障 | 自行开发；参考 Node.js [环境代理](https://nodejs.org/api/cli.html#node_use_env_proxy1)、[NO_PROXY](https://nodejs.org/api/http.html#no_proxy-format)、OpenAI [网络](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)/[远程连接](https://learn.chatgpt.com/docs/remote-connections)、[GitHub 限流](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api)；社区现象 LinkRogers [#53992](https://github.com/openai/codex/issues/53992)、xc1427 [#49829](https://github.com/openai/codex/issues/49829)、727997651-png [#55897](https://github.com/openai/codex/issues/55897) |
 | [Dot 生图](skills/dot-imagegen/README.md) | 1.6.6 | 单张和批量生图，分项目保存 | Codex 对应项目或全局对话发送「开启Dot生图」 | 目录分级、文件库传输和校验自行开发，批量生图与本地保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Dot 视频制作与剪辑](skills/dot-video/README.md) | 1.2.6 | 本机剪辑、字幕、转场、配音、动效、合成与本地输出 | Codex 对应项目或全局对话发送「开启Dot视频」 | 视频制作与验收自行开发，Dot 本机调用与保存思路参考野生学长Orime 的[《ChatGPT Dot 五种超绝用法》](https://www.bilibili.com/video/BV1GY2kzCE6g/) |
 | [Codex 配置优化](skills/codex-config-optimize/README.md) | 1.3.6 | 按需加载专业角色和嵌套技能，审计规则、备份、实测输入及按时段分析用量 | Codex 全局对话发送「优化配置」；只读发送「仅审查 Codex 全局配置，不做修改」 | 参考 AI樟榆树的[配置优化提示词（视频）](https://www.bilibili.com/video/BV193UYz9Ey3/)及 @poteto · [/no-prose](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) |
@@ -62,7 +63,7 @@
 
 ### 全部技能安装
 
-一次安装技能工坊当前发布的全部技能，无需逐个选择。目前共 11 项。直接在 Codex 全局（无项目）对话发送：
+一次安装技能工坊当前发布的全部技能，无需逐个选择。目前共 12 项。直接在 Codex 全局（无项目）对话发送：
 
 ```text
 请从 https://github.com/xiemin2161/SkillForge 按 tools/INSTALLATION.md 一次性安装当前全部已发布技能，自动识别宿主默认位置，已有同版本跳过，安全更新旧原版，保留本机定制和较新版本，逐项核验版本及文件并汇报使用口令。
@@ -98,6 +99,12 @@
 
 ```text
 请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/dot-project-manager ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
+```
+
+### Dot 与 Codex 故障修复
+
+```text
+请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/dot-codex-repair ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
 ```
 
 ### Dot 生图
@@ -136,7 +143,7 @@
 请安装 https://github.com/xiemin2161/SkillForge/tree/main/skills/skillforge-update ，按仓库的一键安装约定（tools/INSTALLATION.md）校验版本和完整文件，安装完成后告诉我使用口令。
 ```
 
-Dot 全域开发管家安装完成后，在 Dot 私聊明确要求初始化开发管家（或发「初始化 Dot 工作模式」）；其余技能在详情页对应的 Codex 对话直接说明需求。设备连接及其他原有确认仍由用户授权。
+Dot 全域开发管家安装完成后，在 Dot 私聊明确要求初始化开发管家（或发「初始化 Dot 工作模式」）；Dot 与 Codex 故障修复可在受影响设备的 Codex 全局对话或仍在线且有目标访问权限的 Dot 私聊直接说明症状；其余技能在详情页对应的 Codex 对话直接说明需求。设备连接及其他原有确认仍由用户授权。
 
 ## 检查更新
 
