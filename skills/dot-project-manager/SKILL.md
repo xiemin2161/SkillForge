@@ -2,7 +2,7 @@
 name: dot-project-manager
 description: Dot 原生开发管理技能，核心用途是以 Dot 自身原生子智能体直接接管本机项目开发，无需调用 Codex 开发对话，以 Codex 开发任务零调用、开发额度零消耗为目标。用于初始化 Dot 工作模式、添加或解除设备、按设备或项目接管开发、切换 Dot 原生开发与 Dot 指挥 Codex、暂停或恢复项目及查看实际进度。仅在用户明确请求设置或接管时修改模式；安装、引用和查询不自动启动开发。
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   repository: "https://github.com/xiemin2161/SkillForge"
   update-skill: "skillforge-update"
 ---
