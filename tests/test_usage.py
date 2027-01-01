@@ -5,8 +5,8 @@ import tempfile
 import unittest
 
 skills = Path(__file__).resolve().parents[1] / 'skills'
-usage = runpy.run_path(str(skills/'codex-config-optimize/scripts/usage.py'))
-focus = runpy.run_path(str(skills/'codex-execution-guard/scripts/focus.py'))['focus']
+usage = runpy.run_path(str(skills/'mivuo-codex-config-optimize/scripts/usage.py'))
+focus = runpy.run_path(str(skills/'mivuo-codex-execution-guard/scripts/focus.py'))['focus']
 
 
 class UsageTests(unittest.TestCase):

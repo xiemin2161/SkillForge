@@ -13,11 +13,17 @@ PRIVATE = re.compile(r'/(?:Users|home)/[^/\s]+/|[A-Za-z]:\\Users\\|gh[pousr]_[\w
 
 def check(root):
     root = root.resolve()
-    manifest = json.loads((root / 'manifest.json').read_text())['skills']
+    manifest = json.loads((root / 'manifest-v2.json').read_text())['skills']
     home = (root / 'README.md').read_text()
     for family in ('skills', 'automations', 'prompts'):
         for entry in sorted((root / family).iterdir()):
             if not entry.is_dir():
+                continue
+            if family=='skills' and entry.name not in manifest:
+                if entry.is_symlink() or any(p.is_symlink() for p in entry.rglob('*')):
+                    raise ValueError(f'{entry.name}: unexpected legacy link')
+                if not (entry/'README.md').is_file() or not (entry/'SKILL.md').is_file():
+                    raise ValueError(f'{entry.name}: unexpected legacy skill')
                 continue
             if entry.is_symlink() or any(p.is_symlink() for p in entry.rglob('*')):
                 raise ValueError(f'{entry.name}: unexpected link')

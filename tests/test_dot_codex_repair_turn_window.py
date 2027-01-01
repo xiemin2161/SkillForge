@@ -7,7 +7,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "skills/dot-codex-repair/scripts/classify.py"
+SCRIPT = ROOT / "skills/mivuo-dot-codex-repair/scripts/classify.py"
 API = runpy.run_path(str(SCRIPT))
 
 
@@ -142,7 +142,7 @@ class PublicCaseClassificationTests(unittest.TestCase):
         for issue in (21839, 63033, 45279, 49662, 64568, 38700):
             self.assertIn(f"https://github.com/openai/codex/issues/{issue}", ref)
         skill = (SCRIPT.parent.parent / "SKILL.md").read_text()
-        self.assertIn("version: \"1.0.1\"", skill)
+        self.assertIn("version: \"2.0.0\"", skill)
         self.assertIn("讨论", skill)
         self.assertIn("引用", skill)
         self.assertIn("references/turn-and-window.md", skill)

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="3334" viewBox="0 0 1180 3334" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Codex 配置优化 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   只审查，先看方案</text>
+<rect x="739" y="187" width="386" height="54" rx="19" fill="#edf0f4"/>
+<text x="759" y="222" fill="#20262e" font-size="21" font-weight="400">仅审查 Codex 全局配置，不做修改</text>
+<rect x="297" y="259" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="278" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="279" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="325" fill="#252b34" font-size="20" font-weight="400">检查对象是这台电脑的 Codex 全局配置。即使在项目对话里发起，</text>
+<text x="298" y="363" fill="#252b34" font-size="20" font-weight="400">也不会把本次操作变成该项目的业务配置调整。</text>
+<text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">发现两处重复的全局说明，一份很长的操作指南常驻在每次对话里。</text>
+<text x="298" y="439" fill="#252b34" font-size="20" font-weight="400">建议合并重复内容，把详细指南改成需要时再读取。</text>
+<text x="298" y="477" fill="#087458" font-size="20" font-weight="600">本轮只读，没有创建备份或修改配置。</text>
+<rect x="294" y="500" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="538" fill="#3466aa" font-size="19" font-weight="600">02   决定执行后，单独发送口令</text>
+<rect x="1000" y="574" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="609" fill="#20262e" font-size="21" font-weight="400">优化配置</text>
+<rect x="297" y="646" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="665" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="666" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="712" fill="#252b34" font-size="20" font-weight="400">先核对实际加载入口和用量基线，再备份准备修改的文件。</text>
+<text x="298" y="750" fill="#252b34" font-size="20" font-weight="400">确认备份可用于恢复后，只做本次授权范围内的小幅调整。</text>
+<text x="298" y="788" fill="#087458" font-size="20" font-weight="600">已合并重复说明，保留专业技能、调用入口和独立验收规则。</text>
+<text x="298" y="826" fill="#252b34" font-size="20" font-weight="400">已复查配置可读取，备份位置见本次报告。不会同步修改其他电脑。</text>
+<rect x="294" y="849" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="887" fill="#3466aa" font-size="19" font-weight="600">03   如何阅读验收结果</text>
+<rect x="809" y="923" width="316" height="54" rx="19" fill="#edf0f4"/>
+<text x="829" y="958" fill="#20262e" font-size="21" font-weight="400">这次实际节省了多少上下文？</text>
+<rect x="297" y="995" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1014" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1015" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1061" fill="#252b34" font-size="20" font-weight="400">本次只有文件体积变化，没有可比较的新会话用量记录。</text>
+<text x="298" y="1099" fill="#985207" font-size="20" font-weight="400">暂时无法确认节省的 token 或额度比例。</text>
+<rect x="618" y="1120" width="507" height="54" rx="19" fill="#edf0f4"/>
+<text x="638" y="1155" fill="#20262e" font-size="21" font-weight="400">如果可以，使用相同模型和输入比较优化前后用量</text>
+<rect x="297" y="1192" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1211" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1212" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1258" fill="#252b34" font-size="20" font-weight="400">有同条件记录时才报告实测差异。缺少基线时会标明未验证。</text>
+<rect x="294" y="1281" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1319" fill="#3466aa" font-size="19" font-weight="600">04   其他可能的结果</text>
+<rect x="1000" y="1355" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="1390" fill="#20262e" font-size="21" font-weight="400">优化配置</text>
+<rect x="297" y="1427" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1446" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1447" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1493" fill="#252b34" font-size="20" font-weight="400">当前没有值得调整的重复项，保留现有配置。</text>
+<text x="298" y="1531" fill="#985207" font-size="20" font-weight="400">如果备份不可用或权限不足，会说明受阻项。不会假设已成功优化。</text>
+<rect x="294" y="1554" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1592" fill="#3466aa" font-size="19" font-weight="600">05   自选深度 · 在同一对话回复编号</text>
+<rect x="851" y="1628" width="274" height="54" rx="19" fill="#edf0f4"/>
+<text x="871" y="1663" fill="#20262e" font-size="21" font-weight="400">优化配置，请先让我选档</text>
+<rect x="297" y="1700" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1719" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1720" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1766" fill="#252b34" font-size="20" font-weight="400">0   仅查看    列出可优化项，不动文件</text>
+<text x="298" y="1804" fill="#252b34" font-size="20" font-weight="400">1   轻量       备份、去重，保留必要入口</text>
+<text x="298" y="1842" fill="#252b34" font-size="20" font-weight="400">2   标准       均衡优化，核实角色、子技能、冲突和项目边界</text>
+<text x="298" y="1880" fill="#252b34" font-size="20" font-weight="400">3   深度       验证替代脚本、检查效果和回退能力</text>
+<rect x="1071" y="1901" width="54" height="54" rx="19" fill="#edf0f4"/>
+<text x="1091" y="1936" fill="#20262e" font-size="21" font-weight="400">2</text>
+<rect x="297" y="1973" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1992" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1993" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2039" fill="#087458" font-size="20" font-weight="600">使用第二档。只有目标入口可用，才会精简全局说明。</text>
+<text x="298" y="2077" fill="#252b34" font-size="20" font-weight="400">可直接发送「优化配置，使用第二档」。回复「取消」不继续。</text>
+<rect x="894" y="2098" width="231" height="54" rx="19" fill="#edf0f4"/>
+<text x="914" y="2133" fill="#20262e" font-size="21" font-weight="400">优化配置，先只检查</text>
+<rect x="297" y="2170" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2189" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2190" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2236" fill="#087458" font-size="20" font-weight="600">只列出候选和风险。检测命中不代表可以自动删除。</text>
+<rect x="294" y="2259" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="2297" fill="#3466aa" font-size="19" font-weight="600">06   均衡优化 · 先核对能力，再测输入</text>
+<rect x="342" y="2333" width="783" height="54" rx="19" fill="#edf0f4"/>
+<text x="362" y="2368" fill="#20262e" font-size="21" font-weight="400">将可恢复的低频角色和子技能改为按需加载，保留记忆和权限，实测前后用量。</text>
+<rect x="297" y="2405" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2424" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2425" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2471" fill="#252b34" font-size="20" font-weight="400">已核对私有备份及隔离恢复。常用角色保持注册，低频角色可按名称找回。</text>
+<text x="298" y="2509" fill="#252b34" font-size="20" font-weight="400">设计子技能保留原目录。原有记忆、权限和插件均保留。</text>
+<text x="298" y="2547" fill="#087458" font-size="20" font-weight="600">示例：输入从 12,000 降到 11,000，下降 8.33%。缓存均为零。</text>
+<text x="298" y="2585" fill="#252b34" font-size="20" font-weight="400">周额度读数相同，无法换算为本次实际节省的额度。</text>
+<rect x="724" y="2606" width="401" height="54" rx="19" fill="#edf0f4"/>
+<text x="744" y="2641" fill="#20262e" font-size="21" font-weight="400">使用之前的界面设计角色检查这个页面</text>
+<rect x="297" y="2678" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2697" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2698" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2744" fill="#252b34" font-size="20" font-weight="400">已找到角色原文，按现有调度与验收规则执行。</text>
+<rect x="512" y="2765" width="613" height="54" rx="19" fill="#edf0f4"/>
+<text x="532" y="2800" fill="#20262e" font-size="21" font-weight="400">恢复刚才转为按需加载的界面设计角色，并核实新会话的入口</text>
+<rect x="297" y="2837" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2856" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2857" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2903" fill="#087458" font-size="20" font-weight="600">已恢复该角色并核实入口。其他角色不变。</text>
+<text x="298" y="2941" fill="#985207" font-size="20" font-weight="400">如果入口冲突、缺少备份或无法无损恢复，保留现场并说明原因。</text>
+<text x="298" y="2995" fill="#12634e" font-size="19" font-weight="600">本机用量分析 · 示例</text>
+<rect x="490" y="3016" width="642" height="54" rx="18" fill="#f0f2f5"/>
+<text x="1108" y="3050" text-anchor="end" font-size="19">优化配置，分析最近七天的额度消耗，先给方案</text>
+<text x="298" y="3109" font-size="18" fill="#12634e">Codex</text>
+<text x="298" y="3140" font-size="20">只读分析最近七天，项目按编号展示。</text>
+<text x="298" y="3172" font-size="20">示例中缓存命中率高，优先处理过长的日志。</text>
+<rect x="292" y="3198" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="3237" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
+<text x="318" y="3276" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
+<rect x="1073" y="3244" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="3271" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="3334" rx="0" fill="#f5f6f8"/>
+<rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
+<rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
+<rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
+<text x="25" y="101" fill="#20262e" font-size="19" font-weight="400">＋   新对话</text>
+<text x="25" y="146" fill="#20262e" font-size="19" font-weight="400">⌕    搜索</text>
+<text x="25" y="191" fill="#20262e" font-size="19" font-weight="400">◇   技能</text>
+<text x="25" y="260" fill="#697483" font-size="17" font-weight="600">项目</text>
+<path d="M26 288h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="305" fill="#1c2734" font-size="19" font-weight="600">海风相册</text>
+<rect x="15" y="324" width="225" height="46" rx="11" fill="#dde7f5"/>
+<text x="42" y="354" fill="#234d86" font-size="18" font-weight="600">Codex 配置优化</text>
+<text x="42" y="405" fill="#687480" font-size="18" font-weight="400">整理相片</text>
+<path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">山间日记</text>
+<text x="25" y="3286" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">Codex 配置优化</text>
+<rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
+<text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>
+<rect x="254" y="76" width="926" height="1" rx="0" fill="#dfe4ea"/>
+</svg>

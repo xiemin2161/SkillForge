@@ -2825,7 +2825,7 @@
     },
     "skillforge-update": {
       "legacy": [],
-      "version": "1.0.8",
+      "version": "1.1.0",
       "versions": {
         "1.0.0": {
           "README.md": {
@@ -2979,6 +2979,20 @@
           "tutorial.svg": {
             "executable": false,
             "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4f21a1d616ded73366c12c8b25e83cf735a06e6912f9727cb913f1ee4eef6c94"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "778c93a8233dc037195b347faa5f204eb62f0c67064d09aae5540b5fbccd8e12"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "3ff15b6ef7c7213c2feaa4dc56d85eb1edbfa5d390227bd9d3c2aee5ce64069e"
           }
         }
       }

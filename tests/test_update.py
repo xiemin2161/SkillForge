@@ -12,7 +12,7 @@ from unittest.mock import patch
 from unittest.mock import MagicMock
 from urllib.error import HTTPError, URLError
 
-HELPER_PATH = Path(__file__).resolve().parents[1] / "skills/skillforge-update/scripts/update.py"
+HELPER_PATH = Path(__file__).resolve().parents[1] / "skills/mivuo-skillforge-update/scripts/update.py"
 H = runpy.run_path(str(HELPER_PATH))
 
 
@@ -125,7 +125,7 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(H["scan_files"](original), before)
 
     def test_initial_published_skill_md_only_fingerprints(self):
-        manifest = json.loads((HELPER_PATH.parents[3] / "manifest.json").read_bytes())
+        manifest = json.loads((HELPER_PATH.parents[3] / "tools/legacy-manifest-v1.json").read_bytes())
         initial = {
             "codex-config-optimize": "ff00ffc5796fc78e9a3feb9bf10926f237b63da4d64fa2bc9fa7010718f4aab0",
             "conversation-handoff": "7c7f01c8953636332e533aebd8a15dc4dad53591e16738ef1a8088edfa8c1316",

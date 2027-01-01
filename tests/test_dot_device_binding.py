@@ -11,7 +11,7 @@ class DeviceBindingTests(unittest.TestCase):
     def test_standalone_implementations_and_isolation(self):
         for name in NAMES:
             with self.subTest(skill=name), tempfile.TemporaryDirectory() as directory:
-                funcs = runpy.run_path(str(ROOT / "skills" / name / "scripts/device_binding.py"))
+                funcs = runpy.run_path(str(ROOT / "skills" / ("mivuo-"+name) / "scripts/device_binding.py"))
                 root = Path(directory)
                 studio = {"computer_name": "Studio", "local_hostname": "studio"}
                 mini = {"computer_name": "Mini", "local_hostname": "mini"}

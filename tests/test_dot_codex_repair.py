@@ -12,7 +12,7 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-API = runpy.run_path(str(ROOT / "skills/dot-codex-repair/scripts/diagnose.py"))
+API = runpy.run_path(str(ROOT / "skills/mivuo-dot-codex-repair/scripts/diagnose.py"))
 GLOBALS = API["diagnose"].__globals__
 
 

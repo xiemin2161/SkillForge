@@ -1,0 +1,62 @@
+{
+  "releases": [
+    {
+      "skills": {
+        "legacy-bootstrap:skillforge-update": {
+          "current_files_sha256": "0fb203cc6de4775567f3cf9d62741fa596b98da0415c22cd4aef18b02cf9d6dc",
+          "version": "1.1.0"
+        },
+        "mivuo-agent-delegation-policy": {
+          "current_files_sha256": "7a088f27ac8d654ac34a2bdefc097254639f67b7c12aea72b56314e75122d7f3",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-config-optimize": {
+          "current_files_sha256": "376ecb4a06741ebb85edf9ae10e3316f13bd2b71d2a099732727c81ada8ef9f5",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-execution-guard": {
+          "current_files_sha256": "af9569ea6ad3a86d714c9bf784a2328456badf7a5897b3aa6f3111bc49db8127",
+          "version": "2.0.0"
+        },
+        "mivuo-conversation-handoff": {
+          "current_files_sha256": "662c095796edc009b77bee293ae5fc08f77993c84104d7dca3895e2286bedab9",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-codex-repair": {
+          "current_files_sha256": "1c0895f30e819ff15a669c55d25ff8587226a77b8d66a61f2ed5dee36fee34f2",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-imagegen": {
+          "current_files_sha256": "ab305f42f1de0152099f8f176f1d2f55b43303906fca5a65bc7026f566ae8196",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-project-manager": {
+          "current_files_sha256": "626517cd775c21b2f6cdd5d6c88bc1cd551fcb093bbf5a9d08347ec4db37489f",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-video": {
+          "current_files_sha256": "68ad78e0003e30731e8b67dff5a1ef3ff3c1b65ac4fd22c4abdf74d9abfc9899",
+          "version": "2.0.0"
+        },
+        "mivuo-project-acceptance": {
+          "current_files_sha256": "28419e5f74ba67f061b26097cca6f2519afce7fbcbf363052810c025b55a64d3",
+          "version": "2.0.0"
+        },
+        "mivuo-review-prevention": {
+          "current_files_sha256": "d01d198efc7349f58bd9edec485d5c9cb1e2351be7d0f79c6e32cd01cf438ee9",
+          "version": "2.0.0"
+        },
+        "mivuo-skillforge-update": {
+          "current_files_sha256": "a77adb9cf5d3e641dbf8e2f56fbc5bb86ac493c22c0fce441da5d448076f79e7",
+          "version": "2.0.0"
+        },
+        "mivuo-update-all-skills": {
+          "current_files_sha256": "dd5ae6489f1a167974a8399a4b8f3c5e8a9c91eabb82d5451e2154920e270a10",
+          "version": "2.0.0"
+        }
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "schema": 1
+}

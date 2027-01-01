@@ -5,7 +5,7 @@ from datetime import datetime
 from pathlib import Path
 
 module = runpy.run_path(str(Path(__file__).resolve().parents[1] /
-                            'skills/agent-delegation-policy/scripts/temporary.py'))
+                            'skills/mivuo-agent-delegation-policy/scripts/temporary.py'))
 deadline, apply = module['deadline'], module['apply']
 
 

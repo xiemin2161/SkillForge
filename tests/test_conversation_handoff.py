@@ -8,7 +8,7 @@ import sys
 import unittest
 from pathlib import Path
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills/conversation-handoff/scripts/check.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/mivuo-conversation-handoff/scripts/check.py"
 spec = importlib.util.spec_from_file_location("handoff_checker", SCRIPT)
 H = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(H)

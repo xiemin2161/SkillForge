@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 AUDIT = runpy.run_path(str(Path(__file__).resolve().parents[1] /
-                           'skills/codex-config-optimize/scripts/audit.py'))
+                           'skills/mivuo-codex-config-optimize/scripts/audit.py'))
 
 
 class AuditTests(unittest.TestCase):

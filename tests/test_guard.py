@@ -15,7 +15,7 @@ class GuardTest(unittest.TestCase):
         self.config = self.home / "codex-execution-guard.json"
 
     def invoke(self, *args, ok=True):
-        script = Path(__file__).resolve().parents[1] / "skills/codex-execution-guard/scripts/guard.py"
+        script = Path(__file__).resolve().parents[1] / "skills/mivuo-codex-execution-guard/scripts/guard.py"
         result = subprocess.run([sys.executable, str(script), *args],
                                 env=dict(os.environ, CODEX_HOME=str(self.home)),
                                 cwd=self.home, capture_output=True, text=True)
@@ -47,7 +47,7 @@ class GuardTest(unittest.TestCase):
         self.assertEqual(other.read_text(), "invalid")
 
     def scope(self, cwd, *args):
-        script = Path(__file__).resolve().parents[1] / "skills/codex-execution-guard/scripts/scope.py"
+        script = Path(__file__).resolve().parents[1] / "skills/mivuo-codex-execution-guard/scripts/scope.py"
         output = subprocess.check_output([sys.executable, str(script), *args],
                                          env=dict(os.environ, CODEX_HOME=str(self.home)), cwd=cwd)
         return json.loads(output)
@@ -67,7 +67,15 @@ class GuardTest(unittest.TestCase):
 
     def test_unknown_scope(self):
         (self.home / ".codex-global-state.json").write_text("broken")
-        result = self.scope(self.home)
+        # In a project-local temporary directory, a real enclosing .git
+        # would change the scenario from unknown to known project. Run the
+        # original implementation with synthetic ancestor checks only.
+        import runpy
+        from unittest.mock import patch
+        helper = runpy.run_path(str(Path(__file__).resolve().parents[1] / "skills/mivuo-codex-execution-guard/scripts/scope.py"))
+        real = Path.exists
+        with patch.object(Path,"exists",lambda path: False if path.name==".git" else real(path)):
+            result = helper["resolve_scope"](self.home.resolve(),self.home.resolve(),[],False)
         self.assertEqual(result["mode"], "unknown")
         self.assertEqual(result["roots"], [])
         self.assertTrue(result["warnings"])

@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 api = runpy.run_path(str(Path(__file__).resolve().parents[1] /
-                         'skills/codex-config-optimize/scripts/registry.py'))
+                         'skills/mivuo-codex-config-optimize/scripts/registry.py'))
 
 
 def record(count, prompt='sample', model='example', cache=0):

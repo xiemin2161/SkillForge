@@ -45,7 +45,7 @@ def command_tables(text):
 
 class NaturalLanguageDocsTests(unittest.TestCase):
     def test_each_skill_has_discoverable_routes_and_examples(self):
-        skills = json.loads((ROOT / "manifest.json").read_text())["skills"]
+        skills = json.loads((ROOT / "manifest-v2.json").read_text())["skills"]
         routes = (ROOT / "tools/INSTALLATION.md").read_text()
         for name in skills:
             with self.subTest(skill=name):
@@ -78,16 +78,16 @@ class NaturalLanguageDocsTests(unittest.TestCase):
             "update-all-skills": ("更新技能", "更新skill", "仅检查本机全部技能"),
         }
         for name, shortcuts in legacy.items():
-            readme = (ROOT / "skills" / name / "README.md").read_text()
-            instructions = (ROOT / "skills" / name / "SKILL.md").read_text()
+            readme = (ROOT / "skills" / ("mivuo-"+name) / "README.md").read_text()
+            instructions = (ROOT / "skills" / ("mivuo-"+name) / "SKILL.md").read_text()
             for shortcut in shortcuts:
                 with self.subTest(skill=name, shortcut=shortcut):
                     self.assertIn(shortcut, readme + instructions)
-        update = (ROOT / "skills/skillforge-update/SKILL.md").read_text()
+        update = (ROOT / "skills/mivuo-skillforge-update/SKILL.md").read_text()
         self.assertIn("只询问是否有新版", update)
         self.assertIn("用 check，不安装", update)
         self.assertIn("--skill", update)
-        manager = (ROOT / "skills/dot-project-manager/references/commands.md").read_text()
+        manager = (ROOT / "skills/mivuo-dot-project-manager/references/commands.md").read_text()
         self.assertIn("项目级 codex 覆盖", manager)
         self.assertIn("不新建或启动替代对话", manager)
 

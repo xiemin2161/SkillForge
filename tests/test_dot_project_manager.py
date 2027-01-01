@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills/dot-project-manager/scripts/registry.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/mivuo-dot-project-manager/scripts/registry.py"
 spec = importlib.util.spec_from_file_location("dot_manager_registry", SCRIPT)
 registry = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(registry)

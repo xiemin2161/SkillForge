@@ -5,7 +5,7 @@ import sys
 import tempfile
 import unittest
 
-SCRIPTS = Path(__file__).resolve().parents[1] / "skills/agent-delegation-policy/scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / "skills/mivuo-agent-delegation-policy/scripts"
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(SCRIPTS))
 from effective_mode import effective

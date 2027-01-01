@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1648" viewBox="0 0 960 1648" font-family="system-ui, PingFang SC, sans-serif" font-size="21">
+<rect width="100%" height="100%" fill="#eef4f4"/>
+<text x="36" y="56" font-size="32" font-weight="bold" fill="#123344">Dot 视频制作与剪辑</text>
+<text x="36" y="100" fill="#365761">模拟对话 · 虚构数据 · 在 Codex 对话框发送</text>
+<rect x="200" y="142" width="724" height="91" rx="18" fill="#153e4f"/>
+<text x="222" y="171" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="201" fill="#fff">开启Dot视频</text>
+<rect x="36" y="251" width="724" height="91" rx="18" fill="#fff"/>
+<text x="58" y="280" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="310" fill="#123344">项目「山居」已开启。之后可以直接描述制作需求。</text>
+<rect x="200" y="360" width="724" height="127" rx="18" fill="#153e4f"/>
+<text x="222" y="389" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="419" fill="#fff">用两张已授权的山水插画做七秒竖屏短片，中间一秒淡化，给两句字幕</text>
+<text x="222" y="455" fill="#fff">配音。</text>
+<rect x="36" y="505" width="724" height="91" rx="18" fill="#fff"/>
+<text x="58" y="534" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="564" fill="#123344">目标电脑离线。请在 Dot 的电脑卡片点击连接，确认本机。</text>
+<rect x="200" y="614" width="724" height="91" rx="18" fill="#153e4f"/>
+<text x="222" y="643" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="673" fill="#fff">已连接。</text>
+<rect x="36" y="723" width="724" height="127" rx="18" fill="#fff"/>
+<text x="58" y="752" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="782" fill="#123344">目录核验通过。发现当前 FFmpeg</text>
+<text x="58" y="818" fill="#123344">缺字幕滤镜，改用本机文字图层。配音使用本机中文声音。</text>
+<rect x="200" y="868" width="724" height="91" rx="18" fill="#153e4f"/>
+<text x="222" y="897" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="927" fill="#fff">继续，保留成片、音轨和字幕。</text>
+<rect x="36" y="977" width="724" height="163" rx="18" fill="#fff"/>
+<text x="58" y="1006" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="1036" fill="#123344">已输出 final.mp4、narration.wav、cap</text>
+<text x="58" y="1072" fill="#123344">tions.srt。七秒</text>
+<text x="58" y="1108" fill="#123344">720×1280，完整解码通过，字幕及转场帧已检查。</text>
+<rect x="200" y="1158" width="724" height="91" rx="18" fill="#153e4f"/>
+<text x="222" y="1187" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="1217" fill="#fff">查看Dot视频目录</text>
+<rect x="36" y="1267" width="724" height="127" rx="18" fill="#fff"/>
+<text x="58" y="1296" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="1326" fill="#123344">山居项目内 assets/dot-</text>
+<text x="58" y="1362" fill="#123344">videos/。需要改位置可发送「配置Dot视频目录」。</text>
+<rect x="200" y="1412" width="724" height="91" rx="18" fill="#153e4f"/>
+<text x="222" y="1441" font-size="17" font-weight="600" fill="#fff">你</text>
+<text x="222" y="1471" fill="#fff">关闭Dot视频</text>
+<rect x="36" y="1521" width="724" height="91" rx="18" fill="#fff"/>
+<text x="58" y="1550" font-size="17" font-weight="600" fill="#123344">Codex</text>
+<text x="58" y="1580" fill="#123344">已恢复项目默认视频制作入口。原成片可继续使用。</text>
+</svg>

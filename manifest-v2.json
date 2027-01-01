@@ -1,0 +1,3656 @@
+{
+  "aliases": {
+    "agent-delegation-policy": {
+      "legacy": [],
+      "name": "mivuo-agent-delegation-policy",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "463419b1abffc3758f8c55e0527aec48ed97031f43468aa9e03d3e8366344935"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "9d86ea58f7cca2a810ab4cb690be338c0b952170a3c8af92575412f81b067538"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "affa3dcee73aa46ebb7b849fbb9dee3498299ceccd038727f7a785be79ef6d87"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7497dcbae623a58f088ad3b35ede2c1ac0119ed669e68b72b0783e90b7797be4"
+          }
+        },
+        "1.1.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "52e416094e8a4e2e031320f41fa0449b6f8f9c76d47176e8767c0e14226e93ba"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "0b0930029a7c06dcaa31b2eec642f461070ea32911393e2fafdec6d2a045df47"
+          }
+        },
+        "1.1.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "0088ab509f31eacbd6e67f1b15b5ceb699c495ca6c8c4ba87b853b34d8e465f3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "e3eb32065e2e3b9b230cc408d765a3b2fa1fd7c59675bc92a4c31b5c544a6532"
+          }
+        },
+        "1.1.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ca50576de3de572741b0dd1eb16cc38f824be10f9788a7f4db3e104fadd9fe69"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "45f1ba5109ab4d5ae13c5b7bd800ce2305cfa72416e19f733c239e57cd20618e"
+          }
+        },
+        "1.10.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "dca76779cce01a9162d77ab81595c51a30f3076d61e2b70e661a829baba1430c"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "bb561113c1d630ffce0bb2de2edd84771a5345d11755dad3b2985fdf7c2d2609"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.11.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "fe64dc31ace9396878cc50702d9a5593d4c6d0b87984ed829ddff155d6e64e3e"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ad395818bf5df787a59fbc6f9e741d2b45fa0f984ef9a768f1c467fce16e1f0a"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "e19810cefe90f9eeed03f48f576e56be77834f84c0937cfe1ad28da0c19485bf"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.12.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "19fb7d9be2b8c41c107d56a067b5c9653edf596e82dfd6fd9995bd32af03c8d3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "0f84ba7ecd6e31d3d3b1f43275077a7723242b6cda3fb067e6fb8e672b552802"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "e19810cefe90f9eeed03f48f576e56be77834f84c0937cfe1ad28da0c19485bf"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ef4a3c2704a8643e123933434a0d06992835b427c38c123f2a3f387313383406"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "5e1b55368796b0288bb4e1f63ee7ff933e1c5934678e96cabed09446a5b1b489"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "4c178555954f2381895fa1b861a05a204e678a8094e72633a88e54ad3bcc4dd2"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5f5805dcd1cb6996e2935980dd1e902fc097a749310cba04ad5b7c3546dcfc28"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "fd98e9dda30ec4161bf1314dae158526f0d5c957934ddeb4137049026db07562"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "0549355f4fa1759477f2eec5af3015e330dcbc44c3017d174aacd6d4794351fe"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "acbbc6004d181ed40886db3b08a38b0ea6c26e900d19ef52805d4bdde4b3ff90"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e85822a530c0d18feb1deb4b12390a120510609653ed3809cc971092ba7ff09c"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ff41eb601adc1440a77b5f3d4f848c4cfce12f5c87c2df5400b752190e05e07c"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e03769c95ad6bf021668d7596c528ef7b500665421e6503c06c9237e20ead6d6"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c4489cb8cfe8299db166008fc1c27f584925efaf96fb93d30ff2836e494ad7a2"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "22bbd4eb35b3bad26d733af45b4707445e35be9c68845e2cd4f13c44db2c7239"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f291ebe51b1ec0ed0939a75e25174224315cb8abc4edee05a0b475ff5ba9b875"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "bbdf1d6d9d7a92ef1b5462a7e7fecb66038dbb6df9a807b3ab24a53cce0cd754"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.13.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "041e0504f474d8f7341fe998f5ac2ee234597d1d5e3d8fc91bb344b3cb046c7a"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a27739fee0a3e9f2f037b659c63ec037ac4fa9edfd3369b716270bc93c7fc4f3"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "ef17cd8e7720fb45bfed7474cd47ef6033cff15546fa13f74876d9022c0a261f"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "c7b7c34023f9f6e2e733cd8b3f62244291632d3c6d5397d21c34b2d321f64f62"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "5c871b1398fc9fed9cf003d0e5e7c84f342c2f73a30a7d4f7077073cd56f3817"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "eed51dcd6354a6db41ed65a47d60364973526ed374860c9699c35ba687f759a4"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ec6e246dbe3e7ad1019c4b8ccf3d8c25d4ef78edb727369c262bf590f42a318b"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3c731a75b9871ac609135116fb369296b6441f4f68f809b85b8bcb33dde1b2db"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d6562b4f46ccd69d01f04a832a2c89725733569a5b9680e77a8d9978c4403500"
+          }
+        },
+        "1.3.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3f024b20516320e7382c2e51bcde79aa81a66ea40d5f9dfdb19e34040a652ac4"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6878f3da6d9ba304e5ae2fb75cec5533b113af38da2bf1d00e37308748cf9f3c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "f7e27e6b5e96d72266fd9ee62e5cc8896a03c2df80a075d7eb368dbe6953864e"
+          }
+        },
+        "1.4.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "caa66143ad6a60d9f81359781d543519b29af234dbe8bb6e12eb440d88b08165"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "06908c56c75069230819584224257b9619e0e84776b62159c47f111642021ef5"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "12cfab37063a6a0e62e417e87fa3e29e82f6616633ccbdc7df90095c989fbffc"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "93bae04fdd93e20d5e7fcb928b090ce911e016c060fd3db4a7d1fb313ba15539"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "f7e27e6b5e96d72266fd9ee62e5cc8896a03c2df80a075d7eb368dbe6953864e"
+          }
+        },
+        "1.5.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "47e36d412ac73debe41b2f9af1a4142c45aae006ff72dccf127d0f95ae550952"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "fe663051e5a9d70e046b461d103b17ece40268c3f9c6c58e6fb3d6f055d1e363"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "12cfab37063a6a0e62e417e87fa3e29e82f6616633ccbdc7df90095c989fbffc"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "93bae04fdd93e20d5e7fcb928b090ce911e016c060fd3db4a7d1fb313ba15539"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "e93d91b71a336927db2ada8a379a087a2f63a8970079c9f31db3a857befb5619"
+          }
+        },
+        "1.6.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e0f4dd1dce2f7fd62de44050ec30b0f30fd1f02a507b42613dfd2ad70661a6a5"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "8834679ec133b020094bbf7dc8d69a6b7a7fcc53829603d7c8237b3228c426cb"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "12cfab37063a6a0e62e417e87fa3e29e82f6616633ccbdc7df90095c989fbffc"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "93bae04fdd93e20d5e7fcb928b090ce911e016c060fd3db4a7d1fb313ba15539"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9cab476926edaf3e11d5bbc6870f9d18a2f987802a0cccbbab8880a2505e1e2e"
+          }
+        },
+        "1.6.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "1358ac045b33e535582164f75482e79201236b2db19c68186b978c326229f0c3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "120d57cf099695fa3d4b1df10706c74026cb10dcde3b27b705d6ccfe2cebacf7"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "12cfab37063a6a0e62e417e87fa3e29e82f6616633ccbdc7df90095c989fbffc"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "93bae04fdd93e20d5e7fcb928b090ce911e016c060fd3db4a7d1fb313ba15539"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9cab476926edaf3e11d5bbc6870f9d18a2f987802a0cccbbab8880a2505e1e2e"
+          }
+        },
+        "1.7.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "91ff6fc8fb4295eddfed26958bf475139687fd4794e8d884c55af7d01efc4a30"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c2221dec81c802d85ae35785eecfe41c714b4cf55b683557598b88ad87110891"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "de0c09f9328eb74a3dfcec0e4fc5bfc9cedb0d9ed78e149e04de1e169097d836"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "d9e5e301686c3c7c92f763c80606bf53e0c6485f6e8e26ef85ee061769dee9e2"
+          }
+        },
+        "1.8.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "cf1a1db57aeccef950e7cd13ef35dc93004b7629a2afb8329b18904e5f8caeae"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6b5116ad58b202cac989a7e5a015ebee17ec42a49a81b8bdb8d4607b37aec06d"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "de0c09f9328eb74a3dfcec0e4fc5bfc9cedb0d9ed78e149e04de1e169097d836"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "75c3fa2992d51f9c47766db488a7f54f5affd3c6725d71cebce7375dc5f128db"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "79fc44ae70b5114d559dd0ee20037680f22048e9f2fa08a6cc3e45a0876b7192"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "bb2fcd219b705d0f857bdeb8fbcf63d00e6878bd835c93f936b212739e434164"
+          }
+        },
+        "1.8.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "cad8b651ac965a34dd6d2c58cf71ddb1b5ed52e540716af84d944afe73e1d603"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "94d28668c9c183aa984c5c225283c57208cb1ac2ec75d8f41c6c18b0c3747019"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "de0c09f9328eb74a3dfcec0e4fc5bfc9cedb0d9ed78e149e04de1e169097d836"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "cf3788a9d7bbdc8f679c2f2aeb7dea25e3de76eaf69133b3721750df780c9323"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "79fc44ae70b5114d559dd0ee20037680f22048e9f2fa08a6cc3e45a0876b7192"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "f4c6afec9cd31d919747db6ab42f9a3599f8db5d58c54ef35e1cd97ca420f7fb"
+          }
+        },
+        "1.9.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ce4298d9aee2bbd8688bd59ae4d1299732ddfd39ee7776539645dfbbe98c6318"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c9b5c3c1aa10b630b6773500291b72d3c3c61d4c0d06a94304329aa18026498a"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "2a42e909764ddda7b0bda2013efde38dd68b6338f7250fee787b6511ced0669d"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "79b9c93438e52d74a80dba5646646c200732768ed0d2dfe60ae9d29496c480ce"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "888a286c6cd93f876638485dfc2bfde14eec812dc9f4c0f41456522f11bc7454"
+          }
+        }
+      }
+    },
+    "codex-config-optimize": {
+      "legacy": [
+        {
+          "README.md": {
+            "executable": false,
+            "sha256": "42b5ce1739f14d15003730f07062f0ec2c528d6d412f2b70660c3d376aa51344"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ff00ffc5796fc78e9a3feb9bf10926f237b63da4d64fa2bc9fa7010718f4aab0"
+          }
+        },
+        {
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ff00ffc5796fc78e9a3feb9bf10926f237b63da4d64fa2bc9fa7010718f4aab0"
+          }
+        }
+      ],
+      "name": "mivuo-codex-config-optimize",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "42b5ce1739f14d15003730f07062f0ec2c528d6d412f2b70660c3d376aa51344"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6881917609d5089abbe12016476da4894b7fcdd0826b1c62a1a42a30707be123"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "054d0876954b3dd3644fde7d9620031a6ef46fea11c53cb898d55888819b1841"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "33199852a45bed3b1291e4e4a419a15c504223298fe3d820ba86536375022d68"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "bc7d1f96f213c6becb7dbbcbd2b9b369da84b647f0f556efbcb610f95068983c"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "0c58d9e1521094b86f68fdafca41127ddda90703add2e7fc5eff8d3e464eba62"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f8c9e127d84d80a1a0dde49922039d0d17e881d2f4718c9e90d4ab5e9749b567"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "d730d7aaa682204b1312b261e753db5a6492ed96bb0bea44c3e08eaa5d59870a"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "eeffd02aa9ef181e7d327b2a5cd3ecbbe58d8a4d109d724fa020917af364c299"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a50891f208e6f68c39da1ee0b1e30b88c250622c37a9221256980716c092eb30"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "4cf00fc0289404934df4d4fb5aa54dfedfe694c874c83b84145ef5fafa583751"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "e01ba0628d0fb1d5a81d62c5fd52bbb746580195895a303682765b5c856b191d"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bf512d01305c8a953ffd739d1f592765cb3060055054b9d27a73891f69f71f0f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "caec865175797d2d33f0685a8734111dc9d607abb3f5a401e1471ae68f451af6"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2931681c39d24f79140a6a22100c7a81973b56bc61223902c52b28f63d79cab8"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6b50f66138dc1f1a941e248b6314a181b2648c38c9fff5c428004ba9f2eb93fc"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "1be801c62acdd5cafdde251442106fe7c94a0b49fe6c3b980976218e38350b0f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "1c3758984084237d44869d1e51eb9029bfd94a252e6472b5052475c3682fde96"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a164c0029b61e1469586094338eec4fec74f624bf8b0c0b80c48aed5d7e7951f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b8558ef85480384d506ac222a8e2c5cc8174027712bc88d4efead23d860c3530"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "10f691dee83e04eb9dda39c2fa2601c96c7ccab12cf4f522535644f5967563d3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a971987e12e7d4ef51296e1b0f43e9596dce31e35efbbc011fae5f1097a767ae"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "28a1d6515c4e6c582d5746b74bd3d022e8815457cd8fab7df50f8377710c4ca1"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "e85d7f2a2ddcf3edd885c7217209d3ef3646b56a36035593be35b0bf010e5677"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        },
+        "1.3.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "73e1aa43bab19f3381f2ef9cae1943b15e6f0aaf29663d08ce9a14070c9852d0"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "4ac2e5d615afa75428fb32511c93854b8bb49204b0df442532906f0c1559e862"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        }
+      }
+    },
+    "codex-execution-guard": {
+      "legacy": [],
+      "name": "mivuo-codex-execution-guard",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3cd426a5d369fceda08a4196678a0cc8bc673ae44c1bb2811127e286bbb99700"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "2cf3822d28a66572aa00dfb5bc43110266c85f7a7980dd5d9c05b159b92bbd8c"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "32db38a891270413e9043337da8777c07c4b91e1c0b27522aa7d37b482554c92"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "8ea9bc008664813e49b906a2f8553d550a3d1a0a2b629d46c235cd3525a0764d"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "583ceec1bd7315e8b038c995852504f18784644550aba4c0d3bf5f6862951d86"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "319e0334bb6d9dfc6893428e881b1eac82c0b1d62c648c153c332f027c0274a9"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2c8137d551faa5db2c86a504bb01d9ef650e5369b70622b4c3b490b1cd8dd0e1"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "eb601eff9e88c300bb1e3b9ace80c5f96114515666fa9c9d025c38c2873b138d"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          }
+        },
+        "1.3.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bd2c30e8d525966de3de6369f7936a10eb36bada38fb54868f0277f921683201"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "85cb6b924cf073a212ce7fefaffba8e00305e5a93c894f12b042c6178dfe60a1"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b0e890e26c1e2d45e365ca9a14d4534f388cd5aec34068896ccbf3a2c46faf73"
+          }
+        },
+        "1.4.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "899815003644d89907bb2aa8a842e12f3ed153735513a30cfc5036a5035566a6"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "5e6c257540b6cf3ae1dd0eac7b59c2d2755ef72a575e6d024a82562de292fca0"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "81643e0328857f60c28c2477a097d87098e2afd6c23840e130af55ff8501c2f6"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c4511a89c6136e1fc5ab26c62317cac39171f430a8af4bdeb8bac3859c5dcd57"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bb6ef7f8ceead69ab919c16c37bcf87951fcfa741bd8b250054249b321a8bbda"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "93291e8b9253d0f7cc218e0ee4e58bf281e4616e66965201a608f411ca3ff679"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a970b46cfd00f54958f52592cca00edcecaf76f64c017cfce83629a4c9164496"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6c949f3defda86c62852d4a5afd355de56666e1b44a1485a5a15d53bc12beaef"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "b58e3202dfc376af259be7ea68f7f544e998cfc6e78fd79cb01b781fea17ba8f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "459e5bc56c3150cc5c4055703c4806d5ad5efad57fcdd7a7e1d667f8b68a76e3"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a5809ac5110dd0e33eb6ba23e3afea27ce245c06571c1654fd96586c081c68dd"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "5f5badc42abe9a2b4a9f50a647630d8cd3287564fd73e3b4a1715beb1de17868"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        },
+        "1.4.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "c2cf3ecf0e965ae302d65a681e5006de2068d1fcb572272c47d0faf9393013b0"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "e5295bf7d65dd666f161368bbf09569411ed5e9d2b2e73667bca38d8f63ab233"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        }
+      }
+    },
+    "conversation-handoff": {
+      "legacy": [
+        {
+          "README.md": {
+            "executable": false,
+            "sha256": "e10ae6918814402cb946ea115799a478d9405f95ac1d8969b63293202b465758"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7c7f01c8953636332e533aebd8a15dc4dad53591e16738ef1a8088edfa8c1316"
+          }
+        },
+        {
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7c7f01c8953636332e533aebd8a15dc4dad53591e16738ef1a8088edfa8c1316"
+          }
+        }
+      ],
+      "name": "mivuo-conversation-handoff",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e10ae6918814402cb946ea115799a478d9405f95ac1d8969b63293202b465758"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f9979fdb8886abfc37677b868a2ac5ca8acc23817d9d96b2fbfb8a81433b6554"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "7edbb5ae486814b52ae54889fd3fbca8839897a9f663fabb6c5bdc1d7ce93c2e"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a4349d9de11f0f76cd091b4a835cc99a0522aa5036509866f8398041fa4721e2"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "79e9677592c4c2d2300f22ec84ceec21ad671391e8318382e289abb1e2a45fa6"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "cb4bce91bb3c2e75c05a2e2254e639a64474b818154421034b2dd900896534cf"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "0a56905b2ef61608f5c87480c4702ab1397282ec036018682c0fa5412cb250cf"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "07a913e7047b949668f8bb5de23a5d382b6ff0db73e65ceba93eb999bbc01cab"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "7450e743897903d163d9755609f3914a4ce1d72c99b108251a6cbcc54f0806f7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b86b7f89f97a99f8bf8c4a4ed36fbd93c4ab75cb9eb9c9e0a473abc98c4c8cde"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2666ddc5e0b6079b3eb02401b6642a7fa3a4b3c9b10180eee458cde5d90325f9"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d8d3b5d4a289f24aac27989167fbeb19808ea7a0a9b3ed501c24013a51a567fe"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "c000f7ee1c1cadec87bfdf91662a5128c6075dc6be00c2fed57cb2d5e8c90c56"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ec874f22f9c530ee8d46f396d851aba6ba0c337d69c548710f35bdd93a0e8e6e"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4f45268ca74cd041e2c39bbf9590c6818961ad2401a39348c881552874b97be6"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "1825e7fb97fd86487d628ab109dcaab5372661a2c0008b516a8050e14c7c5027"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2509f60ff7b9f5c13816e5ba116cfa256729ba044709f9fe5c963d1c6cf14734"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "9d050b91e489d21dcd7907510c1bdccc2af9d5772451ee1f9f0bc4b3650b82b2"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "966d8fbdf993d6b28d9e0313ab1480b016f84e9552c7dbcf08a6751d9502b190"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a63da1246f9da2c1872ff884fdec72bb6d860823ab59e4088adf4f1077c83342"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.2.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "41e57208bd7639d228217c69c7c802089597ab268529653d58028f7aa5845933"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b67e0d8c47fab1787536b34f913e5a529cbdc0124ae6e3c180972c7f43f7791e"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "557ca1cc146b3c8d2b484952244f6dd53762b000b66472ff3b23e8b489cdef28"
+          }
+        },
+        "1.3.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "80e942b608a1cecfabd533e7ad921ed99905f8a13884fcf56cb30978d8a14600"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f728cf5ec5f03877ff65852764b7096c57184e893854be34134a484e8967b7c9"
+          },
+          "references/automatic.md": {
+            "executable": false,
+            "sha256": "71f40ea909a76f4479d1603f8bc433655b9da17d39b32fa31f1f24ea4df15780"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "140601544dd4d6c5b8b96444b2aac1a4c4ed4f63059a4483e7a0378d2284fe9d"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "99c2408fa6db3edd55931a9cb5c623aa6d9605f77bdd940f0081eba70c713a5d"
+          }
+        }
+      }
+    },
+    "dot-codex-repair": {
+      "legacy": [],
+      "name": "mivuo-dot-codex-repair",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "29b6e53c830c9417e1faf98ccccd37d45ef60085eecd705f067d8cdcfeea9ce9"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ea37ceaa72d3c66516509c9e30915c1c14b7a8a511f0955aefb19d6c87c3ff62"
+          },
+          "references/diagnosis.md": {
+            "executable": false,
+            "sha256": "17ad8629e9e7bcf81d6142f38ea7a388daa644569ba9da06353bb5a3857060e3"
+          },
+          "references/recovery.md": {
+            "executable": false,
+            "sha256": "043dbb4ceeb1c251d5c18abc3d9d2e65177b96ca0891d6e471369f4ee63aa3d8"
+          },
+          "scripts/diagnose.py": {
+            "executable": false,
+            "sha256": "097ff5894bd923ab27fe3c1347df0f911594e59a386ad6f35bb7e94a33d38c12"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4e5129c94b99ae2423582918c60eb6964e447839cd15e0499ff46d956818bfe7"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ac2d1eb2a5cb0b201b5607b68f00953d00a2f138a9649562ebaaf18aef83fce8"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "2da9cf3ae78c08cfc27830e279d2de73f239b1a5593b2310d6de3c61e5d94230"
+          },
+          "references/diagnosis.md": {
+            "executable": false,
+            "sha256": "f4d6055def2fa5c341cb8edf6a8c5fe99f57dc2f67cd66a5108ee42ca9956a54"
+          },
+          "references/recovery.md": {
+            "executable": false,
+            "sha256": "0e7672546b5c20f9c7f076061e814a63535860cad900d4b52be2e275adb6cd68"
+          },
+          "references/turn-and-window.md": {
+            "executable": false,
+            "sha256": "72435f21dcfd67cde73a68732e1bff0adfc3ac501b2d443c551518a3990e6364"
+          },
+          "scripts/classify.py": {
+            "executable": false,
+            "sha256": "61ca467084d424c8d510141f9a7b1f8511d6f90edeac6dce073dcc6f09fa687a"
+          },
+          "scripts/diagnose.py": {
+            "executable": false,
+            "sha256": "097ff5894bd923ab27fe3c1347df0f911594e59a386ad6f35bb7e94a33d38c12"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "90b9d003eb1c20309bee49136662f805c9b24c464fee8608f3cfb17fc1387712"
+          }
+        }
+      }
+    },
+    "dot-imagegen": {
+      "legacy": [],
+      "name": "mivuo-dot-imagegen",
+      "versions": {
+        "1.4.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "f62f5e14debb8ac7e935c3c0cb7785e3069c90df097141a29e66bde48a590b7b"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ee57b542b5fda3a88ea0efbe75295c12a7a73da183c7213d5345c6c9afea26d6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "87092e2651436bda6552d5510656badb13f0964d753db3b9991bf66f7fdad762"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.5.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5dc03e83c45764854f84f8560b3d398ac84a78cb8322a71cf1bf364a3cb74f4c"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "07615e60bd3c4ab2b561ff6b49c3986dc2cb5d8b1e0d9ac6f1ab43a411248857"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "26bfbe6b7c9ec658be56e43e7c6ff07be99fd551f6548648a318e565584e4133"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "31256777c54fc5346e8c340d6fae952b1e5aa078f66990e5a856641395d6dad8"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "97068eac7d697860586ab311b43db9a6a8d323f8dcb16ec56df853ee35d29c9d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "b53d8a886b0062f6f98454b11452b57eced16b91d052eb4316a25c0b587aa26a"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a9b04162b1fb8709046827753b08b1b7a3bbf00e95b18ee9764f6e98df455e73"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "be13e783e0579af6742e1b6087b71c24b6a1902b7b9d2d80d27c8533b5f7c3db"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "708fae2f27761f3e62ef07bc9e63e772b645100fce8c5065657856c4ae524d1e"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7193e537d07bb5d0ef5e66df63e1ae8040732a5a6c04708dad2a15941f44bb75"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "105191660bf4c9c6deb166c0566b344f4484644d5b6369621a762f34cb93c9e0"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ef7b1800a074fc952d48e27f2401736aeec0938a14c2447497a30ae75df138b8"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "b5baa4d748829311b7bd1b22c31830c9593f0c017f16e770b511b14edeeb2458"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "14d4a84ce3809bd81163710a811e5ad600ff25250984ff3310855c15db0f4cb9"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "578bc548233bee498e23bffe5f5f1dd0b5b645e69576387621dff3073b197f94"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "8ed78e42c69e1e218cad7a54f79621b09155997b58b463cdede9af35b9294506"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        },
+        "1.6.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "8b3c98303bd89c11f3dc55a5a9844706faf267a94a39c925dbd258ff599f9ba3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "df601abaa978cb792139535eeff32179156c66cb525b59d1741b3a4c9443a79c"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        }
+      }
+    },
+    "dot-project-manager": {
+      "legacy": [],
+      "name": "mivuo-dot-project-manager",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "37003c9444f1620ff694a595911a7f4314563b4e664bb45205abf7a63a56d69d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "fbf73d88fe9f390c1ec03558a53bb1fcb4d2214e0a9b5a8d48461af94f1b1916"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4d57004e0b39e8fcb58b286334f0b706c3eefa43ab69096bb0ce43da02c3c867"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "df4e5ee9f8cd3f6f57a6b345abe6d422b1dd50bb8bace3cb4f84066e650d56d4"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.10": {
+          "README.md": {
+            "executable": false,
+            "sha256": "acbe9bd427e9ce3df1cc6298b917e32e7981ac29c3cec801955674223f047165"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "70c5580413d14e23261ad233d705190346e40b4490fff4766c8f1ed916dbd7a0"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "e0c6db248192a386f98891fd34675bc5d034c4a924306260ec1ead27810fef4e"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "718146d64f5ae79749733abcbc0bacb2065cb872ad864eaa59b58479f265f070"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "08977e6c99b8956e43a6a4945c5c390db221bc4e4cef8b0ffa14ad1cc41570ed"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "711270424e5ce31e8613eb95c11ff61b0fbac4e414f92f77e5c99a98c7c2b393"
+          }
+        },
+        "1.0.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5c2fbb0a16933fbf73423faf414c2e4b7d07285fa373a354612727cdaf380063"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "df13490ee8c84e1c65adfcc889540008b84dadd48f845cbe9221911f523b636d"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ee5aaaf40d6b0d6b5f1b58e929434a243b79c55103c1dc271b61af410d67d65f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "77ed973683de3b6a32bf5024267c35094d6b7da918047586480f56ef22ddcfc8"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "201e57eb68dc31f533416a2a450b0789f9c73149ccd329b8f8bc877100c7dee2"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "dac6ba1d02b8787e328f847318cb4c8dd65bdc7579c3a15ceb0b391ffaa84f98"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4c99a1e5a0d5737d1daddafe4231cabcb9857d0292b3a4cd95a96d8092c658a2"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b47768f3fb5451d7fb4b5faa7656065553254d1cf67802ca211785d4b811b378"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "5310e5ef3c3cfb94f148582f934dbd51108fe64e9d2acf6d5bce872f29219012"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "33d9859b2015f2e428a49afdc7ad21b9acc9cb81d80acd1ab0a6e4dfaff47bab"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "72c1792542d4a73c4db7fb16fa14a3c4554fbb7d4bab9d26c2fb17ba45d97cbf"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "9e7f9fa344cdb03fdeca129a7f385d8d771dec7ebb086e0d8585b869d5db73d8"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.7": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a16338acde3d85e8cfa378a312862f45c7773ac1827bcb712f21c5088219e03a"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "bf5ecbabc2bd0c208bf9f2c1fc9c8a07e3572004271c5295049c544102ed4324"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "9e7f9fa344cdb03fdeca129a7f385d8d771dec7ebb086e0d8585b869d5db73d8"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.8": {
+          "README.md": {
+            "executable": false,
+            "sha256": "675a0f094214f89b37ae1d1ce17ae135f0a1a5764ba6b2935593f12937ca6465"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f6c0b9e043ee3383b6f1f38488dbb9e70305055d91102d993ac1adf5a32a5132"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "662813f63db66f37422f0106fd51a6af49fc1064bd06d4a14d2178bea3272afc"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        },
+        "1.0.9": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2419386603d7cdba5bf42cb6bf3d818ccde8b9d1ae98ba776b25a3c18ace00a7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a669df27893f3e8966bfe6e3048a33dee472062876f381abf861398e9ea5f603"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "48b88b9bb119ce0a075bed40423e7ef37dfb29863ddd3f1cccef9920d5052689"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "bd0d53cdc7281c8df811de1c3d4c4a16ff3a88acce788f1802c8ab428d6f3ed7"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "75c6ae4f3b28b8cf785f050aa02a778e6c03cd3bc03333ebd0e84e9138b07090"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "6c8f52dedb26a1495665acc8625ca9f3b405057f2638bf615c62a0b6893d90bb"
+          }
+        }
+      }
+    },
+    "dot-video": {
+      "legacy": [],
+      "name": "mivuo-dot-video",
+      "versions": {
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3098f339c60771dfb24e5874ad13acfee9f7374c6ac70ba4475cbda1ebf14a1b"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ec46b2a7b01bfea1a54cf7c32714be5bdf171264a0d0a015e265125597d3ad00"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c324e0ed4081491f557cb5034dd38c7df7c57b71a15e7ee0f4eaf601083cd3d7"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "86da3f3ef4bb0ac82dcce7a4a471f404c6712d5aae22c0a1c1fc5e22ce825887"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "930f1d039bc231cedc74d13c173fb4b56368ae7b296a9bcd2fd86d15a793fe2e"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "d28c5dc657cdb4f04619c1648700beca1d7b7b304217801fd1b203b9f741a7d2"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "025db6c60484062ebc8a18e1ace88354fc80063e1b46830a6d4f7d8046c092bf"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "16053394417f7f9ed383d4434ccc699db91592d96e68e6c85724cb0a6efc091b"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "667ab2313246cbc4407f5d15ab85352fca68557686c44fa7589cc9f2e914334d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "19387767e03cd9f97b233db608bbecd28d8a7e164dd9034c62ca05dcd4ecee0c"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "fe07e79ad32b33e7c01991c38150f31bafdc8be860a4eb3fff02b34c5f4e419d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "1231e77cabf0d06bbafe4d31619a4ccf98cc4db5441cf56e9fde94b90a91a11f"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "f0583cb160615c502af22687451ad278efa46ff29d248a5cb5f5ddc372c20f44"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "9806941f2731489b09aaae423c952bf3cea54afe6ba46e173896da83fc7562da"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "d115ac9138f715f2334dcb9a1db36369fab752eebc0c8d34860dee3ac895fe0f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "704e96ddfe63a78b2753c3aa77093f8f112d251299e451395d037735deea1a38"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        },
+        "1.2.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "500a04e5792ac0f40a53870f8974006efe2ec3fa8c7621c9d7d228c1bf8082b3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "0c9e21f6642321c096e9d7b826033d694d9d43ce4508dcc61db1d5ca151ca7c9"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        }
+      }
+    },
+    "project-acceptance": {
+      "legacy": [],
+      "name": "mivuo-project-acceptance",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "8a1463c7d60bff480ab48c2729db0789e1f8f3f953233a2e8f017437bc4695b3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "48c3fafa8b5a1a056574b63fc44eaf5312be703f05f3760879df1413216f10fa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "63e262c5adc69b417da5cf403b2a1b28be1f33936b122ba182258f66b1ee82cc"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "daae735fc0ad858efc51f9cf94d52a005dd80a63ee70f234060b8a562c66864e"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "fabc0acc42db32b87e8ba2727e558912db5f5142edf020f16ec70919928f4e1f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "38ee696c388ecf3951630f9ef83d3227e3b60d0ffabc2042190b23c608ecdd77"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e75dbb0a53dd4b2b8e4ec6975e2840cf8e0b5c43e6ab5e09ff8a91458b5e0d9f"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "aac39d22a67b537ab8ec9894de345df7fb60f71450f745ae852dc4c25eaeb273"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "023804bddaccc469f7b66461c1191655491974ac8443776966899d9cb8f0ee97"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6ffd62c957fc6708bdf5ce67982d182dd7e482dc2af4dcb0daeb23970410927b"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "6dfe4417de587c00507362c074e18f42b6bf98088732a70801ed87730dfe86d6"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "84d88fab5cd351a7320da12545d9f48885861122556eecaf848c970fbbc80a5d"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        },
+        "1.0.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5aaa4522a129ba96a16a8e8565593bf4ef50eb9aa3c9bd679f7a169ce01c081d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d4ac49a00755c5a8dc71584df532d67e85fbf7c7bb130ee4cae5706425f75cf1"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        }
+      }
+    },
+    "review-prevention": {
+      "legacy": [],
+      "name": "mivuo-review-prevention",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bfab1af094541d880639f326f774ae0ea58f3c898b540958f868d3769a206709"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "339fdaf30c9ad7ceaea2dc8a0e1c59b17d66c1b170c31724e4ee1214872ecee2"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "d169aeda0511e726f7f054904e19f7925328d862ecf0aab874489ac44ed51930"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "3736539229d90b6622b0ad161d286dcda22c3ce6b29685f9dc66cfae3556e031"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "c6a57cfbf47389dd0ef3e0fa5b213655762cd9b9893314f85a86f609b0fd7374"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "e015ab332b616f9b0d7269e4469ecedb9ac06b47ee739a85c282b36a0194ee91"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "deffba105d25bfaa8ae2eb9368c51ae3deb60a11ee4b9909a014ee9c1630888d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d912c8d330c3746f8faa27b15fd74cd2946146e357b9252d8d34df52eb16add5"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "124f293f7a8b241680ca2baca66ad05f613ce61855f57dfb4a21d96232f774e0"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "270c188be8dc372cdb6e174a99e5aa1f1920b9b38678a473d8ac24dc3db2f406"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2422146b540390395a0437b9340794398455979461b875cf819ad1399ca3a5d1"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "e12d0af9607a225ed1b2ef39134cf1298a40a6d398c5c943fe8accbcb2bde11d"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        },
+        "1.0.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2259b8ac0a855cfee20ce8d530cf6853bc790acf8988c9977479262355d8c17b"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f7e1de6047d91fb5c904d2d3f100e0ac1cfc852f0f3f4e8bf4c1e36376ada117"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        }
+      }
+    },
+    "skillforge-update": {
+      "legacy": [],
+      "name": "mivuo-skillforge-update",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "00b8f4a12fbc623743258017d572850cac3cbc9c751d81a370b6619c43451054"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "59a1b3484492723200a9ef732fc6c705cabe38bc702f10f725556d91de9d09be"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "c8e9fd9698bc1b48e1c2f30bda42929a83ce5d16d1c2cf4042ec01c0d779bde7"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5c1b78abd5401ecb09050edd10dce83337613cd2f4638de2530e5d6866184ec7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ebef518127d09ecf1ba89aa9291b99e04ec67645b95ac4d25d77d16fb3b56401"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          }
+        },
+        "1.0.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "f1e306a2e482722e71d96d17048d6801340330c7e38a00dc0f25056ada9ac4c3"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "f80b00310028fe7e7c90420c052d102a63e41983601bf9c93821761dbb768083"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "bbd3ff87c760c270899a383846c385e439af4ce7d49cf1aa956b1da948fa8498"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d7c437d6681eb5e1628184aca749b94b15c369a2c08b75e956bf9d55aacac876"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "7d2f4f0b1cb5135d2c14e50bec0a52b689761ac463811948c9029037840c4f64"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "5df8533275c4cd7cd2e2138c7df837427904a7b633e7f3d18e1171dc64beb1c9"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "78bd7e183c29523512bc794285a0a2bc166cb6a24d898216f752c8eb52af7283"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "cb5778a62c0755c907dc62fbee45595dc533caf6ecc78279ea1831a46db5a3f7"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "15c1defa9fe6baa3e7f1f4f4d6d034c5cf28e7cb90ea5becbf15f59be5d69a96"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "2db0da927cd656e802bc815ca2dd20b86a9f116c54614382d7ecfc560fce8949"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.7": {
+          "README.md": {
+            "executable": false,
+            "sha256": "d558aed8bc862aac7536b36e92aed1c23ab625a346efb646f229bb790ec8151d"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c88e42dad297154215ed4ef0fddb48ff2b2d89e7622dedc04570d37ca592a94b"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.0.8": {
+          "README.md": {
+            "executable": false,
+            "sha256": "12bc753f73d42535ba2baf21fe3b355b5438b8d52190dde92f371e4c0778f938"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "2e425bc78869c831301d39db8795a6c62ad1b96546529b0d80916dda7531e530"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "bc2d5e0e89c500f552bf70067eca4bbdf6283aa12e50fc8e724c9fd7479cbda4"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        },
+        "1.1.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4f21a1d616ded73366c12c8b25e83cf735a06e6912f9727cb913f1ee4eef6c94"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "778c93a8233dc037195b347faa5f204eb62f0c67064d09aae5540b5fbccd8e12"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "3ff15b6ef7c7213c2feaa4dc56d85eb1edbfa5d390227bd9d3c2aee5ce64069e"
+          }
+        }
+      }
+    },
+    "update-all-skills": {
+      "legacy": [],
+      "name": "mivuo-update-all-skills",
+      "versions": {
+        "1.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "06e9d0c5fa71b868145f888aa3b072a47415cbee24b80425e3592192c22f4af1"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "76259e8e38a876c0b5f43ef5da1d76930d23c02623147917200c818b9cedbddc"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "489648b77c42e00b91abd3d70ce27292748530869f6b83ab4644a600eb10c2fe"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          }
+        },
+        "1.0.1": {
+          "README.md": {
+            "executable": false,
+            "sha256": "2217fef608fa5a36c986481d346198975d49c372d3298228492ebaec33873066"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ebe755e2daf5549fb62a0eca5f39824b9c232313c22f0f97d8e7d8bf85d3ae02"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "489648b77c42e00b91abd3d70ce27292748530869f6b83ab4644a600eb10c2fe"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.2": {
+          "README.md": {
+            "executable": false,
+            "sha256": "45b569c35784453acf63b9358eaecc6c13ecbc1226ad219fbe641d0fe707d8f2"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "a254ddb0da798fa0c1d29b03186bf153ac5686688da91fc156592952e95a89a4"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.3": {
+          "README.md": {
+            "executable": false,
+            "sha256": "5c8e2ed4b175f4760194e9d036921d781e64508df9faedfbc14605c788f10c96"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "44ebebc6dc82255cc31df4a193e17830141e1358c8426ca5cff57f06361ba7a5"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.4": {
+          "README.md": {
+            "executable": false,
+            "sha256": "3945c9a58bcf938a78c682122106ec0ad8093dfbbaacff764c43ef23e4fb2618"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "aab312d94e23f5c3bb2bf1032aca840127894a0b13a1ed4328ae342ab3fa2495"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.5": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4608b08b3708cd8502f07bfd9586b599de31c3989285d51fdd04de4d4f21f79e"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ebbbe9097ec6b04ff753516b2c1c1862b2a7b58ebe5bc22f3efad1206929c89c"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.6": {
+          "README.md": {
+            "executable": false,
+            "sha256": "0b5749e6097b5fe965a0ce6b24e0739abffe912a24dc98fe188da58ace1fb454"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "73b137d090c92e2bc74c4e1d8e8f387503c0b8a99c96516e36f7af26d4331dbc"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.7": {
+          "README.md": {
+            "executable": false,
+            "sha256": "1e288ebcdbe45d8878b8c9db3feb32a952e7e813c793a069b84f0af9f351744e"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "78c9452438a86ab3ebbbd92fa13c0ada0ffeaeaa5d72305dfd21b7cd9576d7d3"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        },
+        "1.0.8": {
+          "README.md": {
+            "executable": false,
+            "sha256": "e0437eafa044d948d9e5b4ae25636e3ab91ca370d55fdc9d2b0c6eb08ca1da28"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "d7cd53e876e9666437979fec36bd380cb712df5e0a02c8147bc47c77744a841e"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "15ba732dad7fcc2b8e10c3229ec42d0b2fa5c3a39515c98d7faa91673aca3b30"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        }
+      }
+    }
+  },
+  "project_version": "1.0.0",
+  "schema": 2,
+  "skills": {
+    "mivuo-agent-delegation-policy": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4ab6b8b37579deaad4040875e5053bbf6f95c0177aa9cb3b352fafcdb2dc93c7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "989b11213f3ef6de137be71c7890f956ac574b369769e619df0034d0374a6bee"
+          },
+          "dot-model-tutorial.svg": {
+            "executable": false,
+            "sha256": "84333ee50d3fd7c0e6ff8f515eba2291a9b113965ab1b17c1cf40d6fb4e1da32"
+          },
+          "dot-tutorial.svg": {
+            "executable": false,
+            "sha256": "3f3ab1e8a75a94bd2b719abcdc55ec944461ace5c9d70170eb938757bdd1989d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "c094427360dad5c560dd170db7599cc44f2248c1521ee5d096d5239a2c7c5961"
+          },
+          "references/presets.json": {
+            "executable": false,
+            "sha256": "27e5dbf0c28e9f6db70b1b278da35fa2f69e5e92b9d6ce330c68bacff4056c5b"
+          },
+          "references/setup.md": {
+            "executable": false,
+            "sha256": "ef17cd8e7720fb45bfed7474cd47ef6033cff15546fa13f74876d9022c0a261f"
+          },
+          "references/temporary.md": {
+            "executable": false,
+            "sha256": "c7b7c34023f9f6e2e733cd8b3f62244291632d3c6d5397d21c34b2d321f64f62"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/dot_mode.py": {
+            "executable": false,
+            "sha256": "aba7d2b7f71bf8db89d9377f78f930ca17c66f6e0edd77066696a9545de16b56"
+          },
+          "scripts/effective_mode.py": {
+            "executable": false,
+            "sha256": "60dd5f509d5f68c8b0562536b1ecf2b64ae4a4df47909f4d851eaecf1e0aab1b"
+          },
+          "scripts/refresh_hook.py": {
+            "executable": false,
+            "sha256": "a56137b18ff8c9991048fc112f597f5ffd1714f657031f905770ccc1a9eb2935"
+          },
+          "scripts/temporary.py": {
+            "executable": false,
+            "sha256": "21ffe1e1e646e17039c1558efb9ad80bfeb4d9843fef4cb0a3866488cb78a6bd"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b72f78fe9e63c13619a6f7c38f9892a872517c97f94aec1499b5c49877b82c0f"
+          }
+        }
+      }
+    },
+    "mivuo-codex-config-optimize": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "1f21237b6f8c75427e0b6fb4571eb6fb8514a38df0561af58f49a0299804a0c4"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b4414ddac300d5e6af5bb5fcc7c737f64b47a3333bb1a9bf65979bf49e1755c6"
+          },
+          "references/capabilities.md": {
+            "executable": false,
+            "sha256": "9cceb123cc0a49b9d1197985ffa89a86894ee5884e59d5d75a45f973a0a7d14e"
+          },
+          "references/rules.md": {
+            "executable": false,
+            "sha256": "514347346b1a958a7f5e98f40c0b0ce10663886513f097581cce635924c7d0b6"
+          },
+          "scripts/audit.py": {
+            "executable": false,
+            "sha256": "6e7d009d9e1007d933421286b0abdbb31eff44eedd94005ee7db11f09fc2749c"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "2621f1134282707bc95bc11fe1d982daeee6b26a5d04b31e8d273f0d04c51620"
+          },
+          "scripts/usage.py": {
+            "executable": false,
+            "sha256": "9a4a97b35476e398532f331fe547888ee4f14674e42d40fe19f4a36932e4d799"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "9666fd5615975d07bcadefbf00eb4ffe1962b7fb5268f1c6e97e5039d60dbca0"
+          }
+        }
+      }
+    },
+    "mivuo-codex-execution-guard": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "da76cbead758687a6edfa4e212d9a2084056f7c06236dbbccc989f12c0d75cd7"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "987e381e25c6579f15f670bb46e474d0a4589553a2f8693116bd6c5b85cbbe3f"
+          },
+          "scripts/focus.py": {
+            "executable": false,
+            "sha256": "94d38a10b4cba27effb46afe7a224f7b55fb2e573229bb8ae5db64dbc9a57227"
+          },
+          "scripts/guard.py": {
+            "executable": false,
+            "sha256": "f3ef4d34b87491e8ed240c160422555318e107a524a14c1f8b6e2c9928730031"
+          },
+          "scripts/scope.py": {
+            "executable": false,
+            "sha256": "af2005cb1a1c095cc86bb817e60cf8a9a6bf56ade6ac7b61bcbe617b0109b91a"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "3cf102504662412172f1cd8872d93a763c989364ddb271b4545227493f56e937"
+          }
+        }
+      }
+    },
+    "mivuo-conversation-handoff": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "1c26b1ba2625fabe8e12a5b2e259a454d5ee1e8138524a99e2aa9f1ca995f9c4"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "c4982015ac9523e1ebd44adc0788b94170ac3bd7bbaf2685ede2ed32d97096df"
+          },
+          "references/automatic.md": {
+            "executable": false,
+            "sha256": "71f40ea909a76f4479d1603f8bc433655b9da17d39b32fa31f1f24ea4df15780"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "140601544dd4d6c5b8b96444b2aac1a4c4ed4f63059a4483e7a0378d2284fe9d"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "99c2408fa6db3edd55931a9cb5c623aa6d9605f77bdd940f0081eba70c713a5d"
+          }
+        }
+      }
+    },
+    "mivuo-dot-codex-repair": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "f8194d926231031d64711ea96232920248ed957c0b2b703696ee73b8cbe60409"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "ba685223cef5d6584e5189580aa2126cb78a35c541cc8c6d0e0b27c607448b11"
+          },
+          "references/diagnosis.md": {
+            "executable": false,
+            "sha256": "f4d6055def2fa5c341cb8edf6a8c5fe99f57dc2f67cd66a5108ee42ca9956a54"
+          },
+          "references/recovery.md": {
+            "executable": false,
+            "sha256": "0e7672546b5c20f9c7f076061e814a63535860cad900d4b52be2e275adb6cd68"
+          },
+          "references/turn-and-window.md": {
+            "executable": false,
+            "sha256": "72435f21dcfd67cde73a68732e1bff0adfc3ac501b2d443c551518a3990e6364"
+          },
+          "scripts/classify.py": {
+            "executable": false,
+            "sha256": "61ca467084d424c8d510141f9a7b1f8511d6f90edeac6dce073dcc6f09fa687a"
+          },
+          "scripts/diagnose.py": {
+            "executable": false,
+            "sha256": "097ff5894bd923ab27fe3c1347df0f911594e59a386ad6f35bb7e94a33d38c12"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "90b9d003eb1c20309bee49136662f805c9b24c464fee8608f3cfb17fc1387712"
+          }
+        }
+      }
+    },
+    "mivuo-dot-imagegen": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "4b007d5b3c86b5d5b9824c94236b97f2a2d50687f3eb1ec42b8f71f57ed2065b"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "56584972091eb40dc63b0e2c12a5701b481c2d0f01bf96b82a96941b816d5d1d"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "0403a70435a35a9b733e3e81ca0d81a97344feba307e5dda7c5fb5c5323d0c18"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "2d70ee03f06ddda4e6c73d37a4878ab4d1ac6e8a27cc66cb7f7f352201737d78"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "7a35659c0df450bf70079b3a4a43e0a9c92b4ff7dcf38c63fc72aec069965fa0"
+          },
+          "scripts/recover.py": {
+            "executable": false,
+            "sha256": "b75c0ca7d2224613a752255f143ca243049704d2009588e497145ba3a88f292c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "b987e9237358d7551a818f50839e8945d1d90018de5c465a3db374051acca369"
+          }
+        }
+      }
+    },
+    "mivuo-dot-project-manager": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "94879c1f806b2585d8601f9b892151dd6defb02e8eacbe113ebde656dc96412c"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "b53e70bd3c30dc34930a6123f5c17735056834d76cecaa48e50666db04d1d475"
+          },
+          "references/commands.md": {
+            "executable": false,
+            "sha256": "e0c6db248192a386f98891fd34675bc5d034c4a924306260ec1ead27810fef4e"
+          },
+          "references/execution.md": {
+            "executable": false,
+            "sha256": "718146d64f5ae79749733abcbc0bacb2065cb872ad864eaa59b58479f265f070"
+          },
+          "references/onboarding.md": {
+            "executable": false,
+            "sha256": "08977e6c99b8956e43a6a4945c5c390db221bc4e4cef8b0ffa14ad1cc41570ed"
+          },
+          "references/registry.md": {
+            "executable": false,
+            "sha256": "51ad392c5bd659d3e886a81b91737d02d85d85ed4d328548ebc2f6de35902cb4"
+          },
+          "scripts/registry.py": {
+            "executable": false,
+            "sha256": "398059d3df4081007ba5cc9583908af4d81908d2f9d4a6f61bd8104fe24d3caa"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "711270424e5ce31e8613eb95c11ff61b0fbac4e414f92f77e5c99a98c7c2b393"
+          }
+        }
+      }
+    },
+    "mivuo-dot-video": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "63c692d09a2147d25f680b5c3fcdfe0c9cf9e7003ce14e7840d4c79f8a32cd59"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "7ce5ff8e9ccb5209f351568101017010d43a4131871b4a0d28a07bd66ae39e39"
+          },
+          "references/dot-runtime.md": {
+            "executable": false,
+            "sha256": "82e96c751a5bbce818f20d92308d9b4be6970ca21cefb1e8ff117142ff6c51c6"
+          },
+          "scripts/check.py": {
+            "executable": false,
+            "sha256": "54066b3ceef3ad34172c23bdc7dfd54f9427a3ed295322862e462e31f8d50d1f"
+          },
+          "scripts/device_binding.py": {
+            "executable": false,
+            "sha256": "4282049d007035d0fff75d9d70a70bf31fc6755b11bc5615e959fd03de48b259"
+          },
+          "scripts/directory.py": {
+            "executable": false,
+            "sha256": "75ce02fcba1e68fd307ebaf4ffc1318b9a1c11f94a6c7efb3ebe93fc640818ac"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "0ee17b097df0b591bc4fe451bb80ebaebbd2f4eca249664194571c77bf98b7d7"
+          }
+        }
+      }
+    },
+    "mivuo-project-acceptance": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "c1d06fcc514d15bd58303afb7e80c1f19069ad2038358d5c191b32c5aac517af"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "6a861a50025234f66484d08ef6f25d9f78c99d2be74db7d02c5a2703dc1b8b2b"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "8639587a6428d3f4e165699e7688023b62f39996e166f04ccfd9adcb23242cf7"
+          }
+        }
+      }
+    },
+    "mivuo-review-prevention": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "a68116f1321124c87850f6ebb7239dea9a690ed001edcdfb6ed07de356d6dff4"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "46e9f0e7a3d9f58f941f7d6109df0284693778742d28f0defd76b391dbefe807"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "031ac47bdd137048ebe9aaf0359ad0cd385379f332b869508d13c26cc5bdcb23"
+          }
+        }
+      }
+    },
+    "mivuo-skillforge-update": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "dc4ca1aade16edc61257e2a94c4f603aee4eae877496f2745732ed52d2c921a9"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "116f432970c5f146b88ded91ab1c7f201ffac37a2643e2ed011e2a05038ec1a2"
+          },
+          "scripts/update.py": {
+            "executable": false,
+            "sha256": "3ff15b6ef7c7213c2feaa4dc56d85eb1edbfa5d390227bd9d3c2aee5ce64069e"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "2308b755287c8b3aa7e4283dbd1a2c03c05a43317eef43d185e1513726d20222"
+          }
+        }
+      }
+    },
+    "mivuo-update-all-skills": {
+      "legacy": [],
+      "version": "2.0.0",
+      "versions": {
+        "2.0.0": {
+          "README.md": {
+            "executable": false,
+            "sha256": "ece710a630ec9bbf61b02bcc69101dc1811122991c24f5e34a6ecf74051c7f85"
+          },
+          "SKILL.md": {
+            "executable": false,
+            "sha256": "03521fcbf42af4078569610b17c8b272ca0e10d1679c9b0b9cb8b91ec3488120"
+          },
+          "references/sources.md": {
+            "executable": false,
+            "sha256": "6aee23166e71d03889e4ecb7b75b30201a01399742764d7b98c4260de539e8da"
+          },
+          "references/transaction.md": {
+            "executable": false,
+            "sha256": "65b70bfb5b025767ef846c9d7fccc756dc0a61006158d3997b0020f58e11211d"
+          },
+          "scripts/inventory.py": {
+            "executable": true,
+            "sha256": "5b9288eddeb35524e7e5d37b0cb16b2f52b6d0c347c43e869891f6cebe98528c"
+          },
+          "tutorial.svg": {
+            "executable": false,
+            "sha256": "4425ba301abecc8f678ceaf543ae7a3f5557652425ef2fa94878c051231f9700"
+          }
+        }
+      }
+    }
+  }
+}

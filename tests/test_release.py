@@ -14,7 +14,7 @@ class ReleaseTests(unittest.TestCase):
             root = Path(tmp)
             for name in ('skills', 'automations', 'prompts', 'tools'):
                 shutil.copytree(ROOT/name, root/name)
-            for name in ('README.md', 'AGENTS.md', 'manifest.json'):
+            for name in ('README.md', 'AGENTS.md', 'manifest.json', 'manifest-v2.json'):
                 shutil.copy2(ROOT/name, root/name)
             check(root)
             f = root/'automations/codex-reset-monitor/README.md'
@@ -34,7 +34,7 @@ class ReleaseTests(unittest.TestCase):
                 check(root)
 
     def test_presets(self):
-        data = json.loads((ROOT/'skills/agent-delegation-policy/references/presets.json').read_text())
+        data = json.loads((ROOT/'skills/mivuo-agent-delegation-policy/references/presets.json').read_text())
         self.assertEqual(list(data), ['平衡', '节省', '质量', '满配·自主选模'])
         for name, tiers in data.items():
             self.assertEqual(set(tiers), {'simple','medium','high','exceptional','acceptance'})
