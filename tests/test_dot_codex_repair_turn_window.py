@@ -142,11 +142,29 @@ class PublicCaseClassificationTests(unittest.TestCase):
         for issue in (21839, 63033, 45279, 49662, 64568, 38700):
             self.assertIn(f"https://github.com/openai/codex/issues/{issue}", ref)
         skill = (SCRIPT.parent.parent / "SKILL.md").read_text()
-        self.assertIn("version: \"2.0.0\"", skill)
+        self.assertIn("version: \"2.0.1\"", skill)
         self.assertIn("讨论", skill)
         self.assertIn("引用", skill)
         self.assertIn("references/turn-and-window.md", skill)
         self.assertIn("scripts/diagnose.py", skill)
+
+
+    def test_multiple_device_recovery_case_remains_bounded(self):
+        ref = (SCRIPT.parent.parent / "references/recovery.md").read_text()
+        case = ref.split("另一轮维护中", 1)[1].split("## 确认执行前提", 1)[0]
+        for marker in ("10 秒", "HTTP 200", "0.53 秒", "Doctor 全部 4 项",
+                       "HTTP 101", "60 秒", "turnId", "写入未验",
+                       "不等于十一项写入", "临时预览前台", "重投不确定旧消息"):
+            self.assertIn(marker, case)
+        for marker in ("大小写冲突先核", "不得复制上一台或硬编码",
+                       "不自动授权正常退出或写入", "保留用户既有例外",
+                       "NO_PROXY", "no_proxy"):
+            self.assertIn(marker, ref)
+        for private_data in ("mac" + " studio", "127.0.0." + "1:789" + "7",
+                             "xiemin" + "deMac", "jifeng" + "deMac",
+                             "PID" + "56198", "PID" + "83347"):
+            self.assertNotIn(private_data.casefold(), case.casefold())
+        self.assertNotRegex(case, r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
 
 
 if __name__ == "__main__":
