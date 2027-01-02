@@ -57,4 +57,4 @@ class CanonicalRouteCompatibility(unittest.TestCase):
                 result=subprocess.check_output([sys.executable,"-B",str(script),"route","--global"],env=env,text=True).strip()
             self.assertEqual(result,old)
             self.assertIn("脚本机器码仍返回 "+old+" 时",install)
-            self.assertIn("新版技能ID mivuo-"+old,install)
+            self.assertIn("新版技能ID mio-"+old,install)

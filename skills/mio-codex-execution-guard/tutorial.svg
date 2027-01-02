@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="2826" viewBox="0 0 1180 2826" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>执行治理 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   在项目里设置档位</text>
+<rect x="957" y="187" width="168" height="54" rx="19" fill="#edf0f4"/>
+<text x="977" y="222" fill="#20262e" font-size="21" font-weight="400">配置执行治理</text>
+<rect x="297" y="259" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="278" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="279" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="325" fill="#252b34" font-size="20" font-weight="400">请选择日常治理档位，回复一个数字即可。</text>
+<text x="298" y="363" fill="#252b34" font-size="20" font-weight="400">1   轻量节省     任务结束时清理，验证关键结果</text>
+<text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">2   均衡推荐     分阶段释放资源，逐项核实验收</text>
+<text x="298" y="439" fill="#252b34" font-size="20" font-weight="400">3   严格治理     记录资源使用、清理和验证证据</text>
+<rect x="1071" y="460" width="54" height="54" rx="19" fill="#edf0f4"/>
+<text x="1091" y="495" fill="#20262e" font-size="21" font-weight="400">2</text>
+<rect x="297" y="532" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="551" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="552" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="598" fill="#087458" font-size="20" font-weight="600">已保存第二档「均衡推荐」。以后换档仍发「配置执行治理」。</text>
+<text x="298" y="636" fill="#252b34" font-size="20" font-weight="400">也可以直接发「配置执行治理，选第二档」。回复「取消」保留原设置。</text>
+<rect x="294" y="659" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="697" fill="#3466aa" font-size="19" font-weight="600">02   先看报告，再多选</text>
+<rect x="1000" y="733" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="768" fill="#20262e" font-size="21" font-weight="400">执行治理</text>
+<rect x="297" y="805" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="824" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="825" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="871" fill="#252b34" font-size="20" font-weight="400">仅检查当前项目「海风相册」。以下是只读检查结果。</text>
+<text x="298" y="909" fill="#252b34" font-size="20" font-weight="400">1   资源残留    预览已结束，本任务的临时服务仍在运行。</text>
+<text x="298" y="947" fill="#252b34" font-size="20" font-weight="400">2   任务垃圾    临时目录 tmp/preview-01 有 8 张废弃帧，共 12 MB。</text>
+<text x="298" y="985" fill="#252b34" font-size="20" font-weight="400">3   执行效率    输入没有变化，下一轮重复渲染可取消。</text>
+<text x="298" y="1023" fill="#252b34" font-size="20" font-weight="400">正式导出的相册和共享缓存会保留。要处理哪些？可多选。</text>
+<text x="298" y="1061" fill="#252b34" font-size="20" font-weight="400">1  关闭临时服务    2  删除废弃帧    3  跳过重复渲染</text>
+<text x="298" y="1099" fill="#252b34" font-size="20" font-weight="400">回复「全部」处理列出的安全项，或「0」结束。</text>
+<rect x="1037" y="1120" width="88" height="54" rx="19" fill="#edf0f4"/>
+<text x="1057" y="1155" fill="#20262e" font-size="21" font-weight="400">1、2</text>
+<rect x="297" y="1192" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1211" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1212" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1258" fill="#087458" font-size="20" font-weight="600">已确认临时服务退出，8 张临时帧已删除。文件合计 12 MB。</text>
+<text x="298" y="1296" fill="#252b34" font-size="20" font-weight="400">没有选择 3，后续渲染计划保持不变。</text>
+<rect x="294" y="1319" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1357" fill="#3466aa" font-size="19" font-weight="600">03   换个选择 · 只优化或取消</text>
+<rect x="1000" y="1393" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="1428" fill="#20262e" font-size="21" font-weight="400">执行治理</text>
+<rect x="297" y="1465" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1484" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1485" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1531" fill="#252b34" font-size="20" font-weight="400">临时文件与服务已清理。下一步可选 3 跳过重复渲染，或 0 结束。</text>
+<rect x="1071" y="1552" width="54" height="54" rx="19" fill="#edf0f4"/>
+<text x="1091" y="1587" fill="#20262e" font-size="21" font-weight="400">3</text>
+<rect x="297" y="1624" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1643" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1644" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1690" fill="#087458" font-size="20" font-weight="600">后续直接复用已验证结果，保留必要的交付核验，不修改全局设置。</text>
+<rect x="294" y="1713" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1751" fill="#3466aa" font-size="19" font-weight="600">04   新建无项目对话 · 不选择左侧项目</text>
+<rect x="1000" y="1787" width="125" height="54" rx="19" fill="#edf0f4"/>
+<text x="1020" y="1822" fill="#20262e" font-size="21" font-weight="400">执行治理</text>
+<rect x="297" y="1859" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1878" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1879" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1925" fill="#252b34" font-size="20" font-weight="400">范围为全部已登记项目。A 海风相册、B 山间日记可访问。</text>
+<text x="298" y="1963" fill="#252b34" font-size="20" font-weight="400">A 有已废弃的临时缩略图，B 未发现可清理项。项目 C 无法访问。</text>
+<text x="298" y="2001" fill="#252b34" font-size="20" font-weight="400">可选 2 清理任务垃圾，或 0 结束。只回编号会覆盖所有可处理项目。</text>
+<rect x="956" y="2022" width="169" height="54" rx="19" fill="#edf0f4"/>
+<text x="976" y="2057" fill="#20262e" font-size="21" font-weight="400">项目 A 的 2</text>
+<rect x="297" y="2094" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2113" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2114" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2160" fill="#087458" font-size="20" font-weight="600">只删除了 A 已列出的缩略图。其他项目保持原样。</text>
+<rect x="294" y="2183" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="2221" fill="#3466aa" font-size="19" font-weight="600">05   只看报告</text>
+<rect x="915" y="2257" width="210" height="54" rx="19" fill="#edf0f4"/>
+<text x="935" y="2292" fill="#20262e" font-size="21" font-weight="400">执行治理，只检查</text>
+<rect x="297" y="2329" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="2348" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="2349" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="2395" fill="#252b34" font-size="20" font-weight="400">仅报告三类结果，不清理。没有可处理项时也会直接结束。</text>
+<text x="298" y="2433" fill="#985207" font-size="20" font-weight="400">归属不明、仍在使用或跨项目共享的资源会保留。</text>
+<text x="298" y="2487" fill="#12634e" font-size="19" font-weight="600">精简工具输出 · 示例</text>
+<rect x="490" y="2508" width="642" height="54" rx="18" fill="#f0f2f5"/>
+<text x="1108" y="2542" text-anchor="end" font-size="19">执行治理</text>
+<text x="298" y="2601" font-size="18" fill="#12634e">Codex</text>
+<text x="298" y="2632" font-size="20">先只读检查残留、任务垃圾和执行效率。</text>
+<text x="298" y="2664" font-size="20">发现重复日志。请选择处理项，或只保留报告。</text>
+<rect x="292" y="2690" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="2729" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
+<text x="318" y="2768" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
+<rect x="1073" y="2736" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="2763" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="2826" rx="0" fill="#f5f6f8"/>
+<rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
+<rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
+<rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
+<text x="25" y="101" fill="#20262e" font-size="19" font-weight="400">＋   新对话</text>
+<text x="25" y="146" fill="#20262e" font-size="19" font-weight="400">⌕    搜索</text>
+<text x="25" y="191" fill="#20262e" font-size="19" font-weight="400">◇   技能</text>
+<text x="25" y="260" fill="#697483" font-size="17" font-weight="600">项目</text>
+<path d="M26 288h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="305" fill="#1c2734" font-size="19" font-weight="600">海风相册</text>
+<rect x="15" y="324" width="225" height="46" rx="11" fill="#dde7f5"/>
+<text x="42" y="354" fill="#234d86" font-size="18" font-weight="600">执行治理</text>
+<text x="42" y="405" fill="#687480" font-size="18" font-weight="400">整理相片</text>
+<path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">山间日记</text>
+<text x="25" y="2778" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">执行治理</text>
+<rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
+<text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>
+<rect x="254" y="76" width="926" height="1" rx="0" fill="#dfe4ea"/>
+</svg>

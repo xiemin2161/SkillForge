@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1780" viewBox="0 0 1180 1780" font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>SkillForge 技能更新 · 模拟对话</title><rect width="100%" height="100%" fill="white"/>
+<rect x="294" y="113" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="151" fill="#3466aa" font-size="19" font-weight="600">01   仅查看本机安装的 SkillForge 技能</text>
+<rect x="780" y="187" width="345" height="54" rx="19" fill="#edf0f4"/>
+<text x="800" y="222" fill="#20262e" font-size="21" font-weight="400">仅检查 SkillForge 技能更新</text>
+<rect x="297" y="259" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="278" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="279" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="325" fill="#252b34" font-size="20" font-weight="400">已对照 GitHub main 的版本清单，仅检查本机已安装的发布技能。</text>
+<text x="298" y="363" fill="#252b34" font-size="20" font-weight="400">对话交接    1.0.0 → 1.0.1    可更新</text>
+<text x="298" y="401" fill="#252b34" font-size="20" font-weight="400">执行治理    1.3.1               与本次远端版本一致</text>
+<text x="298" y="439" fill="#252b34" font-size="20" font-weight="400">配置优化    有本地定制         保留原件</text>
+<text x="298" y="477" fill="#087458" font-size="20" font-weight="600">未安装任何更新。其他来源的技能不在本轮范围内。</text>
+<rect x="294" y="500" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="538" fill="#3466aa" font-size="19" font-weight="600">02   选择更新范围</text>
+<rect x="570" y="574" width="555" height="54" rx="19" fill="#edf0f4"/>
+<text x="590" y="609" fill="#20262e" font-size="21" font-weight="400">只更新 SkillForge 的 conversation-handoff</text>
+<rect x="297" y="646" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="665" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="666" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="712" fill="#252b34" font-size="20" font-weight="400">已核对旧版文件指纹，备份原件并验证下载内容。</text>
+<text x="298" y="750" fill="#087458" font-size="20" font-weight="600">对话交接已升级至 1.0.1。请保留报告里的备份 ID。</text>
+<rect x="843" y="771" width="282" height="54" rx="19" fill="#edf0f4"/>
+<text x="863" y="806" fill="#20262e" font-size="21" font-weight="400">更新 SkillForge 技能</text>
+<rect x="297" y="843" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="862" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="863" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="909" fill="#252b34" font-size="20" font-weight="400">已检查所有已安装的 SkillForge 技能。定制内容保留，其余无需更新。</text>
+<text x="298" y="947" fill="#985207" font-size="20" font-weight="400">发送「检查 SkillForge 技能更新」也会自动安装安全更新。</text>
+<text x="298" y="985" fill="#252b34" font-size="20" font-weight="400">只想查看时，请发送「仅检查 SkillForge 技能更新」。</text>
+<rect x="294" y="1008" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1046" fill="#3466aa" font-size="19" font-weight="600">03   遇到问题怎么办</text>
+<rect x="780" y="1082" width="345" height="54" rx="19" fill="#edf0f4"/>
+<text x="800" y="1117" fill="#20262e" font-size="21" font-weight="400">仅检查 SkillForge 技能更新</text>
+<rect x="297" y="1154" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1173" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1174" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1220" fill="#985207" font-size="20" font-weight="400">网络重试后仍无法确认最新版本。请保留现状，网络恢复后再检查。</text>
+<text x="298" y="1258" fill="#252b34" font-size="20" font-weight="400">本地版本较新、来源未知、链接异常或校验失败时也会保留原件。</text>
+<rect x="294" y="1281" width="835" height="1" rx="0" fill="#dfe4ea"/>
+<text x="298" y="1319" fill="#3466aa" font-size="19" font-weight="600">04   需要恢复旧版本</text>
+<rect x="718" y="1355" width="407" height="54" rx="19" fill="#edf0f4"/>
+<text x="738" y="1390" fill="#20262e" font-size="21" font-weight="400">请将对话交接回滚到备份 ID 示例-01</text>
+<rect x="297" y="1427" width="26" height="26" rx="8" fill="#20262e"/>
+<text x="301" y="1446" fill="white" font-size="16" font-weight="600">›_</text>
+<text x="334" y="1447" fill="#252b34" font-size="18" font-weight="650">Codex</text>
+<text x="298" y="1493" fill="#252b34" font-size="20" font-weight="400">已核对技能目录和指定备份，先保存回滚前的原件，再恢复旧版。</text>
+<text x="298" y="1531" fill="#087458" font-size="20" font-weight="600">已恢复至 1.0.0。请在新对话中验证加载结果。</text>
+<text x="298" y="1569" fill="#252b34" font-size="20" font-weight="400">实际使用时，请把「示例-01」换成你自己的备份 ID。</text>
+<text x="298" y="1607" fill="#252b34" font-size="20" font-weight="400">更新中断时先核对原件、备份和进程状态，不要手动删除锁或备份。</text>
+<rect x="292" y="1644" width="841" height="98" rx="22" fill="#f5f6f8"/>
+<text x="318" y="1683" fill="#687480" font-size="19" font-weight="400">向 Codex 发送消息</text>
+<text x="318" y="1722" fill="#687480" font-size="17" font-weight="400">＋     本地工作区</text>
+<rect x="1073" y="1690" width="37" height="37" rx="19" fill="#20262e"/>
+<text x="1083" y="1717" fill="white" font-size="24" font-weight="400">↑</text>
+<rect x="0" y="0" width="254" height="1780" rx="0" fill="#f5f6f8"/>
+<rect x="22" y="25" width="15" height="15" rx="8" fill="#fa7067"/>
+<rect x="46" y="25" width="15" height="15" rx="8" fill="#f6c14c"/>
+<rect x="70" y="25" width="15" height="15" rx="8" fill="#5cc778"/>
+<text x="25" y="101" fill="#20262e" font-size="19" font-weight="400">＋   新对话</text>
+<text x="25" y="146" fill="#20262e" font-size="19" font-weight="400">⌕    搜索</text>
+<text x="25" y="191" fill="#20262e" font-size="19" font-weight="400">◇   技能</text>
+<text x="25" y="260" fill="#697483" font-size="17" font-weight="600">项目</text>
+<path d="M26 288h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="305" fill="#1c2734" font-size="19" font-weight="600">海风相册</text>
+<rect x="15" y="324" width="225" height="46" rx="11" fill="#dde7f5"/>
+<text x="42" y="354" fill="#234d86" font-size="18" font-weight="600">SkillForge 技能更新</text>
+<text x="42" y="405" fill="#687480" font-size="18" font-weight="400">整理相片</text>
+<path d="M26 441h9l4 4h13v15h-26z" fill="none" stroke="#64707b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="66" y="458" fill="#20262e" font-size="19" font-weight="400">山间日记</text>
+<text x="25" y="1732" fill="#687480" font-size="18" font-weight="400">⚙   设置</text>
+<text x="295" y="47" fill="#20262e" font-size="25" font-weight="650">SkillForge 技能更新</text>
+<rect x="901" y="19" width="231" height="40" rx="20" fill="#e9f4f0"/>
+<text x="922" y="46" fill="#12634e" font-size="18" font-weight="550">模拟对话   /   示例数据</text>
+<rect x="254" y="76" width="926" height="1" rx="0" fill="#dfe4ea"/>
+</svg>

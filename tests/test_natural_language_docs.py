@@ -45,7 +45,7 @@ def command_tables(text):
 
 class NaturalLanguageDocsTests(unittest.TestCase):
     def test_each_skill_has_discoverable_routes_and_examples(self):
-        skills = json.loads((ROOT / "manifest-v2.json").read_text())["skills"]
+        skills = json.loads((ROOT / "manifest-v3.json").read_text())["skills"]
         routes = (ROOT / "tools/INSTALLATION.md").read_text()
         for name in skills:
             with self.subTest(skill=name):
@@ -78,8 +78,8 @@ class NaturalLanguageDocsTests(unittest.TestCase):
             "update-all-skills": ("更新技能", "更新skill", "仅检查本机全部技能"),
         }
         for name, shortcuts in legacy.items():
-            readme = (ROOT / "skills" / ("mivuo-"+name) / "README.md").read_text()
-            instructions = (ROOT / "skills" / ("mivuo-"+name) / "SKILL.md").read_text()
+            readme = (ROOT / "skills" / ("mio-"+name) / "README.md").read_text()
+            instructions = (ROOT / "skills" / ("mio-"+name) / "SKILL.md").read_text()
             for shortcut in shortcuts:
                 with self.subTest(skill=name, shortcut=shortcut):
                     self.assertIn(shortcut, readme + instructions)

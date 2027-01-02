@@ -14,7 +14,7 @@ class ReleaseTests(unittest.TestCase):
             root = Path(tmp)
             for name in ('skills', 'automations', 'prompts', 'tools'):
                 shutil.copytree(ROOT/name, root/name)
-            for name in ('README.md', 'AGENTS.md', 'manifest.json', 'manifest-v2.json'):
+            for name in ('README.md', 'AGENTS.md', 'manifest.json', 'manifest-v2.json', 'manifest-v3.json'):
                 shutil.copy2(ROOT/name, root/name)
             check(root)
             f = root/'automations/codex-reset-monitor/README.md'

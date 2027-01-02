@@ -41,11 +41,12 @@ class TotalVersion(unittest.TestCase):
         return v2
 
     def test_first_real_version_agrees_and_no_synthetic_history(self):
-        self.assertEqual(root_version(ROOT),CURRENT)
+        self.assertEqual(root_version(ROOT),json.loads((ROOT/'manifest-v3.json').read_text())['project_version'])
         self.assertEqual(V2['project_version'],CURRENT)
         self.assertEqual(HISTORY['releases'][0]['version'],'1.0.0')
         self.assertEqual(HISTORY['releases'][-1],{'version':CURRENT,'skills':snapshot(V2,V1)})
-        self.assertEqual(release_history(ROOT,V2,V1,HISTORY),HISTORY)
+        self.set(CURRENT)
+        self.assertEqual(release_history(self.root,V2,V1,HISTORY),HISTORY)
         first_v2,first_v1,first_history=first_release_inputs()
         self.set('1.0.0')
         with self.assertRaises(ValueError):release_history(self.root,first_v2,first_v1,None)

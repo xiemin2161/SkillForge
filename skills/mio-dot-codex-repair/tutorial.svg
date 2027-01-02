@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="2240" viewBox="0 0 920 2240" font-family="system-ui, PingFang SC, sans-serif" font-size="22">
+<rect width="920" height="2240" fill="#f0f4fa"/>
+<text x="34" y="48" font-size="33" font-weight="bold" fill="#14243f">Dot 与 Codex 故障修复</text>
+<text x="34" y="82" font-size="20" fill="#465c73">模拟对话 · 全部示例数据虚构 · 实际结果以工具回执为准</text>
+<rect x="165" y="110" width="720" height="112" rx="16" fill="#224a76"/>
+<text x="184" y="137" font-size="17" fill="#fff" font-weight="bold">你 · 仍在线的 Dot 私聊</text>
+<text x="184" y="170" fill="#fff">电脑在线，但原 Codex 对话打不开。</text>
+<text x="184" y="200" fill="#fff">先诊断，不重启，不改代理。</text>
+<rect x="34" y="238" width="760" height="150" rx="16" fill="#fff"/>
+<text x="54" y="265" font-size="17" fill="#14243f" font-weight="bold">Dot · 只读报告</text>
+<text x="54" y="298" fill="#14243f">本机读取可用；原对话工具超时。</text>
+<text x="54" y="329" fill="#14243f">普通 HTTPS 有响应，不能证明 WSS 连接。</text>
+<text x="54" y="360" fill="#14243f">先本地核实；获准后再查官方状态或代理。</text>
+<rect x="165" y="406" width="720" height="85" rx="16" fill="#224a76"/>
+<text x="184" y="435" fill="#fff" font-size="17">你</text>
+<text x="184" y="466" fill="#fff">同意只做一次无凭据代理探针。</text>
+<rect x="34" y="509" width="760" height="150" rx="16" fill="#fff"/>
+<text x="54" y="537" font-size="17" fill="#14243f" font-weight="bold">Dot · 示例诊断</text>
+<text x="54" y="570" fill="#14243f">可信 TLS 后返回 HTTP 401，说明路径可达。</text>
+<text x="54" y="601" fill="#14243f">还不是已认证的真实 WebSocket 连接。</text>
+<text x="54" y="632" fill="#14243f">若无活动任务及独立恢复终端，可申请单次启动修复。</text>
+<rect x="165" y="677" width="720" height="112" rx="16" fill="#224a76"/>
+<text x="184" y="705" fill="#fff" font-size="17">你 · 选择批准</text>
+<text x="184" y="738" fill="#fff">无在途任务，独立终端可用。</text>
+<text x="184" y="768" fill="#fff">批准仅对目标应用正常退出并单次恢复。</text>
+<rect x="34" y="807" width="760" height="150" rx="16" fill="#fff"/>
+<text x="54" y="835" font-size="17" fill="#14243f" font-weight="bold">独立入口 · 模拟操作及验收</text>
+<text x="54" y="868" fill="#14243f">原文件、账号和系统网络均保留。</text>
+<text x="54" y="900" fill="#14243f">已连接持续 60 秒，原对话读取成功。</text>
+<text x="54" y="932" fill="#14243f">写入未验证；需批准具体消息后才发送一次。</text>
+<rect x="165" y="975" width="720" height="85" rx="16" fill="#224a76"/>
+<text x="184" y="1004" fill="#fff" font-size="17">你</text>
+<text x="184" y="1034" fill="#fff">批准在原对话内单次发送确认消息。</text>
+<rect x="34" y="1078" width="760" height="145" rx="16" fill="#fff"/>
+<text x="54" y="1107" font-size="17" fill="#14243f" font-weight="bold">Dot · 模拟恢复结果</text>
+<text x="54" y="1140" fill="#14243f">原对话读取及一次真实发送的回执核验成功。</text>
+<text x="54" y="1170" fill="#14243f">本次启动恢复，不代表下次普通重启仍有效。</text>
+<text x="54" y="1200" fill="#14243f">其他功能未验证，不称全部恢复。</text>
+<rect x="34" y="1245" width="852" height="280" rx="18" fill="#e4edf7"/>
+<text x="57" y="1284" font-size="25" font-weight="bold" fill="#14243f">分支：修复受阻或送达不明</text>
+<text x="57" y="1326" fill="#14243f">① 无独立恢复入口：只报告，不自行断开。</text>
+<text x="57" y="1367" fill="#14243f">② 当前有活跃任务：保持旧连接，等待安全收尾。</text>
+<text x="57" y="1408" fill="#14243f">③ 发送超时或不确定：只按原回执查询，不重复发送。</text>
+<text x="57" y="1449" fill="#14243f">④ 修复失败：在独立入口恢复原启动方式并复核。</text>
+<text x="57" y="1490" fill="#14243f">不改 TUN、系统代理、DNS，不强删历史或绑定。</text>
+<rect x="34" y="1545" width="852" height="310" rx="18" fill="#e4edf7"/>
+<text x="57" y="1583" font-size="25" font-weight="bold" fill="#14243f">分支：完整访问已选，普通命令仍被询问审批</text>
+<rect x="150" y="1600" width="715" height="59" rx="12" fill="#224a76"/>
+<text x="170" y="1637" fill="#fff">我选了完整访问，请核对当前有效权限。</text>
+<rect x="54" y="1672" width="795" height="156" rx="12" fill="#fff"/>
+<text x="72" y="1701" fill="#14243f">模拟：确认为当前回合权限不一致。</text>
+<text x="72" y="1730" fill="#14243f">先保存已完成工作、核对在途回执；用户只停止此回合。</text>
+<text x="72" y="1759" fill="#14243f">原对话新回合的有效模式及原授权普通操作复查成功。</text>
+<text x="72" y="1788" fill="#14243f">全局设置未变；真实工具与高风险操作审批仍适用。</text>
+<text x="72" y="1817" font-size="18" fill="#465c73">若管理策略禁止、证据不足或不能安全停止，仅诊断报告。</text>
+<rect x="34" y="1871" width="852" height="304" rx="18" fill="#e4edf7"/>
+<text x="57" y="1911" font-size="25" font-weight="bold" fill="#14243f">分支：窗口超时，原对话仍能读取</text>
+<rect x="150" y="1928" width="715" height="59" rx="12" fill="#224a76"/>
+<text x="170" y="1964" fill="#fff">窗口工具超时，别重复刚才可能已提交的操作。</text>
+<rect x="54" y="2000" width="795" height="149" rx="12" fill="#fff"/>
+<text x="72" y="2029" fill="#14243f">模拟：先查原回执，不重复点击或提交。</text>
+<text x="72" y="2058" fill="#14243f">重建工具会话；单独只读核对目标窗口。</text>
+<text x="72" y="2087" fill="#14243f">这次 Finder 窗口可读，其他窗口及写入未验证。</text>
+<text x="72" y="2116" fill="#14243f">不因超时自动重启应用；尚未确定技术根因。</text>
+<text x="34" y="2208" fill="#465c73" font-size="18">示例流程不执行网络或设备操作；示例结果不代表实际宿主恢复。</text>
+</svg>

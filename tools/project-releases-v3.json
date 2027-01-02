@@ -1,0 +1,176 @@
+{
+  "releases": [
+    {
+      "skills": {
+        "legacy-bootstrap:skillforge-update": {
+          "current_files_sha256": "0fb203cc6de4775567f3cf9d62741fa596b98da0415c22cd4aef18b02cf9d6dc",
+          "version": "1.1.0"
+        },
+        "mivuo-agent-delegation-policy": {
+          "current_files_sha256": "7a088f27ac8d654ac34a2bdefc097254639f67b7c12aea72b56314e75122d7f3",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-config-optimize": {
+          "current_files_sha256": "376ecb4a06741ebb85edf9ae10e3316f13bd2b71d2a099732727c81ada8ef9f5",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-execution-guard": {
+          "current_files_sha256": "af9569ea6ad3a86d714c9bf784a2328456badf7a5897b3aa6f3111bc49db8127",
+          "version": "2.0.0"
+        },
+        "mivuo-conversation-handoff": {
+          "current_files_sha256": "662c095796edc009b77bee293ae5fc08f77993c84104d7dca3895e2286bedab9",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-codex-repair": {
+          "current_files_sha256": "1c0895f30e819ff15a669c55d25ff8587226a77b8d66a61f2ed5dee36fee34f2",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-imagegen": {
+          "current_files_sha256": "ab305f42f1de0152099f8f176f1d2f55b43303906fca5a65bc7026f566ae8196",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-project-manager": {
+          "current_files_sha256": "626517cd775c21b2f6cdd5d6c88bc1cd551fcb093bbf5a9d08347ec4db37489f",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-video": {
+          "current_files_sha256": "68ad78e0003e30731e8b67dff5a1ef3ff3c1b65ac4fd22c4abdf74d9abfc9899",
+          "version": "2.0.0"
+        },
+        "mivuo-project-acceptance": {
+          "current_files_sha256": "28419e5f74ba67f061b26097cca6f2519afce7fbcbf363052810c025b55a64d3",
+          "version": "2.0.0"
+        },
+        "mivuo-review-prevention": {
+          "current_files_sha256": "d01d198efc7349f58bd9edec485d5c9cb1e2351be7d0f79c6e32cd01cf438ee9",
+          "version": "2.0.0"
+        },
+        "mivuo-skillforge-update": {
+          "current_files_sha256": "a77adb9cf5d3e641dbf8e2f56fbc5bb86ac493c22c0fce441da5d448076f79e7",
+          "version": "2.0.0"
+        },
+        "mivuo-update-all-skills": {
+          "current_files_sha256": "dd5ae6489f1a167974a8399a4b8f3c5e8a9c91eabb82d5451e2154920e270a10",
+          "version": "2.0.0"
+        }
+      },
+      "version": "1.0.0"
+    },
+    {
+      "skills": {
+        "legacy-bootstrap:skillforge-update": {
+          "current_files_sha256": "0fb203cc6de4775567f3cf9d62741fa596b98da0415c22cd4aef18b02cf9d6dc",
+          "version": "1.1.0"
+        },
+        "mivuo-agent-delegation-policy": {
+          "current_files_sha256": "7a088f27ac8d654ac34a2bdefc097254639f67b7c12aea72b56314e75122d7f3",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-config-optimize": {
+          "current_files_sha256": "376ecb4a06741ebb85edf9ae10e3316f13bd2b71d2a099732727c81ada8ef9f5",
+          "version": "2.0.0"
+        },
+        "mivuo-codex-execution-guard": {
+          "current_files_sha256": "af9569ea6ad3a86d714c9bf784a2328456badf7a5897b3aa6f3111bc49db8127",
+          "version": "2.0.0"
+        },
+        "mivuo-conversation-handoff": {
+          "current_files_sha256": "662c095796edc009b77bee293ae5fc08f77993c84104d7dca3895e2286bedab9",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-codex-repair": {
+          "current_files_sha256": "cb25a35d377671528667d193bc9925d2e122e7c7412ac498921dd471bdee8f35",
+          "version": "2.0.1"
+        },
+        "mivuo-dot-imagegen": {
+          "current_files_sha256": "ab305f42f1de0152099f8f176f1d2f55b43303906fca5a65bc7026f566ae8196",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-project-manager": {
+          "current_files_sha256": "626517cd775c21b2f6cdd5d6c88bc1cd551fcb093bbf5a9d08347ec4db37489f",
+          "version": "2.0.0"
+        },
+        "mivuo-dot-video": {
+          "current_files_sha256": "68ad78e0003e30731e8b67dff5a1ef3ff3c1b65ac4fd22c4abdf74d9abfc9899",
+          "version": "2.0.0"
+        },
+        "mivuo-project-acceptance": {
+          "current_files_sha256": "28419e5f74ba67f061b26097cca6f2519afce7fbcbf363052810c025b55a64d3",
+          "version": "2.0.0"
+        },
+        "mivuo-review-prevention": {
+          "current_files_sha256": "d01d198efc7349f58bd9edec485d5c9cb1e2351be7d0f79c6e32cd01cf438ee9",
+          "version": "2.0.0"
+        },
+        "mivuo-skillforge-update": {
+          "current_files_sha256": "a77adb9cf5d3e641dbf8e2f56fbc5bb86ac493c22c0fce441da5d448076f79e7",
+          "version": "2.0.0"
+        },
+        "mivuo-update-all-skills": {
+          "current_files_sha256": "dd5ae6489f1a167974a8399a4b8f3c5e8a9c91eabb82d5451e2154920e270a10",
+          "version": "2.0.0"
+        }
+      },
+      "version": "1.0.1"
+    },
+    {
+      "skills": {
+        "mio-agent-delegation-policy": {
+          "current_files_sha256": "d89d2b8dbd96d1e0d30478c669f36441d91e4ce292ceb0e4e7965d5e7e3d971a",
+          "version": "3.0.0"
+        },
+        "mio-codex-config-optimize": {
+          "current_files_sha256": "22bf3005f4233ed97fb7a592ceccf5304357d0bd1af8c9866d83d995ae07c9d4",
+          "version": "3.0.0"
+        },
+        "mio-codex-execution-guard": {
+          "current_files_sha256": "35755125050d32ad34894cf2edc731d36137827218a277317a5f95da809e27e2",
+          "version": "3.0.0"
+        },
+        "mio-conversation-handoff": {
+          "current_files_sha256": "9b6ad1f7a52003c91eb25680787f7c3f17be0d11804ab7f2bb1dbf034b2ac96e",
+          "version": "3.0.0"
+        },
+        "mio-dot-codex-repair": {
+          "current_files_sha256": "0e1e27148fe894420558e2945d957781559244cd48405f1d9cc7afc91f1e3b92",
+          "version": "3.0.0"
+        },
+        "mio-dot-device-connect": {
+          "current_files_sha256": "c4abd02da2c2c8e1cceff3d380ee6c0983da19fa0429c02f8f4d97278e5ad701",
+          "version": "1.0.0"
+        },
+        "mio-dot-imagegen": {
+          "current_files_sha256": "d897bd947503be3071575bc689dc6718e89c818d47826af7a589dc838261d799",
+          "version": "3.0.0"
+        },
+        "mio-dot-project-manager": {
+          "current_files_sha256": "3d33a31148d57c653f9790caa962985312fdce8be6d5a232b4921110df8526f9",
+          "version": "3.0.0"
+        },
+        "mio-dot-video": {
+          "current_files_sha256": "6959bf3ed8ebe2967093ce7dc2401410a9cbc149ad359d871cee93660d54cd20",
+          "version": "3.0.0"
+        },
+        "mio-project-acceptance": {
+          "current_files_sha256": "d2c40ac067760f8528d4f60987486c788eeb46b988282fa37dc6633afa4961a1",
+          "version": "3.0.0"
+        },
+        "mio-review-prevention": {
+          "current_files_sha256": "52ceb86a6f89882e0858ceb857d425505c774ba653dfa17fe11dc4a845b2449f",
+          "version": "3.0.0"
+        },
+        "mio-skillforge-update": {
+          "current_files_sha256": "8bfc5d58d046df385bf7275eed80f913674fc2ae2ce9c4cd7cd20095862c05f2",
+          "version": "3.1.0"
+        },
+        "mio-update-all-skills": {
+          "current_files_sha256": "3994f1937ce94ed7c9175fdd4a9ffcd913d0cf654b56419f9126187c9116c441",
+          "version": "3.0.0"
+        }
+      },
+      "version": "2.1.0"
+    }
+  ],
+  "schema": 1
+}

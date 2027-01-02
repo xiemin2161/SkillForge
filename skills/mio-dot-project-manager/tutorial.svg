@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="2116" viewBox="0 0 920 2116" font-family="system-ui, PingFang SC, sans-serif" font-size="22"><rect width="100%" height="100%" fill="#f0f4fa"/><text x="32" y="46" font-size="32" font-weight="bold" fill="#14243f">Dot 全域开发管家</text><text x="32" y="83" font-size="20" fill="#465c73">模拟对话 · 虚构数据 · 真实连接卡片以宿主为准</text>
+<rect x="166" y="110" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="136" font-size="16" font-weight="bold" fill="#fff">你 · Dot 私聊</text>
+<text x="184" y="167" fill="#fff">帮我初始化开发管家，连接电脑并选择项目</text>
+<rect x="32" y="210" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="236" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="267" fill="#14243f">选设备：① 示例笔记本 ② 示例工作站</text>
+<text x="50" y="297" fill="#14243f">需要授权的设备，将显示原生连接卡片（如支持）。</text>
+<rect x="166" y="336" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="362" font-size="16" font-weight="bold" fill="#fff">你 · 目标电脑</text>
+<text x="184" y="393" fill="#fff">分别点击连接，两个设备已授权</text>
+<rect x="32" y="436" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="462" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="493" fill="#14243f">设备实际核验通过。登记哪些项目？</text>
+<text x="50" y="523" fill="#14243f">① 编辑器 ② 资料库 ③ 网站 ④ 工具</text>
+<rect x="166" y="562" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="588" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="619" fill="#fff">登记 ①②③④；按设备接管</text>
+<rect x="32" y="662" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="688" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="719" fill="#14243f">选择①笔记本 ②工作站，或同时选择。</text>
+<text x="50" y="749" fill="#14243f">模式：原生开发 / 指挥 Codex / 不接管</text>
+<rect x="166" y="788" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="814" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="845" fill="#fff">①原生开发；②指挥 Codex</text>
+<rect x="32" y="888" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="914" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="945" fill="#14243f">先查旧任务，确认切换项目后再执行。</text>
+<text x="50" y="975" fill="#14243f">具体项目仍可覆盖设备默认。</text>
+<rect x="166" y="1014" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="1040" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="1071" fill="#fff">只让网站改成 Dot 原生开发</text>
+<rect x="32" y="1114" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="1140" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="1171" fill="#14243f">网站单独覆盖；其他项目不受影响。</text>
+<text x="50" y="1201" fill="#14243f">新增项目默认不接管，未确认旧任务先等待。</text>
+<rect x="166" y="1240" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="1266" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="1297" fill="#fff">先暂停编辑器开发，其他项目继续</text>
+<rect x="32" y="1340" width="720" height="84" rx="15" fill="#fff"/><text x="50" y="1366" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="1397" fill="#14243f">已停止新派发；原任务按实际回执确认。</text>
+<rect x="166" y="1440" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="1466" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="1497" fill="#fff">继续编辑器原任务，告诉我实际进度</text>
+<rect x="32" y="1540" width="720" height="84" rx="15" fill="#fff"/><text x="50" y="1566" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="1597" fill="#14243f">原任务已回收后继续；列表展示实际状态。</text>
+<rect x="166" y="1640" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="1666" font-size="16" font-weight="bold" fill="#fff">你</text>
+<text x="184" y="1697" fill="#fff">取消网站接管，再退出全局开发管理</text>
+<rect x="32" y="1740" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="1766" font-size="16" font-weight="bold" fill="#14243f">Dot</text>
+<text x="50" y="1797" fill="#14243f">取消对应接管，安全交接；不自动启动 Codex。</text>
+<text x="50" y="1827" fill="#14243f">桌面客户端保持运行，原文件及服务保留。</text>
+<rect x="166" y="1866" width="720" height="84" rx="15" fill="#224a76"/><text x="184" y="1892" fill="#fff" font-size="16">你 · Dot 私聊</text><text x="184" y="1923" fill="#fff">实际检测并启用最高可用的 Dot 原生档位</text><rect x="32" y="1966" width="720" height="110" rx="15" fill="#fff"/><text x="50" y="1992" fill="#14243f" font-size="16">Dot</text><text x="50" y="2023" fill="#14243f">原生候选实际验证通过后，保存新任务默认档。</text><text x="50" y="2053" fill="#14243f">已锁定或正在运行的项目不自动换档。</text>
+</svg>

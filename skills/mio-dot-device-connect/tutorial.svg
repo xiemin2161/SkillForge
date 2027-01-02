@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="810" viewBox="0 0 900 810" role="img" aria-label="MIO Dot设备连接模拟对话">
+<rect width="900" height="810" fill="#F5F7F6"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<text x="44" y="58" font-size="29" font-weight="600" fill="#213D35">MIO · Dot 设备连接</text><text x="44" y="93" font-size="18" fill="#62756E">模拟对话 · 三种独立操作 · 虚构设备名称</text>
+<rect x="40" y="118" width="820" height="224" rx="22" fill="white"/>
+<text x="62" y="154" font-size="20" font-weight="600" fill="#223A33">01  新增设备</text>
+<rect x="408" y="170" width="424" height="42" rx="16" fill="#E9F1EC"/><text x="427" y="197" font-size="18" fill="#254338">给 Dot 再连接一台测试电脑</text>
+<text x="64" y="242" font-size="19" fill="#254338">等待本人确认官方连接卡</text><text x="64" y="273" font-size="17" fill="#59716A">本人批准后：官方设备列表新增测试电脑，原设备保留。</text><text x="64" y="304" font-size="17" fill="#59716A">当前工作尚未切换；需要使用时再核验权限。</text>
+<rect x="40" y="358" width="820" height="188" rx="22" fill="white"/>
+<text x="62" y="393" font-size="20" font-weight="600" fill="#223A33">02  查看设备（只读）</text>
+<rect x="445" y="409" width="387" height="42" rx="16" fill="#E9F1EC"/><text x="464" y="436" font-size="18" fill="#254338">查看连接设备，不切换</text>
+<text x="64" y="484" font-size="17" fill="#254338">工作电脑：在线；测试电脑：离线。</text><text x="64" y="514" font-size="17" fill="#59716A">只核对列表，未连接、未解绑、未启动任务。</text>
+<rect x="40" y="562" width="820" height="188" rx="22" fill="white"/>
+<text x="62" y="597" font-size="20" font-weight="600" fill="#223A33">03  重新连接指定设备</text>
+<rect x="408" y="613" width="424" height="42" rx="16" fill="#E9F1EC"/><text x="427" y="640" font-size="18" fill="#254338">恢复测试电脑，不动工作电脑</text>
+<text x="64" y="685" font-size="17" fill="#254338">目标离线，请在该电脑打开官方 App。</text><text x="64" y="715" font-size="17" fill="#59716A">重新核实官方状态；不自动撤销授权或重启。</text>
+<text x="44" y="784" font-size="16" fill="#62756E">模拟说明，不含可交互连接按钮；实际状态以官方列表为准。</text></g></svg>

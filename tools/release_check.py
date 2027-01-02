@@ -13,7 +13,7 @@ PRIVATE = re.compile(r'/(?:Users|home)/[^/\s]+/|[A-Za-z]:\\Users\\|gh[pousr]_[\w
 
 def check(root):
     root = root.resolve()
-    manifest = json.loads((root / 'manifest-v2.json').read_text())['skills']
+    manifest = json.loads((root / 'manifest-v3.json').read_text())['skills']
     home = (root / 'README.md').read_text()
     for family in ('skills', 'automations', 'prompts'):
         for entry in sorted((root / family).iterdir()):

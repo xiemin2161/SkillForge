@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1574" viewBox="0 0 960 1574" font-family="system-ui, sans-serif" font-size="22">
+<rect width="100%" height="100%" fill="#eef4f4"/>
+<text x="36" y="56" font-size="32" font-weight="bold" fill="#123344">Dot 全量委派</text>
+<text x="36" y="100" fill="#365761">模拟对话 · 虚构数据 · 在 Codex 对话框发送</text>
+<rect x="200" y="140" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="172" font-size="18" fill="white">你</text>
+<text x="222" y="210" fill="white">修改子智能体调度</text>
+<rect x="36" y="258" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="290" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="328" fill="#123344">选择按需派发、全量委派、并行协作或 Dot 全量委派。</text>
+<rect x="200" y="376" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="408" font-size="18" fill="white">你</text>
+<text x="222" y="446" fill="white">开启Dot模式</text>
+<rect x="36" y="494" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="526" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="564" fill="#123344">当前项目「山居」需要连接。请在 Dot 的电脑卡片点连接。</text>
+<rect x="200" y="612" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="644" font-size="18" fill="white">你</text>
+<text x="222" y="682" fill="white">已连接</text>
+<rect x="36" y="730" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="762" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="800" fill="#123344">样例文件读取成功，模型探针通过。已开启项目模式 4。</text>
+<rect x="200" y="848" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="880" font-size="18" fill="white">你</text>
+<text x="222" y="918" fill="white">分别检查两个模块的输入校验。</text>
+<rect x="36" y="966" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="998" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="1036" fill="#123344">两项回执已收齐。复查发现空值漏检，已安排返工并复验通过。</text>
+<rect x="200" y="1084" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="1116" font-size="18" fill="white">你</text>
+<text x="222" y="1154" fill="white">查看Dot模式</text>
+<rect x="36" y="1202" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="1234" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="1272" fill="#123344">项目已开启，全局关闭。设备在线。</text>
+<rect x="200" y="1320" width="724" height="100" rx="18" fill="#143f50"/>
+<text x="222" y="1352" font-size="18" fill="white">你</text>
+<text x="222" y="1390" fill="white">退出Dot模式</text>
+<rect x="36" y="1438" width="724" height="100" rx="18" fill="#ffffff"/>
+<text x="58" y="1470" font-size="18" fill="#123344">Codex</text>
+<text x="58" y="1508" fill="#123344">项目已关闭。若需跟随全局，发送「恢复Dot模式继承」。</text>
+</svg>

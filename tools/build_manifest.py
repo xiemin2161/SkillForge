@@ -1,94 +1,90 @@
 #!/usr/bin/env python3
-"""Mivuo canonical index plus the one historical v1 bootstrap item."""
-import argparse
-import json
+"""Build and verify MIO v3 release while freezing both public archive generations."""
+import argparse,hashlib,json,runpy,sys
 from pathlib import Path
-import runpy
-import sys
-from project_version import root_version,release_history
+from project_version import root_version,version,encoded,snapshot
 ROOT=Path(__file__).resolve().parents[1]
-H=runpy.run_path(str(ROOT/'skills/mivuo-skillforge-update/scripts/update.py'))
-UpdateError=H['UpdateError']
-CANONICAL=ROOT/'manifest-v2.json'
-COMPAT=ROOT/'manifest.json'
-HISTORY=ROOT/'tools/legacy-manifest-v1.json'
-PROJECT_HISTORY=ROOT/'tools/project-releases.json'
-OLD='skillforge-update'
-
-
-def record(path,name,previous):
-    files=H['scan_files'](path)
-    version=H['metadata_version']((path/'SKILL.md').read_bytes(),name)
-    versions=dict(previous['versions']) if previous else {}
-    legacy=previous['legacy'] if previous else []
-    if previous and H['version_key'](version)<H['version_key'](previous['version']):
-        raise UpdateError(f"{name} 禁止降低已发布版本")
-    if version in versions and versions[version]!=files:
-        raise UpdateError(f"{name} {version} 内容改变，请升版")
-    versions[version]=files
-    return {'version':version,'versions':versions,'legacy':legacy}
-
-
-def build(older,compat,previous):
-    old=older['skills']
-    if set(old)!=H['OFFICIAL_LEGACY']:
-        raise UpdateError('历史官方项目范围不匹配')
-    oldcompat=compat['skills'].get(OLD)
-    oldbase=old[OLD]
-    # The initial transition may read old full v1 file; only this exact
-    # old recorded bridge lineage may remain in the compatibility index.
-    if set(compat['skills'])!=set(old):raise UpdateError('旧兼容清单必须保留12个公开旧ID')
-    for previous_name,previous_item in compat['skills'].items():
-        if previous_name!=OLD and previous_item!=old[previous_name]:raise UpdateError('禁止改变公开旧兼容档案')
-    if oldcompat is None or any(oldcompat['versions'].get(k)!=v for k,v in oldbase['versions'].items()) or oldcompat['legacy']!=oldbase['legacy']:
-        raise UpdateError('旧更新器历史记录发生变化')
-    compat_skill=record(ROOT/'skills'/OLD,OLD,oldcompat)
-    v1=H['validate_manifest']({'schema':1,'skills':{**old,OLD:compat_skill}})
-    aliases={}
-    for k,val in old.items():
-        rec=compat_skill if k==OLD else val
-        aliases[k]={'name':H['PREFIX']+k,'versions':rec['versions'],'legacy':rec['legacy']}
-    if previous:
-        for k,old_alias in previous['aliases'].items():
-            a=aliases[k]
-            if old_alias['legacy']!=a['legacy'] or any(a['versions'].get(v)!=files for v,files in old_alias['versions'].items()):
-                raise UpdateError('禁止重写已发布旧名称指纹')
-    skills={}
-    for p in sorted((ROOT/'skills').iterdir()):
-        if not p.is_dir() or p.is_symlink():
-            raise UpdateError('非法技能目录')
-        if p.name in H['OFFICIAL_LEGACY']:
-            if p.name!=OLD and H['scan_files'](p)!=old[p.name]['versions'][old[p.name]['version']]:
-                raise UpdateError('旧兼容公开档案必须与实际发布旧版完全一致')
-            continue
-        if p.name not in {x['name'] for x in aliases.values()}:
-            raise UpdateError('不认识的新版官方ID')
-        before=previous['skills'].get(p.name) if previous else None
-        skills[p.name]=record(p,p.name,before)
-    v2=H['validate_v2']({'schema':2,'project_version':root_version(ROOT),'skills':skills,'aliases':aliases})
-    return v1,v2
-
-
-def load(path,validator):
-    return validator(H['parse_json'](path.read_bytes()))
-
-
+H=runpy.run_path(str(ROOT/"skills/mio-skillforge-update/scripts/update.py"))
+V1="819a71eef6a649f78a99e9c46968c76741a69b954ea05595c5992f20e49cf59e"
+V2="f4c6f2cbaaf25ff1be699b44d8de06aaf367c82d57bd82e5d33a4b714d404703"
+RH="8ef23969e2b9328f5a4d92ad54b17a2065a7c97091185827dec8c461c4954599"
+LH="fec090b29beb8fe98ceb24c2d2ddcaf5a8c69007b440ceb9822f10bb46ba47e0"
+INDEX=ROOT/"manifest-v3.json"; HISTORY=ROOT/"tools/project-releases-v3.json"
+def pinned(rel,sha):
+    raw=(ROOT/rel).read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=sha:raise ValueError("禁止重写历史清单："+rel)
+    return H["parse_json"](raw)
+def v3_snapshot(data):
+    return {k:{"version":v["version"],"current_files_sha256":hashlib.sha256(encoded(v["versions"][v["version"]])).hexdigest()} for k,v in data["skills"].items()}
+def build(previous,history,record=False):
+    v1=H["validate_manifest"](pinned("manifest.json",V1))
+    v2=H["validate_v2"](pinned("manifest-v2.json",V2))
+    l=pinned("tools/legacy-manifest-v1.json",LH)
+    h=pinned("tools/project-releases.json",RH)
+    assert set(l["skills"])==H["OFFICIAL_LEGACY"]
+    for entry in h["releases"]:
+        hist={}
+        for n,r in entry["skills"].items():
+            x=v1["skills"]["skillforge-update"] if n=="legacy-bootstrap:skillforge-update" else v2["skills"][n]
+            hist[n]={"version":r["version"],"current_files_sha256":hashlib.sha256(encoded(x["versions"][r["version"]])).hexdigest()}
+        if hist!=entry["skills"]:raise ValueError("旧发行指纹不匹配")
+    aliases={};skills={}
+    project=root_version(ROOT)
+    active={n.removeprefix(H["PREFIX"]) for n in H["canonical_names"](project)}
+    names={n for b in active for n in H["all_names"](b)}
+    all_paths=set(p.name for p in (ROOT/"skills").iterdir())
+    if all_paths!=names:raise ValueError("发现未授权或缺失技能目录")
+    for b in sorted(active):
+        identities=H["all_names"](b);new=identities[-1]
+        archives=((identities[0],v1["skills"][identities[0]]),(identities[1],v2["skills"][identities[1]])) if b in H["OFFICIAL_LEGACY"] else ()
+        for n,item in archives:
+            actual=H["scan_files"](ROOT/"skills"/n)
+            if actual!=item["versions"][item["version"]]:raise ValueError("历史发布包变化："+n)
+            aliases[n]={"name":new,"versions":item["versions"],"legacy":item["legacy"]}
+        path=ROOT/"skills"/new
+        files=H["scan_files"](path);v=H["metadata_version"]((path/"SKILL.md").read_bytes(),new)
+        before=previous["skills"].get(new) if previous else None
+        records=dict(before["versions"]) if before else {}
+        if before and version(v)<version(before["version"]):raise ValueError("MIO 版本不得倒退")
+        if v in records and records[v]!=files:raise ValueError("MIO 同一发布版本内容变化："+new)
+        records[v]=files
+        skills[new]={"version":v,"versions":records,"legacy":[]}
+    result=H["validate_v3"]({"schema":3,"project_version":project,"skills":skills,"aliases":aliases,"history":{"manifest.json":V1,"manifest-v2.json":V2}})
+    if previous and previous["aliases"]!=aliases:raise ValueError("已公布历史映射变化")
+    # Old snapshots remain unchanged in their own file and copied exactly once
+    # into the new cross-generation history. Current v3 records bind real files.
+    prior=h["releases"]
+    if history is None:
+        if not record:raise ValueError("需显式记录首个MIO发行")
+        history={"schema":1,"releases":prior}
+    if set(history)!={"schema","releases"} or history["schema"]!=1 or history["releases"][:len(prior)]!=prior:
+        raise ValueError("历史发行记录前缀不一致")
+    prev=None
+    for entry in history["releases"][len(prior):]:
+        if set(entry)!={"version","skills"} or set(entry["skills"])!=H["canonical_names"](entry["version"]):raise ValueError("无效MIO历史快照")
+        if not set(entry["skills"]).issubset(skills):raise ValueError("历史技能不能消失")
+        if version(entry["version"])<(2,0,0) or prev and (version(entry["version"])<=version(prev["version"]) or entry["skills"]==prev["skills"]):raise ValueError("MIO历史重复/倒退")
+        for n,r in entry["skills"].items():
+            if set(r)!={"version","current_files_sha256"} or r["version"] not in skills[n]["versions"] or r["current_files_sha256"]!=hashlib.sha256(encoded(skills[n]["versions"][r["version"]])).hexdigest():raise ValueError("历史MIO指纹不符")
+            if prev and n in prev["skills"] and version(r["version"])<version(prev["skills"][n]["version"]):raise ValueError("MIO历史技能倒退")
+        prev=entry
+    current={"version":result["project_version"],"skills":v3_snapshot(result)}
+    if prev==current:return result,history
+    if prev and (version(current["version"])<=version(prev["version"]) or prev["skills"]==current["skills"]):raise ValueError("项目版本未正确提升")
+    if not prev and version(current["version"])<(2,0,0):raise ValueError("首次MIO独立发行不能早于2.0.0")
+    if not record:raise ValueError("须显式记录新版发行")
+    return result,{"schema":1,"releases":[*history["releases"],current]}
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);options=parser.add_mutually_exclusive_group();options.add_argument('--check',action='store_true');options.add_argument('--record-release',action='store_true');args=parser.parse_args()
-    try:
-        old=load(HISTORY,H['validate_manifest'])
-        compat=load(COMPAT,H['validate_manifest'])
-        prev=load(CANONICAL,H['validate_v2']) if CANONICAL.exists() else None
-        v1,v2=build(old,compat,prev)
-        history=H['parse_json'](PROJECT_HISTORY.read_bytes()) if PROJECT_HISTORY.exists() else None
-        approved_history=release_history(ROOT,v2,v1,history,args.record_release)
-        for path,value in [(COMPAT,v1),(CANONICAL,v2),(PROJECT_HISTORY,approved_history)]:
-            contents=json.dumps(value,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
-            if args.check:
-                if not path.is_file() or path.read_text(encoding='utf-8')!=contents:raise UpdateError('版本清单需要重建：'+path.name)
-            else:path.write_text(contents,encoding='utf-8')
-        print('官方12项版本清单与旧自举桥校验通过' if args.check else '两份版本清单已生成')
-        return 0
-    except (UpdateError,OSError,ValueError,KeyError) as error:
-        print(error,file=sys.stderr);return 1
-if __name__=='__main__':sys.exit(main())
+    a=argparse.ArgumentParser(description=__doc__); g=a.add_mutually_exclusive_group(required=True);g.add_argument("--check",action="store_true");g.add_argument("--record-release",action="store_true");o=a.parse_args()
+    previous=H["validate_v3"](H["parse_json"](INDEX.read_bytes())) if INDEX.exists() else None
+    history=H["parse_json"](HISTORY.read_bytes()) if HISTORY.exists() else None
+    result,history=build(previous,history,o.record_release)
+    for p,v in ((INDEX,result),(HISTORY,history)):
+        raw=json.dumps(v,ensure_ascii=False,indent=2,sort_keys=True)+"\n"
+        if o.check:
+            if not p.is_file() or p.read_text()!=raw:raise ValueError("版本清单须重建："+p.name)
+        else:p.write_text(raw)
+    print(f"MIO canonical {len(result['skills'])}、24 alias 及两代历史清单核验通过")
+if __name__=="__main__":
+    try:main()
+    except (ValueError,OSError,H["UpdateError"],KeyError) as e:print(e,file=sys.stderr);sys.exit(1)
